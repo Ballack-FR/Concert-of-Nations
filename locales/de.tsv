@@ -1,0 +1,1385 @@
+A001	Konzert der Nationen
+A002	Beziehungen
+A003	Finanzen
+A004	Verteidigung
+A005	Handel
+A006	Akten
+A007	Hilfen
+A008	Hilfsabkommen
+A009	Belege
+A010	Chronik
+A011	Amtszeiten
+A012	Einfluss
+A013	Kredite
+A014	Fonds
+A015	Pakte und Interventionen
+A016	Sanktionen
+A017	Konzessionen
+A018	Dialog
+A019	Frieden
+A020	Bündnis
+A021	Vasallentum
+A022	Gleicher Lehnsherr
+A023	Außenbeziehungen
+A024	Krieg
+A025	Kontakt
+A026	Mission
+A027	Du
+A028	Reich
+A029	Staatskasse
+Turn	Runde {0}
+TurnShort	R{0}
+Economy	{0}   /   {1} pro Runde
+WelcomeTurn	Diplomatie   /   Runde {0}
+A034	Deine Gesandten können Pakte aushandeln, Verbündete finanzieren oder Rohstoffe im Ausland abbauen. Die anderen Reiche haben dieselben Möglichkeiten und verhandeln auch untereinander.
+A035	Zahlungen wirken sich auf die Staatskassen aus. Künftige Spielstände enthalten deine Abkommen. Bewahre eine Kopie des ursprünglichen Spielstands auf.
+A036	Später
+A037	Für diese Partie aktivieren
+A038	Schließen
+A039	Warte auf deinen Zug…
+A040	Zahlungen ausgesetzt. Behalte deinen letzten Spielstand und prüfe das BepInEx-Protokoll.
+A041	Vorschlag wird geprüft…
+A042	Keine Entscheidung offen
+A043	In einem Bereich ist deine Entscheidung gefragt
+Pending	In {0} Bereichen ist deine Entscheidung gefragt
+A045	Entscheidung läuft…
+A046	Entscheidung gespeichert
+A047	Aktion abgelehnt. Prüfe Abkommen, Runde und Guthaben.
+A048	Prüfe vor dem Fortfahren beide Staatskassen
+A049	Bestätigen
+A050	Klicke erneut auf „Bestätigen“, um deine Entscheidung zu übernehmen.
+A051	Annehmen
+A052	Ablehnen
+A053	Zurückweisen
+A054	Gegenangebot
+A055	Kündigen
+A056	Zurückziehen
+A057	Zurück
+A058	Weiter
+DealNumber	Nr. {0}
+Pages	Einträge {0}    /    Seite {1} von {2}
+A061	Übergangsregierung
+Countries	Reiche   /   {0}
+A063	Verhandlungen sind ab dem ersten Kontakt möglich.
+Mandate	{0}   Amtszeit {1} seit R{2}
+A065	Entscheidungen vertagt
+CurrentPolicy	Aktuelle Doktrin   {0}
+A067	Für diese Amtszeit bestätigen
+A068	Abkommen und Schulden binden den Staat. Eine neue Regierung kann sie neu verhandeln.
+A069	Du entscheidest, wie dein Reich handelt. Bei einem Machtwechsel kannst du die Doktrin neu wählen.
+A070	Der Name bezeichnet die Regierung in Concert. Dein Avatar in HUMANKIND bleibt unverändert.
+InfluenceEstimate	Dein geschätzter Einfluss   /   {0} %
+InfluenceWeight	Gewicht unter Berücksichtigung der fremden Doktrin    {0} %    /    {1}
+A073	Abhängigkeit
+A074	Deine
+A075	Gegenseite (geschätzt)
+A076	Finanzierung
+A077	Kredit
+A078	Schutz
+A079	Versorgung
+A080	Suche einen zweiten Geldgeber oder verringere die Zahlungen, die du erhältst.
+A081	Bitte um Aufschub oder suche einen anderen Kreditgeber, der die Schulden ablöst.
+A082	Ein Austritt aus dem Pakt mindert deinen Schutz. Vergleiche andere Garantien.
+A083	Beziehe Waren aus mehreren Ländern oder erschließe eine weitere Produktionsquelle.
+A084	Im Krieg ruht der Einfluss zwischen den Kriegsparteien.
+A085	Keine Verpflichtung macht dich derzeit von diesem Reich abhängig.
+A086	Die Chronik zeigt, bei welchen Hilferufen der Einfluss die Antwort verändert hat.
+AidPower	Geschätzte Abhängigkeit von deiner Hilfe    {0} %
+AidNeed	Deine Abhängigkeit von seiner Hilfe    {0} %
+A089	Im Krieg ruhen direkte Zahlungen zwischen euren Reichen.
+A090	Betrag pro Runde
+A091	Runden  (1 bis 30)
+A092	Exklusive Hilfe beantragt
+A093	Hilfe aus mehreren Quellen möglich
+AidTotal	Erwartete Summe  {0}    /    Erste Zahlung bei Annahme.
+A095	Das Abkommen ersetzt alle anderen erhaltenen Hilfen.
+A096	Beide Seiten können künftige Zahlungen einstellen.
+A097	Gib einen gültigen Betrag und eine gültige Laufzeit ein.
+A098	Hilfe anbieten
+A099	Hilfe erbitten
+A100	Keine aktiven Hilfsabkommen. Zahlungen findest du unter „Belege“.
+A101	Keine bestätigten Zahlungen.
+A102	Keine diplomatischen Ereignisse.
+A103	Aktiv
+A104	Zu entscheiden
+A105	Ausstehend
+AidLine	{0} pro Runde    {1}/{2} gezahlt    {3}
+A107	Exklusiv
+AidCounter	Werte aus „Hilfen“   {0} × {1}
+A109	Verteidigungsrat
+A110	Regierung
+B001	Kreditbetrag
+B002	Zins pro Runde (%)
+B003	Raten
+B004	Neues Angebot
+MyLoans	Meine Kredite ({0})
+RatingAndDue	Bonität {0}/100   Nächste Zahlungen {1}
+B007	Kein Partner im Friedenszustand.
+LoanQuote	Erwartete Summe    {0}    /    Zinsen    {1}\nFester Zinssatz auf die Restschuld. Erste Rate nächste Runde.
+B009	Kreditbetrag mindestens in Höhe der Ratenzahl, höchstens 1.000.000. Zins 0–12 %. Laufzeit 2–40 Runden.
+B010	Im Krieg ruhen Zahlungen zwischen Gegnern. Drei versäumte Raten in Folge führen zum Zahlungsausfall.
+B011	Kredit anbieten
+B012	Kredit beantragen
+B013	Keine laufenden Kredite oder Anträge.
+LoanTerms	Kreditbetrag {0}    /    Zins {1} %    /    {2} Runden    /    Erwartete Summe {3}
+B015	Solange der Konflikt andauert, ist kein Abkommen möglich.
+B016	Gegenangebot machen
+LoanRevised	Neue Summe    {0}
+B018	Angebot zurückziehen
+LoanDetails	Restschuld {0}    Fällige Zinsen {1}    Tilgungsrückstand {2}\nBereits gezahlt {3}
+B020	2 zinsfreie Runden gewähren
+B021	Aufschub erbitten
+Payoff	{0} tilgen
+B023	Aussetzen und Ausfall riskieren
+Buyout	Ablösung durch {0}
+B025	Zins %
+B026	Laufzeit
+Refinance	Ablösung von {0} beantragen
+B028	Der neue Kreditgeber zahlt dem bisherigen die Schuld samt Zinsen.
+FundEquity	Fondskapital
+Dockets	Anträge ({0})
+Rating	Bonität    {0} / 100
+B032	Stabilisierungsfonds
+B033	Ab dem Industriezeitalter ist ein Beitritt möglich. Zwei aktive Mitglieder können Nothilfe bewilligen. Sanierungsprogramme erfordern die Gegenwart und mindestens drei aktive Mitglieder.
+FundStats	Kasse {0}    Verfügbar {1}    Forderungen {2}    Dein Anteil {3}
+MemberCount	Bekannte Mitglieder   {1}/{0}      Kapital   {2}
+Quota	Quote {0}
+B037	Austritt läuft
+B038	Noch kein Mitglied getroffen. Einzelbeiträge bleiben vertraulich.
+B039	Für offene Anträge werden Mittel reserviert. Austrittsanteile und 20 % des aktiven Kapitals sind geschützt. Ausgefallene Kredite zählen beim Austritt nicht. Spätere Rückflüsse bleiben im Fonds.
+B040	Gründungsbeitrag ab 10.
+B041	Beitreten und zahlen
+B042	Stimmrecht ruht. Begleiche deine Schulden. Nur ältere Anträge können deinen Austritt noch verzögern.
+B043	Austritt beantragen
+B044	Dein Anteil wird zurückgelegt. Laufende Verpflichtungen können die Rückzahlung verzögern oder mindern.
+B045	Nothilfe   /   eine Zahlung
+B046	Sanierung   /   drei Tranchen
+Programme	Jede Tranche läuft 10 Runden zu 1 % pro Runde. Alle zwei Runden muss dein Nettosaldo {0} erreichen und es dürfen keine Rückstände bestehen. Nach drei Verstößen enden die Auszahlungen.
+B048	Rückzahlung über 8 Runden zu 1 % pro Runde. Übersteigt der Antrag die Obergrenze, macht der Fonds ein Gegenangebot.
+B049	Gegenangebot erbitten
+B050	Zur Abstimmung stellen
+B051	Keine Anträge zu prüfen.
+B052	Sanierung
+B053	Nothilfe
+CaseAmount	Beantragt {0}    Angeboten {1}    Gezahlt {2}    Anfangsbonität {3}/100
+Ballot	Stimmen {0} / {1}    Quorum {2}    Dafür {3} %    Absolute Mehrheit
+RecoveryGoal	Nettosaldo von {0} und keine Rückstände. Drei Tranchen über jeweils 10 Runden zu 1 % pro Runde.
+B057	Eine Auszahlung über 8 Runden zu 1 % pro Runde. Die Hälfte der Stimmen richtet sich nach den Quoten, die andere wird gleich verteilt.
+B058	Mittel annehmen
+B059	Dafür
+B060	Dagegen
+B061	Über den eigenen Antrag darfst du nicht abstimmen.
+B062	Stimmrecht ausgesetzt.
+B063	Deine Stimme wurde erfasst.
+B064	Zahlungen ausgesetzt
+DefaultBalance	Zahlungsausfall    {0}
+B066	Rate im Moratorium nicht bezahlt
+NextPayment	Fällig in R{0}    {1}
+ReplyDate	Antwort vor R{0}
+C001	Kollektive Verteidigung
+C002	Konflikte
+Calls	Hilferufe   ({0})
+C004	Verteidigungspakt gründen
+C005	Wird ein Mitglied angegriffen, erhalten alle einen Hilferuf. Jeder wählt seinen Beitrag. Bei Angriffskriegen und Kriegen, die vor dem Beitritt begannen, ist die Teilnahme freiwillig. Ein Austritt kann die Garantie schwächen.
+C006	Du musst zwei weitere Reiche kennen, die im Frieden sind.
+C007	Beide Unterschriften erbitten
+C008	Alle müssen zustimmen. Pro Reich ist nur ein Pakt erlaubt. Alle drei Partner müssen im Frieden sein.
+PactNo	Pakt Nr. {0}
+ActiveSince	Aktiv seit R{0}
+C011	Ratifizierung
+VotesCount	{0} von {1}
+C013	Du kannst Geld geben, eine Mission entsenden oder in den Krieg eintreten. Wer einen defensiven Hilferuf ablehnt, verliert Vertrauen.
+C014	Ratifizieren
+C015	Zum Pakt einladen
+C016	Pakt verlassen
+C017	Dein Austritt löst den Pakt auf.
+C018	Ausbilder
+C019	Forschung
+C020	Kriegseintritt
+C021	Antwort
+C022	Budget
+C023	Direkte Zahlung. Der Geldgeber bleibt dem Krieg fern.
+C024	Erfahrung einer Einheit
+C025	Bekannte Technologie
+MissionPrice	{0} / {1} pro Punkt   Max. Budget {2}
+C027	Beitragen
+C028	Vorschlagen
+C029	Keine geeignete Front
+C030	Bitte ein Paktmitglied um Hilfe in deinem Krieg oder biete einer Kriegspartei indirekte Hilfe an. Offene Anfragen findest du unter „Hilferufe“.
+FrontStart	Seit R{0}   Begonnen von {1}
+C032	Dein Verbündeter entscheidet, wie er eingreift. Ein Angriffsfeldzug verpflichtet die anderen Mitglieder zu nichts.
+C033	Hilfe anfordern
+SupportTerms	Biete {0} indirekte Hilfe an. Der Empfänger muss zustimmen. Missionen erfordern eine verfügbare Einheit oder laufende Forschung an einer dir bekannten Technologie.
+C035	Keine Hilferufe erfasst.
+C036	Indirekte Hilfe
+C037	Freiwilliger Beistand
+SupportParties	Hilfe    {0}   →   {1}    /    Gegner    {2}
+C039	Mit einer formellen Kriegserklärung trittst du direkt in den Krieg ein.
+C040	Andere Beiträge bleiben möglich.
+C041	Krieg erklären
+C042	Hilferuf ablehnen
+EffortBudget	{0}    /    Budget {1}
+Received	Erhalten {0}
+C045	Beitrag annehmen
+C046	Wer einen Verteidigungsruf ablehnt oder verstreichen lässt, verliert Vertrauen. Die Bündnisregeln des Spiels gelten weiterhin.
+ResourceNo	Ressource {0}
+C048	Luxusgüter
+C049	Strategische Ressourcen
+C050	Alle Ressourcen
+C051	Neue Maßnahme
+Rules	In Kraft   ({0})
+Imports	Importe   ({0})
+C054	Keine Handelsbeziehungen verfügbar.
+C055	Käufe einstellen
+C056	Verkäufe aussetzen
+C057	Durchfuhr sperren
+C058	Alle
+C059	Luxus
+C060	Strategisch
+C061	Eine Ressource
+C062	Dauer in Runden
+RouteCount	Handelswege bekannter Reiche durch dein Gebiet    {0}. Ein Umweg kann die Maßnahme umgehen.
+C064	Neue Käufe werden in der gewählten Richtung gesperrt. Bestehende Bezugsrechte bleiben erhalten.
+C065	Auch Sammelkäufe in dieser Kategorie sind gesperrt.
+C066	Maßnahme verhängen
+C067	Dauer von 1 bis 30 Runden. Vorzeitige Aufhebung möglich.
+C068	Keine Maßnahmen betreffen dein Reich.
+RuleScope	{0}    Ziel {1}   Ende zu Beginn von Runde {2}
+NewSales	{0} (Betrifft neue Käufe)
+C071	Du bist eingeladen, dieselbe Maßnahme zu verhängen. Du kannst sie unabhängig von den anderen Mitgliedern aufheben.
+C072	Anschließen
+C073	Bereits bezahlte Importe und Routen, die das gesperrte Gebiet umgehen, bleiben nach den Handelsregeln des Spiels verfügbar.
+Partners	Partner    {0}    /    Einladungen    {1}
+Loss	Aufgegebene Bezugsrechte {0}   Entfallene Lieferungen {1}
+C076	Zum Mitmachen einladen
+C077	Maßnahme aufheben
+C078	Bestehende Käufe prüfen
+C079	Keine Käufe oder Lieferungen mit bekannten Reichen erfasst.
+Supplies	Erworben {0}    Geliefert {1}    Bezugsrechte gesamt {2}
+Estimate	Geschätzte Kosten für den erneuten Kauf    {0}    /    Der Preis kann sich ändern.
+C082	Du kannst nur auf Käufe verzichten, die unter deinen eigenen Boykott fallen.
+C083	Der Verzicht streicht diese Käufe ohne Erstattung. Die Bezugsrechte kehren nach Ende des Boykotts nicht zurück.
+DropAccess	{0} erworbene Bezugsrechte aufgeben
+C085	Kaufboykott
+C086	Verkaufsbeschränkung
+C087	Durchfuhrverbot
+D001	Vorkommen
+D002	Pferde
+D003	Kupfer
+D004	Eisen
+D005	Kohle
+D006	Salpeter
+D007	Erdöl
+D008	Aluminium
+D009	Uran
+Sites	Vorkommen  ({0})
+MySites	Meine Konzessionen  ({0})
+D012	Keine Vorkommen verfügbar
+D013	Keine Konzessionen zu verwalten
+D014	Der Betreiber muss das Feld erkundet haben und die Ressource abbauen können. Das Gastland kann auch ohne die Technologie unterzeichnen. Nötig sind Frieden und ein freies Vorkommen.\n\nDie Grenzen bleiben bestehen. Der Betreiber leitet den Bau und kann den Betrieb aussetzen oder wieder aufnehmen.
+SiteTitle	{0} / {1}   Feld {2}
+D016	Beide Seiten beherrschen die Abbautechnik.
+D017	Du bringst das Fachwissen mit, das dem Gastland fehlt.
+Building	Du leitest den Bau.\nDas Gastland erhält {0} für die Arbeiten und behält die Anlage. Erwarteter Ertrag    {1} pro Runde.
+D019	Abgabe je Produktionsrunde
+D020	Anteil des Betreibers
+ChangeShare	{0} %    /    Ändern
+D022	Ohne Ertrag entfällt die Abgabe. Die Anteile richten sich nach den bisherigen Gesamtlieferungen.
+D023	Prüfe dein Guthaben, die Abgabe von 0 bis 100.000 und die Laufzeit von 2 bis 60 Runden.
+D024	Konzession vorlegen
+D025	Sobald beide Seiten unterschreiben, bezahlst du den Bau. Gebühren fallen nur bei Produktion an.
+LeaseTitle	Nr. {0} {1}    Feld {2}   {3}
+D027	Du bist Betreiber
+D028	Du bist Gastland
+D029	Beendet
+LeaseParties	Betreiber    {0}    /    Gastland    {1}
+LeaseTerms	Bau {0}    Abgabe {1} je Produktionsrunde    Laufzeit {2} Runden\nBetreiber {3} %    Gastland {4} %
+EndAt	Ende zu Beginn von R{0}
+LeaseOutput	Gesamtertrag    {0}    /    Betreiber    {1}    /    Gastland    {2}\nGezahlte Abgaben    {3}
+D034	Die Konzession endete vor Baubeginn.
+D035	Gegenangebot    /    Abgabe und Anteil
+OperatorShare	Betreiber   {0} %
+D037	Gegenangebot senden
+D038	Bei Einigung bezahlt der Betreiber den Bau und die Arbeiten beginnen.
+D039	Das Gastland behält die Anlage. Die erste Produktionsrunde wird bei Inbetriebnahme berechnet.
+BuildFee	Bauen   {0} + {1} bei Ertrag
+D041	Betrieb fortsetzen
+D042	Betrieb aussetzen
+D043	Konzession kündigen
+D044	zugunsten des Betreibers gerundet
+OutputSplit	Produzierte Einheiten {0}    /    Betreiber {1}    /    Gastland {2}
+BuildCap	Anfangskosten    bis zu {0}    /    Vertragsobergrenze    {1}
+E001	Amtierende Regierung
+E002	Erste Amtszeit
+E003	Unbestimmt
+E004	Kleiner Rat
+E005	Autokratie
+E006	Aristokratie
+E007	Republik
+E008	Monarchie
+E009	Absolute Monarchie
+E010	Konstitutionelle Monarchie
+E011	Einparteienstaat
+E012	Demokratische Republik
+E013	Oligarchie
+E014	Unabhängigkeit
+E015	Kollektive Sicherheit
+E016	Regionales Gleichgewicht
+E017	Solidarität
+E018	Vertragstreue
+E019	Expansion
+E020	Offener Handel
+E021	Opportunismus
+E022	Schutzbündnis
+E023	Neutralität
+E024	Prinzipientreue
+E025	Vergeltung
+E026	Hegemonie
+E027	Abhängigkeit von einem einzigen Partner begrenzen
+E028	Verteidigung bündeln und Kosten teilen
+E029	Einen Rivalen ohne Kriege in der Ferne eindämmen
+E030	Gefährdeten Partnern beistehen
+E031	Bestehende Garantien einhalten
+E032	Für Gebietsgewinne eine Offensive wagen
+E033	Handelswege offen halten und investieren
+E034	Für ein besseres Angebot die Seite wechseln
+E035	Den Schutz eines mächtigen Partners sichern
+E036	Militärische Beistandspflichten begrenzen
+E037	Partner mit ähnlichen Institutionen bevorzugen
+E038	Nach einer Niederlage wieder aufrüsten
+E039	Mit Krediten und Garantien Klientelstaaten gewinnen
+E040	Kurs gewählt
+E041	Revolutionäre Übergangsregierung
+E042	Bindungen bleiben bestehen
+E043	Neu verhandeln und die Staatskasse schonen
+E044	Sich zurückziehen und eine Einigung suchen
+E045	Öffentliche Ordnung wiederherstellen
+E046	Erholung nach der Stabilisierung
+E047	Krise
+E048	Krise überwunden
+E049	Ende der Revolution
+E050	Institutionelle Reform
+E051	Politische Krise
+TermNo	Amtszeit {0}
+E053	Kurs wählen
+E054	Neues Zeitalter
+E055	Partner werden neu bewertet
+E056	Zurück zur Diplomatie
+EmpireNo	Reich {0}
+QGive	Ich biete euch Hilfe in Höhe von {0} pro Runde für {1} Runden an
+QAsk	Könnt ihr mir {0} pro Runde für {1} Runden zahlen?
+QLoan	Ich leihe euch {0} zu {1} % für {2} Runden
+QBorrow	Leiht mir {0} zu {1} % für {2} Runden
+QGrace	Gewährt mir Aufschub für Kredit Nr. {0}
+QMine	Wir wollen Feld {0} für {2} Runden nutzen, euch {1} pro Runde zahlen und {3} % behalten
+QPact	Schließen wir einen Verteidigungspakt mit Reich {0}
+QCall	Helft mir gegen Reich {0}
+QFunds	Ich gebe euch {0} für den Kampf gegen Reich {1}
+QLessons	Ich stelle euch {0} für Ausbilder gegen Reich {1} bereit
+QResearch	Ich gebe euch {0} für Forschung gegen Reich {1}
+QInfluence	Wie groß ist mein Einfluss?
+QDoctrine	Was sind eure Ziele?
+QBalance	Was schulde ich euch?
+QReasons	Letztes Abkommen
+QBoycott	Ich boykottiere eure strategischen Ressourcen für {0} Runden
+QLuxury	Ich boykottiere eure Luxusgüter für {0} Runden
+QAll	Ich boykottiere alle eure Ressourcen für {0} Runden
+QExclusive	Ich biete euch exklusive Hilfe von {0} pro Runde für {1} Runden
+QRequestExclusive	Ich bitte euch um exklusive Hilfe von {0} pro Runde für {1} Runden
+QWelcome	Seid gegrüßt
+F001	Zuschuss
+F002	Hilfsgesuch
+F003	Kreditvergabe
+F004	Kreditaufnahme
+F005	Aufschub
+F006	Konzession
+F007	Pakt
+F008	Hilferuf
+F009	Doktrin
+F010	Restschuld
+F011	Verlauf
+F012	Sanktion
+F013	Vorschlag abgelaufen
+F014	Übermittlung abgelehnt. Prüfe Runde, Partner, Verpflichtungen und verfügbare Mittel.
+F015	Vorschlag übermittelt. Siehe Chronik.
+AidRevised	Wir schlagen {0} pro Runde für {1} Runden vor. Eure Zustimmung ist nötig.
+F017	Abkommen geschlossen
+YouPaid	Du hast {0} gezahlt.
+YouGot	Du hast {0} erhalten.
+F020	Antwort steht aus.
+F021	Deine Exklusivklausel steht im Konflikt mit anderen Hilfen.
+F022	Deine Zustimmung ist nötig.
+F023	Kredit gewährt
+F024	Bau bei Einigung
+Committed	Gebundenes Budget {0}
+F026	Maßnahme in Kraft
+BlockedUntil	Neue Käufe bis zum Beginn von Runde {0} gesperrt.
+F028	Bitte präzisieren
+F029	Wähle ein Reich, das du bereits kennst.
+F030	Kein Kontakt möglich.
+F031	Beschränke dich auf ein Thema und ganze Zahlen. Blättere durch die Beispiele und passe die Beträge an.
+F032	Gespräche sind erst nach Aufnahme diplomatischer Beziehungen möglich.
+F033	Kräfteverhältnis
+PowerBalance	Wir schätzen euren Einfluss auf {0} %. Mit unserer Doktrin beträgt er {1} %. Eure Abhängigkeit von unseren Hilfen liegt bei {2} %.
+F035	Amtszeit unbekannt.
+F036	Die Regierung ist provisorisch.
+F037	Beiderseitige Verpflichtungen
+TwoDebts	Ihr schuldet uns    {0}    /    Wir schulden euch    {1}\nRestschuld ohne Zinsen. Laufende Hilfen    {2}.
+F039	Letzter Austausch
+F040	Keine beiderseitige Entscheidung verzeichnet.
+F041	Audienz
+F042	Wir können über Finanzierung, ein Vorkommen oder ein Bündnis verhandeln. Wählt ein Beispiel und nennt eure Bedingungen.
+F043	Unsere Reiche sind im Krieg. Ein direktes Abkommen setzt Frieden voraus.
+F044	Gib einen positiven Hilfsbetrag für 1 bis 30 Runden an.
+F045	Deine Staatskasse reicht für die erste Zahlung nicht aus.
+F046	In dieser Richtung ist bereits ein Vorschlag offen.
+F047	Exklusive Hilfe erfordert mindestens zwei Runden.
+F048	Hilfsangebot
+GiveSummary	Du zahlst {0} pro Runde für {1} Runden, insgesamt {2}. Erste Zahlung bei Annahme.
+AskSummary	Du bittest um {0} pro Runde für {1} Runden, insgesamt {2}. Erste Zahlung bei Annahme.
+F051	Ersetzt andere Hilfen an den Empfänger.
+F052	Hilfe kombinierbar.
+F053	Zins von 0 bis 12 % pro Runde, 2 bis 40 Raten. Der Kreditbetrag muss mindestens eine Einheit pro Rate abdecken.
+F054	Deine Staatskasse reicht für den Kreditbetrag nicht aus.
+F055	Es liegt bereits ein Antrag vor. Prüfe den laufenden Kredit oder bitte um Aufschub.
+F056	Kreditangebot
+F057	Kreditantrag
+LendSummary	Du verleihst {0} zu {1} % pro Runde über {2} Raten. Erwartete Summe {3}, davon {4} Zinsen auf die Restschuld.
+BorrowSummary	Du leihst dir {0} zu {1} % pro Runde über {2} Raten. Erwartete Summe {3}, davon {4} Zinsen auf die Restschuld.
+F060	Gib die Nummer eines Kredits bei diesem Partner an, den du noch aufschieben kannst.
+F061	Bitte um Aufschub
+GraceSummary	Kredit Nr. {0}. Bei Zustimmung des Kreditgebers zwei Runden ohne weitere Zinsen. Die Schuld bleibt bestehen.
+F063	Gib das Feld, die Abgabe, 2 bis 60 Runden und deinen Anteil von 25, 50, 75 oder 100 % an.
+F064	Kein nutzbares Vorkommen auf diesem Feld des Gastlands. Prüfe Erkundung, Technologie und bestehende Rechte.
+F065	Deine Staatskasse reicht für Bau und erste Abgabe nicht aus.
+ConcessionTile	Konzession    /    Feld {0}
+MineSummary	Du betreibst die Anlage. Falls Bauarbeiten nötig sind, zahlst du dafür bei Vertragsabschluss {0}. Für {2} Runden zahlst du {1} je Produktionsrunde. Dein Anteil beträgt {3} %. Ausgabenlimit {4}.
+F068	Du musst ein drittes Reich kennen.
+F069	Ein Pakt steht bereits offen oder zwei Beteiligte sind im Krieg.
+F070	Verteidigungspakt
+PactSummary	Lade deinen Gesprächspartner und Reich {0} zu einem Dreierpakt ein. Alle müssen zustimmen. Bei einem Angriff wählt jeder seinen Beitrag.
+F072	Du kannst diesen Partner an dieser Front nicht um Hilfe rufen.
+F073	Hilferuf an Verbündeten
+CallSummary	Bitte um Beistand gegen Reich {0}. Dein Verbündeter entscheidet selbst, wie er dich unterstützt.
+F075	Gib ein verfügbares Budget und dann die Nummer des Gegners an.
+F076	Keine geeignete Front. Dein Partner muss im Krieg sein und du musst mit beiden Seiten in Frieden leben.
+BudgetLimit	Budget in Vielfachen von {0}. Verfügbare Kapazität {1}.
+F078	Forschungshilfe
+ProxyCash	Gegen Reich {0}. Budget {1}.
+ProxyPoints	Gegen Reich {0}. Budget {1}, bis zu {2} Punkte.
+F081	Der Empfänger muss zustimmen. Du bleibst dem Krieg fern.
+F082	Handelszugang und eine Dauer von 1 bis 30 Runden sind erforderlich.
+F083	Für diese Käufe gilt bereits eine Maßnahme.
+F084	Einseitiger Boykott
+BoycottSummary	Du sperrst für {1} Runden neue Käufe bei diesem Reich ({0}). Bezahlte Importverträge bleiben bestehen.
+F086	Keine Aktion vorgeschlagen.
+F087	Die lokale Antwort kam zu spät oder die Lage hat sich geändert. Prüfe erneut.
+F088	Die Lage hat sich geändert. Prüfe den Vorschlag erneut, bevor du ihn sendest.
+F089	Beispiel übernehmen
+F090	Deine Nachricht
+F091	Schreibe hier oder wähle oben ein Beispiel.
+F092	Prüfen
+F093	Leeren
+F094	Lokal auswerten
+F095	Offline
+F096	Dein Vorschlag wird geprüft.
+F097	Auswertung läuft. Du kannst weiterhin offline prüfen.
+F098	Neues Gespräch
+F099	Akte öffnen
+F100	„Prüfen“ bereitet einen Vorschlag vor. Erst mit deiner Bestätigung wird er gesendet.
+F101	Der lokale Dienst kann dein Anliegen deuten. Ein Klick übermittelt ihm deinen Satz mit ausgeblendeten Zahlen.
+F102	Prüfe, wie Concert deine Anfrage und die Beträge verstanden hat.
+PendingLetter	Entwurf bestätigen (R{0})
+F104	Boykott bestätigen
+F105	Senden bestätigen
+F106	Entwurf abgelaufen. Prüfe die Kosten und Beziehungen.
+F107	Eine Entscheidung steht aus. Prüfe erneut.
+SeeTab	Anzeigen    {0}
+F109	Keine Auswertung möglich. Wähle ein Beispiel oder formuliere dein Anliegen genauer.
+F110	Passe die Zahlen im Beispiel an. Prüfe den Vorschlag und bestätige den Versand.
+H001	Exklusivität zu teuer oder besseres Konkurrenzangebot
+H002	Gegenangebot Nr. {0}
+H003	Angebot über {0} × {1}
+H004	Gesuch über {0} × {1}
+H005	Exklusives Angebot über {0} × {1}
+H006	Exklusives Gesuch über {0} × {1}
+H007	Beziehungen unterbrochen
+H008	Angebot abgelaufen
+H009	Zahlung versäumt
+H010	unzureichende Mittel
+H011	Zahlung abgebrochen
+H012	{0} gezahlt
+H013	abgeschlossen
+H014	Vorschlag abgelehnt
+H015	Abkommen mit dem Empfänger neu verhandeln
+H016	Durch neues Angebot ersetzt
+H017	Künftige Raten gestrichen
+H018	Vorschlag zurückgezogen
+H019	Warte auf das Gastland
+H020	Konzession Nr. {0}
+H021	Baukosten {0}
+H022	{0} je Produktionsrunde
+H023	{0} % für den Betreiber
+H024	Mine Nr. {0}
+H025	{0} und {1} % für den Betreiber
+H026	Konzession abgelehnt
+H027	Unterzeichnet
+H028	Betreiber muss den Bau anordnen
+H029	Bau abgelehnt
+H030	Belege prüfen
+H031	Bau finanziert und Anlage errichtet
+H032	Konzession vom Gastland entzogen
+H033	Betreiber ausgestiegen
+H034	Kontrolle über Standort verloren
+H035	Beziehungen abgebrochen
+H036	Rechte abgelaufen
+H037	Pausiert
+H038	keine neuen Abgaben
+H039	Produktion oder Lieferung ausgesetzt
+H040	In Betrieb
+H041	{0} von {1} für den Betreiber
+H042	Ausgesetzt
+H043	Abgabe nicht verfügbar
+H044	Lieferung unbestätigt
+H045	Zahlung ausgesetzt
+H046	Abgabe abgelehnt
+H047	Zugang ausgesetzt
+H048	Angebot prüfen
+H049	Kredit Nr. {0}
+H050	Umschuldung
+H051	{0} zu {1} % über {2} Runden
+H052	Auszahlung nicht möglich
+H053	Schuld durch Kredit Nr. {0} abgelöst
+H054	Kredit ausgezahlt
+H055	Bisheriger Gläubiger direkt bezahlt
+H056	Angebot abgelehnt
+H057	Bedingungen hinfällig
+H058	Bitte um zwei Runden ohne weitere Zinsen
+H059	Aufschub abgelehnt
+H060	Aufschub ohne weitere Zinsen
+H061	Fortsetzung in R{0}
+H062	Einseitiges Moratorium
+H063	Ausfallrisiko
+H064	Zahlungsausfall behoben
+H065	Ein Unterzeichner existiert nicht mehr
+H066	abgeschriebenes Kapital {0}
+H067	Bitte um Aufschub abgelaufen
+H068	Während des Konflikts ausgesetzt
+H069	Schuldentilgung nicht bestätigt
+H070	Zahlungsstörung
+H071	Kapital erhalten
+H072	Getilgt
+H073	gezahlte Zinsen {0}
+H074	Zahlungsausfall
+H075	Forderung bei {0} eingefroren
+H076	Gezahlt {0}
+H077	Rückstand {0}
+H078	Aufschub aushandeln
+H079	Rate {0}
+H080	Restschuld {0}
+H081	Angebot zurückgezogen
+H082	Moratorium zum Schutz lebenswichtiger Ausgaben. Rückstände bleiben fällig.
+H083	Ende der Hilfe Nr. {0}
+H084	Der Empfänger kann wieder frei verhandeln.
+H085	In der Krise haben Ausgaben im Inland Vorrang.
+H086	Ende der Konzession Nr. {0}
+H087	{0} Runden ohne Betrieb.
+H088	Beitritt ab dem Industriezeitalter
+H089	Programm ab der Gegenwart
+H090	Du musst zwei weitere Mitglieder kennen
+H091	Es läuft bereits ein Antrag oder eine Rückzahlung
+H092	Zahlungsausfall oder Bonität unter 35 von 100
+H093	Kassenbestand reicht angesichts von Saldo und Schuldendienst aus
+H094	Reserven oder Rückzahlungsfähigkeit unzureichend
+H095	Obergrenze    {0}
+H096	Bonität    {0}/100
+H097	Schuldendienst    {0}
+H098	Antrag Nr. {0}
+H099	Gegenangebot über {0}
+H100	Antragsteller muss zustimmen
+H101	Abstimmung eröffnet
+H102	Ende zu Beginn von Runde {0}
+H103	Gegenangebot abgelehnt
+H104	Neue Obergrenze
+H105	Neuer Betrag angenommen
+H106	vor Runde {0} abstimmen
+H107	Stimme dafür
+H108	Stimme dagegen
+H109	Quorum verfehlt
+H110	Gewichtete Mehrheit verfehlt
+H111	Lage des Antragstellers oder Reserven verschlechtert
+H112	Auszahlung abgebrochen
+H113	Fondskasse prüfen
+H114	Auszahlungen abgeschlossen
+H115	Raten unter „Kredite“
+H116	Tranche {0} ausgezahlt
+H117	Prüfung in Runde {0}
+H118	Antrag zurückgezogen
+H119	künftige Auszahlungen gestrichen
+H120	Gegenangebot abgelaufen
+H121	Drei Prüfungen nicht bestanden
+H122	Schuld bleibt bestehen
+H123	Nettosaldo zu niedrig
+H124	Rückstände begleichen
+H125	erneute Prüfung in R{0}
+H126	Nettosaldo {0}
+H127	Runden im Minus {0}
+H128	Kriege {0}
+H129	Rückstände {0}
+H130	Zahlungsausfälle {0}
+H131	Beitritt
+H132	{0} in die gemeinsame Reserve eingezahlt
+H133	Austritt beantragt
+H134	nur laufende Anträge verzögern den Austritt
+H135	Sitz frei
+H136	Quote verbleibt im Fonds
+H137	Austritt
+H138	{0} zurückgezahlt, Verlust von {1}
+I001	Krise Nr. {0}
+I002	Vertrauen gesunken
+I003	Hilfe angeboten
+I004	Hilferuf zur Verteidigung
+I005	Um freiwillige Teilnahme gebeten
+I006	Hilfsangebot abgelehnt
+I007	Front oder Bündnis geändert
+I008	Mission nicht möglich
+I009	Kosten erstattet
+I010	Mission nicht überprüfbar
+I011	Einsatz ausgesetzt
+I012	Hilfe in Höhe von {0} gezahlt
+I013	Ausbildung
+I014	Zusammenarbeit
+I015	{0} Punkte für {1}
+I016	Befehl bereits erteilt
+I017	indirekte Hilfe möglich
+I018	Vertrag oder Status unvereinbar
+I019	Befehl ausstehend
+I020	Kriegserklärung nicht übermittelbar
+I021	Hilferuf abgelehnt
+I022	Neutralität gewählt
+I023	Kriegserklärung nicht übermittelt
+I024	Formelle Kriegserklärung übermittelt
+I025	Bestätigung ausstehend
+I026	Kriegseintritt bestätigt
+I027	Vom Spiel abgelehnt
+I028	indirekter Beitrag möglich
+I029	Befehl unbestätigt
+I030	kein erneuter Versand
+I031	Konflikt beendet oder Grund zum Eingreifen entfallen
+I032	Antwortfrist abgelaufen
+I033	Verteidigungsvertrag vor R{0} ratifizieren
+I034	Erweiterung erfordert Einstimmigkeit vor R{0}
+I035	Beitritt abgelehnt
+I036	Unvereinbare Beitrittsanträge
+I037	Garantie aktiv
+I038	Unterzeichner {0}
+I039	Erweiterung abgebrochen
+I040	Ein Unterzeichner ist ausgetreten
+I041	Auflösung
+I042	weniger als drei Unterzeichner
+I043	Paktaustritt
+I044	Ratifizierungsfrist abgelaufen oder Beziehungen abgebrochen
+I045	Bruch zwischen Unterzeichnern
+I046	Pakt aufgelöst
+I047	Hilferuf Nr. {0}
+I048	Der Einfluss gab den Ausschlag für ein militärisches Eingreifen.
+I049	Der Einfluss gab den Ausschlag für indirekte Hilfe.
+I050	Innenpolitische Krise schränkt Beteiligung ein.
+I051	Ablehnung wegen einer innenpolitischen Krise.
+I052	Ablehnung während eines Machtwechsels.
+I053	Maßnahme Nr. {0}
+I054	Kaufboykott bis zum Beginn von Runde {0}
+I055	Verkaufsbeschränkung bis zum Beginn von Runde {0}
+I056	Durchfuhrverbot bis zum Beginn von Runde {0}
+I057	Vorzeitig aufgehoben
+I058	Maßnahme Nr. {0}
+I059	Aufgegebene Bezugsrechte    {0}
+I060	Einladung zur Maßnahme Nr. {0}
+I061	Teilnahme
+I062	Ablehnung
+I063	Ablauf
+I064	Aktion nicht verfügbar
+I065	Zu wenig Kriegsunterstützung
+I066	Formelle Kriegserklärung unter „Beziehungen“ nicht verfügbar
+I067	Ungültig
+I068	Bereits bezahlt
+I069	Zahlungskonflikt
+I070	Zahlung storniert
+I071	Staatskasse gesperrt
+X001	Entpacke den Ordner auf einem lokalen Laufwerk außerhalb des Spiels und seiner Datenordner.
+X002	Dateipfad nicht zulässig.
+X003	Pfad außerhalb des Profils.
+X004	Wähle einen kürzeren lokalen Pfad.
+X005	Dateiverknüpfung abgelehnt
+X006	Datei fehlt oder Version stimmt nicht überein
+X007	Quelle hat sich geändert
+WrongContent	Unerwarteter Inhalt in {0}
+X009	Wähle einen .ctr-Spielstand für einen Spieler mit höchstens 256 MB.
+X010	Metadaten fehlen oder sind zu groß.
+X011	Metadaten nicht lesbar.
+X012	Widersprüchliche Metadaten.
+X013	Concert ist nur für Einzelspielerpartien verfügbar.
+X014	Runde nicht erkannt.
+X015	Wähle einen Spielstand außerhalb des Concert-Profils.
+X016	Eine andere Partie verwendet diesen Namen. Benenne die Quellkopie um, damit beide erhalten bleiben.
+X017	Versionsliste beschädigt.
+X018	Versionsliste unvollständig.
+X019	Schließe das Spiel vor dem Import.
+X020	Zu viele Unterordner im Profil verschachtelt.
+X021	Schließe zuerst HUMANKIND.
+X022	Steam-Client nicht gefunden.
+X023	Schließe HUMANKIND, beende Steam über das Menü und klicke auf „Spielen“. Concert muss sein Profil beim Start auswählen.
+X024	Steam konnte nicht gestartet werden.
+InstallCheck	Installation geprüft    {0} / 5 mod.io-Mods.
+SoloChecked	Einzelspielerkopie für Runde {0} geprüft.
+SteamStarted	Steam-Client gestartet (PID {0})
+X028	Unbekannter Befehl.
+X029	H U M A N K I N D      /      EINZELSPIELER
+X030	EIGENE PARTIE
+X031	Starte eine neue Partie oder importiere einen Solo-Spielstand.\nÖffne Concert im Spiel mit F8 oder über das Esc-Menü.
+X032	Spiel und Dateien werden geprüft…
+X033	Kopie importieren
+X034	Hilfe
+X035	SPIELEN
+X036	Steam startet. Kehre nach dem Spiel hierher zurück und beende Steam, um wieder dein gewohntes Profil zu nutzen.
+X037	Beende Steam vor dem Start von Concert und nach der Partie.\nDeine Concert-Spielstände bleiben im Ordner „Profil“.
+X038	DIPLOMATIE ÖFFNEN
+X039	1    Beende Steam über das Menü und klicke auf „Spielen“.\n2    Lade eine Kopie oder starte solo. Schließe die Hinweise.\n3    Öffne Concert mit F8 oder im Esc-Menü und aktiviere es.\n4    In der Diplomatie steht Concert rechts neben den Reitern.\n5    Beende danach Steam, bevor du ohne Concert spielst.
+X040	Zurück
+GameCheck	Spiel geprüft    {0} / 5 mod.io-Mods    Spielstände    {1}
+X042	Einige Spielstände benötigen möglicherweise fehlende Mods.
+Versions	Steam-Version {0}   /   Concert {1}
+X044	Dateien werden geprüft…
+X045	Solo-Kopie importieren
+X046	HUMANKIND-Spielstand (*.ctr)
+ImportedCopy	Kopie von Runde {0} unter „Spiel laden“ verfügbar.
+X048	Ressource
+X049	Übersetzung nicht verfügbar
+X050	Exklusive Hilfe
+X051	Exklusives Gesuch
+X052	Luxusboykott
+X053	Allgemeiner Boykott
+ToolsHint	Auto Turn fordert im Solo Sofortgefechte an.\nLeertaste zeigt die Leiste. Tab öffnet die Übersicht.
+ToolsMissing	Keine kompatible Version erkannt. Concert ist auch alleine spielbar.
+ToolsCheck	Prüfe GUI Tools oder deaktiviere die Option, um ohne die Werkzeuge zu spielen.
+VCabinet	Deine Regierung
+VMail	Depeschen
+VUrgent	Diese Runde antworten
+VLast	Bis Runde {0} antworten
+VReceive	Du erhältst
+VGive	Du zahlst
+VGift	Keine Rückzahlung, Abhängigkeit möglich
+VPer	Pro Runde × Rundenzahl
+VGet	Eingang
+VOwe	Ausgang
+VNext	Nächste Runde
+VBalance	Restkapital
+VExpected	Prognose bei pünktlicher Zahlung
+VLocate	Anzeigen
+VSplit	Anteil diese Runde
+VProducing	In Betrieb
+VInterest	Zinsen
+VPending	Offene Entscheidungen
+VAtOnce	Bei Unterzeichnung
+VPayTotal	Gesamtrückzahlung
+VGainTotal	Gesamteingang
+VBreak	Entfallende Hilfen   −{0}
+VSign	Unterschriften
+VUnanimous	Einstimmigkeit nötig
+VProtect	Bei einem Angriff wählt jedes Mitglied seine Unterstützung.
+VBuyout	Das Kapital geht an den bisherigen Kreditgeber.
+VSince	Änderung der Staatskasse seit dem letzten Beleg   {0}
+VGap	Außerhalb von Concert   {0}
+VAudience	Oberhaupt treffen
+VAidTotal	Geplante Summe
+VPaid	Schon gezahlt
+VNoCash	Zu wenig Geld
+VFundDoor	Nothilfe ab dem Industriezeitalter mit 2 aktiven Mitgliedern.
+VReserve	Reserven
+VFree	Verfügbar
+VLoans	Forderungen
+VQuota	Dein Anteil
+VQuorum	Quorum
+VYes	Dafür
+VVoice	Dein Stimmgewicht
+VMajority	Über 50 % aller Stimmen
+VWeights	Der Kreditnehmer stimmt nicht ab. Die Stimmberechtigten teilen sich die Hälfte der Stimmen zu gleichen Teilen, die andere nach ihren Anteilen.
+Dipl01	Kriegsgefahr
+Dipl02	Gebietsstreit
+Dipl03	Ungesühnter Angriff
+Dipl04	Schutz eines Partners
+Dipl05	Grundsatzkonflikt
+Dipl06	Geforderte Entschädigung
+Dipl07	Einem Hilfegesuch folgen
+Dipl08	Einen Verbündeten im Krieg unterstützen
+Dipl09	Einem Partner aus der Krise helfen
+Dipl10	Versorgung sichern
+Dipl11	Einen gemeinsamen Gegner eindämmen
+Dipl12	Sich für Hilfe revanchieren
+Dipl13	Einfluss gewinnen
+Dipl14	Konditionen für Partner
+Dipl15	Ausfallrisiko
+Dipl16	Kreditlaufzeit
+Dipl17	Liquidität des Kreditgebers
+Dipl18	Rückzahlungsfähigkeit
+Dipl19	Konkurrenzangebot
+Dipl20	Finanzielle Unabhängigkeit
+Dipl21	Eine Einigung über die Forderung kann einen Krieg verhindern.
+Dipl22	Mehrere Kreditgeber oder eine Umschuldung begrenzen den Einfluss eines Gläubigers.
+BMMarket	Markt ({0})
+BMSovereign	Staatsanleihen
+BMNew	Ausgeben
+BMPublish	Veröffentlichen
+BMBid	Zeichnen
+BMEmpty	Keine offenen Anleihen
+BMLock	Aktiver Kongress und ein Reich im Industriezeitalter erforderlich
+BMCap	Max. Zins pro Runde
+BMFloor	Min. Zins pro Runde
+BMMin	Mindestbetrag
+BMCloses	Schluss in Runde {0}
+BMPrice	{0} % pro Runde
+BMLots	Stückelung von 20. Mindestens 60 % des Zielbetrags müssen erreicht werden.
+BMRules	Mindestens zwei Kreditgeber sind nötig. Jeder darf höchstens 60 % des aufgenommenen Kapitals zeichnen.
+BMRateHelp	Niedrige Zinsen zuerst. Der letzte angenommene Zinssatz gilt für alle.
+BMReserve	Vertrauliches, widerrufbares Gebot. Prüfung und Überweisung bei Abschluss.
+BMPeak	Höchste Rate
+BMMaxCost	Bei voller Zeichnung zum Höchstzins
+BMOpen	Zeichnung offen
+BMPlaced	Finanziert
+BMFail	Keine Zahlung
+BMCancel	Anleihe zurückgezogen
+BMMyBid	Dein Gebot
+BMNeed	Keine Ausgabe möglich
+BMCheck	Einkommen, Schulden, Rücklagen und friedliche Kontakte bestimmen den Zugang.
+BMGrade	Risiko
+BMRisks	Das Risiko steigt von I bis III. Eine Herabstufung vor Schluss hebt die Ausgabe auf.
+BMWorks	Investition
+BMOperating	Betriebskapital
+BMVol	Kapitalaufnahme
+BMUnmet	Mindestbetrag oder Sicherheitsbedingungen nicht erfüllt.
+BMShare	Deine Obergrenze
+BMReleased	Mittel freigegeben
+H139	Staatsanleihe Nr. {0}
+H140	Gebote vor Runde {0} möglich
+H141	{0} zu {1} % pro Runde aufgenommen
+H142	{0} zu {1} % pro Runde angelegt
+H143	Ohne Zahlung geschlossen
+BMShort	Markt
+BMRate	Zins pro Runde
+BMNext	Rate in Runde {0}
+BMLenders	Gläubiger
+Assembly15	Kongress
+Call15	Abstimmung beantragen
+Majority15	{0} Stimmen für die Mehrheit
+Ceiling15	Nur Reiche, die diese oder eine höhere Stufe befürworten, sind gebunden.
+Vote15	Deine Stimme
+For15	Unterzeichner
+Finance15	Kredite und Hilfe
+Strategic15	Strategische Ressourcen und Transport
+General15	Alle Ressourcen
+Lost15	Antrag abgelehnt
+Ports15	Flughäfen
+Port15	Flughafen auf Feld {0}
+Rent15	Miete pro Runde
+OnLoan15	Ausgezahltes Darlehen
+Shared15	Nur Transport an diesem Standort. Keine Militärbasis. Keine Miete während einer Aussetzung.
+EmptyPort15	Kein gemeinsamer Flughafen verfügbar
+Cut15	Gefährdete Importe   {0}
+PortNeed15	Ein eigener aktiver und ein sichtbarer fremder Flughafen sind erforderlich. 2 bis 30 Runden. Miete null für kostenlosen Zugang.
+PortLoan15	Der Kreditgeber erhält Zugang. Keine weitere Auszahlung. Die Rückzahlung läuft weiter.
+Cap15	Höchstbetrag   {0}
+LeaseRenew	Erneuern
+OilRenew	Neu verhandeln
+OilLast	Letzte Runde
+OilRemain	Noch {0} Runden
+OilThrough	Letzte Runde   {0}
+OilExpired	Abkommen abgelaufen
+OilHost	Gastgeber
+OilOperator	Betreiber
+OilSum	Geliefert   {0} von {1}
+OilTerm	Der Standort bleibt dem Gastgeber
+OilNone	Bei Vertragsende behält der Gastgeber die Anlage. Es wird keine Technologie übertragen. Fehlt ihm die Fördertechnik, ist ein neuer Vertrag möglich.
+OilOption	Technologietransfer
+OilRequires	Bei Ablauf kauft der Gastgeber die Öltechnologie mit allen Effekten. Die Anlage muss produzieren und alle Voraussetzungen müssen erfüllt sein. Krieg, Geldmangel oder bereits laufende oder abgeschlossene Forschung verhindern den Kauf.
+OilCost	Bei Transfer zahlt der Gastgeber dem Betreiber {0}
+OilSale	Öltechnologie übertragen
+OilMiss	Transfer ohne Abbuchung abgebrochen
+OilMore	Neue Konzession
+OilOffer	Verlängerung vorgeschlagen
+OilAgreed	Verlängerung unterzeichnet
+OilRejected	Verlängerung abgelehnt
+OilCarry	Der Gastgeber behält die Anlage, beherrscht aber die Förderung noch nicht. Der neue Betreiber bringt das Fachwissen mit. Weitere Bauarbeiten entfallen.
+OilRange	Runden {0} bis einschließlich {1}
+OilDate	Beginn in Runde {0}
+OilHold	Anlage bleibt beim Gastgeber
+OilRate	Abgabe   {0} pro Runde
+OilClosed	Nach Vertragsende kannst du erneut anfragen, sofern der Gastgeber die Förderung noch nicht beherrscht.
+OilTech	Technologie bereits bekannt
+OilPause	Aussetzen
+OilPlay	Fortsetzen
+LoanTo	Kredit an {0}
+LoanFrom	Kredit von {0}
+LoanTermsBrief	{0} zu {1} % pro Runde in {2} Raten
+LoanBooked	Erhalten in Runde {0}
+LoanDebit	Bezahlt in Runde {0}
+LoanPlanned	Fällig in Runde {0}
+LoanGraph	Ausstehende Forderung
+LoanToPay	Restschuld
+LoanLegend	Durchgezogen für gebuchte Zahlungen, gestrichelt für den erwarteten Verlauf ohne Ausfälle. Für Details den Mauszeiger auf einen Punkt bewegen.
+LoanLast	Letzte Rate in Runde {0}
+LoanDue	Meine Schulden   {0}
+LoanOffers	Angebote
+LoanDetailsKey	Kredit verwalten
+LoanRating	Bonität   {0}/100
+LoanService	Deine Raten   {0}
+LoanCost	Die Restschuld enthält keine künftigen Zinsen. Jede Rate besteht aus Tilgung und den Zinsen der jeweiligen Runde.
+LoanInterest	Der Zinssatz gilt pro Runde für die Restschuld. Mit ihr sinkt der Zinsbetrag.
+LoanSplit	Nächste Runde fällige Raten ohne neue Kredite. Eine Aussetzung kann den Betrag ändern.
+LoanFailed	Die Angebote erreichten das Minimum von {0} nicht. Keine Auszahlung.
+PoolEquity	Die Beiträge der Mitglieder bilden das Fondskapital. Beantragte Auszahlungen zählen bis zur Abrechnung mit.
+PoolFree	Zusagen {0}    Abhebungen {1}    Puffer {2}. Der Fonds hält 20 % des aktiven Kapitals zurück.
+PoolBalance	Der Kassenbestand enthält reservierte Mittel. Forderungen sind ausstehende Kreditbeträge.
+PoolJoin	Zwei bekannte Stimmberechtigte sind nötig. Bei nur zwei aktiven Mitgliedern ist Nothilfe mit Zustimmung des anderen möglich.
+PoolKnown	Bekannte weitere Mitglieder   {0}/2
+PoolOwn	Dein Fondsbeitrag beeinflusst dein Stimmgewicht im Fonds und deine Kreditobergrenze.
+RelHelp	{0} unterstützen
+RelAlly	Dein Verbündeter
+RelPower	Empfänger
+RelEnemy	Gegner
+RelWar	Im Krieg
+RelAmount	Höchstbudget
+RelEvery	Geld fließt jede Runde. Einsätze werden einmalig bezahlt. Bei Frieden oder Auflösung des Pakts enden die Zahlungen.
+RelConsent	Das andere Reich muss zustimmen. Die Hilfe löst keinen Krieg aus. Bei Geldmangel ruhen die Zahlungen.
+RelUnit	+{0} Erfahrung
+RelTech	+{0} Wissenschaft
+RelTeacher	Einmaliger Einsatz bei einer verfügbaren Einheit. Fünf Münzen pro Erfahrungspunkt.
+RelResearch	Einmalige Hilfe bei einer Technologie, die der Geber bereits beherrscht und der Empfänger erforscht. Zwei Münzen pro Wissenschaftspunkt.
+RelEdit	Angebot ändern
+RelEdits	Sobald du das Angebot abschickst, ruht der alte Auftrag. Der Empfänger muss den Änderungen zustimmen. Bei Ablehnung kannst du den alten Auftrag fortsetzen.
+RelOK	Hilfe angenommen
+RelNo	Hilfe nicht verfügbar
+RelFailed	Einsatz nicht verfügbar
+RelPause	Hilfe ausgesetzt
+RelEnd	Hilfe beendet
+RelModified	Hilfe ersetzt
+RelCount	Zahlungen   {0} von {1}
+RelStatus	Hilfe läuft
+RelStop	Hilfe beenden
+RelRates	{0} Runden
+RelJoin	Krieg beitreten
+RelPaused	Während der Pause fließt kein Geld. Bei Fortsetzung gibt es keine Nachzahlungen.
+RelMore	Unterstützung
+AidPropose	Hilfe anbieten
+RelGroup	Koalition
+RelOne	1 Runde
+RelFront	Fronten
+RelAlone	Einmalzahlung
+RelBill	Erste Rate und Einsätze   {0}
+RelCap	Beitrag wählen. Gesamtbudget bis zu {0}.
+RelCall	Hilferuf von {0}
+RelDonor	Hilfe von {0}
+RelGiven	Ausgaben   {0} von {1}
+RelStarted	Krieg seit Runde {0}
+RelNoLesson	Keine Einheit für diesen Einsatz verfügbar.
+RelNoStudy	Dein Partner betreibt keine geeignete Forschung.
+RelWait	Antwort ausstehend
+RelResume	Bei Fortsetzung wird die noch offene Rate dieser Runde bezahlt.
+H144	Verlängerung um {0} Runden
+H145	Bis einschließlich Runde {0}
+OilPrereq	Voraussetzungen fehlen
+OilStudying	Forschung läuft bereits
+OilInterrupted	Produktion oder Vertrag unterbrochen
+OilTotal	Bisherige Kosten   {0}
+RelDone	Einsatz bereits erfolgt
+RelDeferred	Der bisherige Vertrag deckt diese Runde ab. Nächste Zahlung in Runde {0}.
+OilAfter	Ohne die Technologie kann der Gastgeber die Anlage nicht betreiben. Ein neuer Vertrag ist möglich.
+BondBase	Together We Rule nicht aktiv
+BondOff	Kongress in dieser Partie deaktiviert
+BondWait	Der Kongress ist noch nicht eröffnet
+BondIndustry	Kein Reich hat das Industriezeitalter erreicht
+BondUnknown	Kongressstatus nicht verfügbar
+BondLocal	Kredite zwischen Reichen sind weiter möglich.
+IntelBorder	Armee an eurer Grenze verfolgt
+IntelFront	Armee an dieser Front verfolgt
+IntelDetail	Runde {0}. Position bestätigt. Ziel unbekannt.
+Tasks15	Offen  ({0})
+Build15	Bauen
+Types15	Alle Arten
+Partners15	Alle Partner
+List15	Liste
+Chart15	Verlauf
+In15	Erhalten
+Out15	Gezahlt
+Net15	Nettoänderung
+Other15	Sonstige
+NoFlow15	Keine Belege für diese Filter.
+Flows15	Nur Concert-Zahlungen zählen. Die Summen für die gewählte Art und den Partner umfassen alle Runden. Klicke auf Erhalten oder Gezahlt für eine Richtung, auf Nettoänderung für beide. Zeige auf die Kurve, um die Summe oder den Rundenbetrag zu sehen.
+Running15	Kumuliert
+Daily15	Pro Runde
+RulingLost15	Niederlage
+RulingWon15	Sieg
+RulingDefault15	Ohne Antwort gibst du nach
+RulingWait15	Antwort der Gegenseite steht aus
+RulingBlocked15	Antwort blockiert
+RulingCheck15	Antwort wird geprüft
+RulingDone15	Forderungen automatisch erfüllt
+RulingTrust15	Vertrauen des Siegers in den Verlierer   −{0}
+RulingPending15	Concert wartet auf die Bestätigung durch das Spiel. Bisher gibt es keine Strafe.
+RulingPause15	Die Frist ist ohne Strafe ausgesetzt. Concert kann nicht bestätigen, dass eine Antwort möglich ist.
+RulingChoice15	Antworte im Kongress. Verstreicht die Frist ohne Antwort, nimmt Concert die Forderungen in deinem Namen an, sofern das Spiel dies zulässt.
+RulingOther15	Nur das Reich, das die Abstimmung verloren hat, kann antworten. Du kannst die Forderungen im Kongress einsehen.
+RulingGo15	Krise im Kongress ansehen
+RulingBack15	Zurück zum Kongress
+RulingPath15	Öffne die Krise im Kongress der Menschheit, um die Forderungen einzusehen.
+RulingIntro15	Verlierst du eine Krisenabstimmung im Kongress, hast du zwei volle Runden Zeit zu antworten. Danach akzeptiert Concert die Forderungen in deinem Namen, sofern das Spiel dies zulässt.
+AirHome151	Baue oder reaktiviere einen Flughafen in deinem Reich
+AirRead151	Flughafendaten nicht verfügbar
+AirPartner151	Bei diesem Partner ist kein Flughafen verfügbar
+AirHint151	Frieden und je ein aktiver Flughafen sind nötig. Der Flughafen des Partners muss sichtbar sein, ohne vollen Zugang. Sanktionen der Stufen II und III sperren den Zugang. Nur ziviler Transport.
+CallHint151	Wähle für Sanktionen einen Krieg mit bestätigtem Angreifer. Die Verteidigung eines Verbündeten zählt nicht. Du musst das Opfer sein oder mit beiden Seiten in Frieden leben. Mindestens zwei unbeteiligte Reiche brauchen Stimmrecht.
+RulingClaims151	Die Forderungen haben sich geändert oder lassen sich nicht prüfen. Die Frist ist ausgesetzt.
+RulingLaw151	Das Spiel lässt dich derzeit nicht nachgeben.
+RulingOtherCase151	Zuerst muss eine andere diplomatische Angelegenheit geklärt werden.
+RulingCash151	Entfällt die Klausel zum Verbündeten, sieht das Spiel eine Entschädigung vor.
+RulingCashTag151	Entschädigung möglich
+AirBuild16	Flughafen finanzieren
+AirProject16	Flughafenprojekt
+AirPick16	Auf Karte wählen
+AirInvalid16	Feld nicht verfügbar
+AirCancel16	Abbrechen (Esc)
+AirCost16	Einmalige Kosten   {0}
+AirTile16	Feld {0}
+AirSuggest16	Vorgeschlagenes Feld
+AirTransit16	Transit inbegriffen
+AirWorks16	Im Bau
+AirEnd16	Bis einschließlich Runde {0}
+AirSkill16	Für die Finanzierung ist die Technologie für zivile Flughäfen erforderlich.
+AirNone16	Kein sichtbares und freies Feld für einen zivilen Flughafen.
+AirOffer16	Angebot versandt
+AirAccepted16	Flughafen eröffnet. Transit bis zum Ende von Runde {0} gestattet.
+AirClosed16	Bauangebot geschlossen
+AirFailed16	Bau kostenfrei abgebrochen.
+AirPaid16	Bau eines Flughafens
+AirPop16	{0} Einw. der Hauptstadt
+AirInf16	{0} Einfluss
+AirStrat16	Strategischer Zugang nur zum Bau
+AirView16	Auf Karte anzeigen
+AirSpot16	Vorgeschlagener Standort
+AirFocus16	Neu zentrieren
+Mandate16	Handel ausgesetzt und Botschaftsabkommen aufgehoben
+MandateHint16	Der Handel zwischen Unterzeichnern und Ziel ruht in beiden Richtungen. Die sechs aufgehobenen Botschaftsabkommen sind neu auszuhandeln. Ein Nichtangriffspakt hebt das Embargo nicht auf.
+Target16	Betroffenes Reich
+Victim16	Angegriffenes Reich
+Requester16	Antragsteller
+Motion16	{0} fordert Sanktionen gegen {1}
+MotionUnknown16	Sanktionen gegen {0}
+MotionCall16	Sanktionen gegen {0} vorschlagen
+Agenda16	Internationaler Kongress
+AgendaHint16	Über Sanktionen abstimmen oder einen Kredit des Internationalen Fonds prüfen.
+MineTrade16	Dieses Vorkommen wird bereits abgebaut. Öffne den Handel, um die Ressource zu kaufen.
+MineBuild16	Baufinanzierung
+MineFee16	Gebühr je Produktionsrunde
+MineTerms16	{0} finanziert nötige Bauarbeiten. {1} behält die Anlage.
+OwnBan16	Einseitige Maßnahme
+OwnBuy16	Du lehnst neue Käufe bei {0} ab.
+OwnSell16	Du lehnst neue Verkäufe an {0} ab.
+OwnRoute16	Du sperrst die Durchfuhr für neue Verkäufe von {0} an andere Reiche.
+OwnKeep16	Bereits bezahlte Zugangsrechte bleiben bestehen.
+OwnEstimate16	Potenziell betroffene bekannte Routen   {0}
+Signed93	Unterstützt Stufe {0}
+Ended93	Bestätigte Vertragsauflösungen   {0}
+Interrupted93	Gekappte Zugänge
+Estimate93	Geschätzter Zugangsverlust
+Private93	Bilaterale Folgen sind vertraulich
+Unmeasured93	Verlust nicht gemessen
+In93	Deine Importe
+Out93	Deine Exporte
+Card0_93	Wissenschaftlicher Austausch
+Card1_93	Rüstungsbündnis
+Card2_93	Monumentalbauten
+Card3_93	Diplomatische Zusammenarbeit
+Card4_93	Humanitäre Hilfe
+Card5_93	Kulturelle Verständigung
+InfBase93	Die stärkste Abhängigkeit dieses Reichs und ein Drittel der übrigen ergeben deinen diplomatischen Einfluss (max. 95 %). Deine Einflusspunkte bleiben unverändert.
+InfWeight93	Seine Doktrin, Merkmale und jüngsten Niederlagen gegen dich beeinflussen das Gewicht deiner Forderungen.
+InfMine93	Du bist zu {1} von {0} abhängig.
+InfTheir93	Geschätzte Abhängigkeit von {0} dir gegenüber   {1}
+InfBand93	Schätzungen werden auf das nächste Vielfache von 5 % aufgerundet.
+InfNone93	In diesem Bereich bist du von diesem Reich unabhängig.
+InfAid93	Bei Hilfen, Gebühren und Mieten zählt ihr Anteil am Haushalt des Empfängers.
+InfCredit93	Die Raten belasten den Kreditnehmer. Der Kreditgeber ist auf die Rückzahlung der Restschuld angewiesen, besonders bei Verzug.
+InfGuard93	Der Schutz hängt vom Pakt und den letzten Reaktionen auf Hilferufe ab.
+InfSupply93	Importe, aktive Minen und schwer ersetzbare Landebahnen erhöhen diese Abhängigkeit.
+RetryMine16	Ab Runde {0} kannst du dasselbe Angebot erneut machen. Du kannst die Bedingungen ändern.
+FlowIn93	Von anderen erhaltene Beträge einschließlich Rückzahlungen.
+FlowOut93	An andere gezahlte Beträge einschließlich gewährter Kredite.
+FlowNet93	Die Differenz zwischen den Einnahmen und Zahlungen deines Reichs in Concert. Normaler Handel und andere Einnahmen der Staatskasse zählen nicht.
+TermsChanged16	Die Bedingungen haben sich geändert. Du kannst das Angebot weiterhin ablehnen oder zurückziehen.
+InfEstimated16	Dein geschätzter Einfluss
+InfAdjusted16	Gewicht deiner Forderungen
+InfSource16	Größte Abhängigkeit
+TooltipEffect16	Auswirkungen
+TooltipTerms16	Bedingungen
+TooltipCost16	Kosten
+FundMember16	Tritt dem Fonds bei, um einen Kredit zu beantragen.
+FundCash16	Der Fonds hilft, wenn du weniger als {0} in der Staatskasse hast. Derzeit sind es {1}.
+FundAmount16	Gib einen Betrag von {0} bis {1} ein.
+FundWaiting16	Du kannst dem Fonds nächste Runde wieder beitreten.
+FundFull16	Dieser Beitrag würde die Kapazität des Fonds überschreiten.
+FundLeaving16	Während deines Austritts aus dem Fonds kannst du keinen Kredit aufnehmen.
+FundInactive16	Der Fonds ist zurzeit nicht verfügbar.
+FundMembers94	Mitglieder und Beiträge
+FundBallots94	Abstimmungen und Tilgung ({0})
+FundTrack94	Verfolge deine Anträge und beantworte Gegenangebote. Stimme über die Anträge anderer Mitglieder ab.
+FundAmount94	Beantragter Betrag
+FundJoin94	Beitritt ansehen
+AirAverage94	Durchschnittskosten je Transitrunde
+AirAverageTip94	Dein Baukostenanteil geteilt durch die Transitdauer. Du zahlst deinen Anteil einmalig, auch ohne Flug.
+AirPower94	Nützliche Transitrechte können den Gast vom Gastgeber abhängig machen. Ein allgemeines Transportrecht hebt diese Abhängigkeit für die jeweilige Landebahn auf.
+CreditRisk94	Je höher die Restschuld im Verhältnis zu den Reserven des Kreditgebers ist, desto stärker trifft ihn ein Zahlungsverzug.
+MineRisk94	Der Betreiber ist auf Lieferungen angewiesen. Kann der Gastgeber die Produktion selbst übernehmen, ist er weniger auf die Gebühren angewiesen.
+TransitRights94	Aktive Transitrechte
+TransitHere94	Deine Rechte bei {0}    {1}
+TransitThere94	Rechte von {0} bei dir    {1}
+FundAfter94	Nach der Einzahlung hättest du noch {0}. Für einen Kreditantrag musst du weniger als {1} in der Staatskasse haben.
+AirRange94	Entfernung zu deinem nächsten aktiven Flugplatz    {0} Felder
+AirCompare94	Flugplätze dieses Reichs, für die du Transit beantragen kannst    {0}
+AirScope94	Der Zugang gilt nur für den vereinbarten Flugplatz. Für jeden Flug gelten die Regeln von HUMANKIND.
+MineUnit95	Kosten je gelieferter Einheit
+MinePaid95	Der Betreiber zahlte {0} für den Bau und {1} an Gebühren und erhielt {2} Einheiten. Der Technologietransfer ist nicht eingerechnet.
+CreditPaid95	Gezahlte Zinsen    {0} ({1} % der ursprünglichen Kreditsumme)
+CreditPlan95	Bei Abschluss erwartete Zinsen    {0}
+HostAdvice95	Erschließe weitere Einnahmequellen, um deine Abhängigkeit zu verringern.
+AirAdvice95	Ein anderer Flughafen in der Nähe oder ein allgemeines Transportrecht kann diesen Transit ersetzen.
+Flows95	Gebühren und Mieten aus aktiven Verträgen
+AirGeneral95	Deine Transportrechte gelten bereits für dieses Reich. Der Bau eröffnet dir ein neues Flugziel.
+AirFuel95	Dir fehlt derzeit der Treibstoff, um diese Landebahn zu nutzen.
+AirClose95	Du hast bereits eine Landebahn in der Nähe. Vergleiche beide Standorte, bevor du den Bau finanzierst.
+NavRelations96	Prüfe die Amtszeiten, vergleiche deinen Einfluss und beginne einen Dialog mit einem Reich.
+NavFinance96	Verhandle über Hilfe oder einen Kredit oder besuche den Anleihemarkt.
+NavDefence96	Wähle eine Front zur Unterstützung, beantworte Hilferufe oder bilde eine Koalition.
+NavTrade96	Verhandle über Konzessionen und entscheide, wie du den Handel einschränkst.
+NavRecords96	Prüfe deine Hilfsabkommen, Zahlungen und die jüngsten diplomatischen Ereignisse.
+NavGrants96	Biete Hilfe ohne Rückzahlung an oder beantrage sie. Lege den Betrag pro Runde und die Dauer fest.
+NavAid96	Prüfe gewährte und erhaltene Hilfen und entscheide, ob die Zahlungen weiterlaufen sollen.
+NavReceipts96	Filtere Zahlungen in Concert nach Art oder Partner und vergleiche erhaltene und gezahlte Beträge.
+NavJournal96	Sieh dir die jüngsten Entscheidungen und Ereignisse an, die dein Reich betreffen.
+NavMandates96	Sieh dir die bekannten Regierungen an. Wähle zu Beginn jeder Amtszeit die Doktrin deines Reiches.
+NavInfluence96	Wähle einen Partner und vergleiche eure gegenseitige Abhängigkeit. Zeige auf die Balken, um die Gründe zu erfahren.
+NavLoans96	Verhandle über einen direkten Kredit, verfolge Rückzahlungen oder zeichne eine Staatsanleihe.
+NavFund96	Prüfe die Fondsanteile, beantrage einen Kredit oder stimme über Anträge anderer Mitglieder ab.
+NavMeasures96	Beschränke Käufe, Verkäufe oder den Transit. Prüfe geltende Maßnahmen und deine Importe.
+NavLeases96	Finanziere den Abbau, verhandle über Flughafenzugang oder prüfe ein erhaltenes Angebot.
+NavTalk96	Verfasse einen Vorschlag und prüfe vor dem Senden die Bedingungen.
+NavCoalition96	Schließe einen Verteidigungspakt oder prüfe die Verpflichtungen deiner Koalition.
+NavCongress96	Wähle einen Konflikt, um Sanktionen vorzuschlagen, abzustimmen oder den Beschluss des Kongresses einzusehen.
+NavProposal96	Wähle einen Partner und lege Betrag, Zinssatz und Laufzeit für dein Kreditangebot oder deinen Antrag fest.
+NavPortfolio96	Prüfe laufende Kredite, offene Angebote und abgeschlossene Vorgänge.
+NavMarket96	Mehrere Reiche finanzieren eine Anleihe per Auktion. Der Fonds ist davon unabhängig. Biete beim Emittenten. Für eigene Anleihen öffne Concert auf der Karte.
+NavCurrent96	Wähle einen Kredit, um den Tilgungsplan und die bisherigen Rückzahlungen zu sehen.
+NavOffers96	Prüfe die Bedingungen offener Vorschläge und beantworte erhaltene Angebote.
+NavArchive96	Sieh dir abgeschlossene Kredite und Angebote ohne Einigung an.
+NavDebts96	Zeige nur Kredite an, die du zurückzahlen musst. Der Betrag entspricht der Restschuld ohne Zinsen.
+NavSchedule96	Vergleiche für jede Runde die Tilgung, die Zinsen und die Restschuld.
+NavSites96	Wähle ein freies Vorkommen bei einem Partner und schlage eine Aufteilung der Produktion vor.
+NavContracts96	Öffne eine Konzession, um den Standort zu finden und die Produktionsbilanz zu prüfen.
+NavTasks96	Prüfe erhaltene Vorschläge und Entscheidungen, die du treffen musst.
+NavActive96	Prüfe Maßnahmen, die dich betreffen. Eigene Beschränkungen kannst du aufheben.
+NavImports96	Prüfe Käufe nach Lieferant. Der Verzicht auf einen boykottierten Kauf ist endgültig.
+NavTypes96	Wähle eine Zahlungsart, um die Belege und das Diagramm zu filtern.
+NavPartners96	Wähle einen Partner, um nur Zahlungen zwischen euren Reichen anzuzeigen.
+NavList96	Sieh dir für jede Zahlung die Runde, die Herkunft und den Betrag an.
+NavChart96	Zeige auf die Kurve, um Zahlungen und Nettoänderung in der gewählten Runde zu vergleichen.
+NavRunning96	Addiere die Zahlungen von der ersten angezeigten Runde bis einschließlich der Runde unter dem Mauszeiger.
+NavDaily96	Vergleiche die Zahlungen jeder Runde ohne die Beträge der vorherigen Runden.
+FundNeed96	Grenze für Finanzhilfe
+FundRich96	Dein Kassenbestand ist zu hoch für Hilfen aus dem Fonds.
+FundPath96	Der Fonds hilft Reichen in Finanznot. Öffne für einen normalen Kredit erst Finanzen und dann Kredite.
+AirValid96	Gültiger Standort
+AirChoose96	Klicke, um diesen Standort zu wählen. Du musst das Projekt noch bestätigen.
+AirCity96	Wähle ein Feld, das zu {0} gehört.
+AirCenter96	Der Flughafen kann das Stadtzentrum nicht ersetzen.
+AirGround96	Hier ist kein Flughafenprojekt verfügbar. Wähle ein anderes Feld.
+AirFog96	Zeige auf ein sichtbares Feld der gewählten Stadt.
+AirOther96	Dieses Feld gehört zu einer anderen Stadt. Kehre zum Kostenvoranschlag zurück, um die Stadt zu wechseln.
+AirFunds96	Standort wählbar. Dein Geld reicht für deinen Anteil nicht aus. Passe die Aufteilung an.
+MapMove96	Ziehe die Karte mit der Maus oder nutze die Pfeiltasten. Zoome mit dem Mausrad.
+TradeNone99	Keine Einfuhren von diesem Partner.
+TradeBought99	Gekaufte Zugänge
+TradeDelivered99	Geliefert
+TradeCost99	Rückkaufpreis ca.
+TradeRules99	Hier stehen bilaterale Maßnahmen. Gemeinsame Sanktionen findest du im Kongress.
+FundCap101	Andere Mitglieder müssen einzahlen, bevor du deinen Anteil erhöhen kannst.
+FundPaid101	Nächste Einzahlung ab der nächsten Runde.
+FundReach101	Nächstes Stimmgewicht
+FundEffect101	Ab zwei Fondsmitgliedern zählt dein Anteil am Ende der letzten Runde für Gesetze und Krisen im Kongress. Der Aurabonus steigt mit dem Kapital bis 10 000. Dann bringen 10 % Anteil 0,4 % Aura. Höchstens 2,4 %. Abstimmungen im Fonds sind davon unabhängig.
+FundTerms101	Eine Einzahlung pro Runde. Nach der Gründung darf dein Anteil nach einer Einzahlung höchstens 60 % betragen.
+FundIdle101	Aura in diesem Kongress nicht verfügbar.
+HistoryGone103	{0} (untergegangen)
+HistoryTip103	Dieses Reich ist untergegangen. Du kannst die Akte weiterhin im Archiv einsehen. Diplomatischer Kontakt ist nicht mehr möglich.
+FundBlocked103	Finanzierung vom Kongress ausgesetzt
+FundFreeze103	Sanktionen setzen neue Kredite und weitere Auszahlungen aus. Rückzahlungen laufen weiter. Auf Stufe III ruhen auch das Stimmrecht im Fonds und der Aurabonus im Kongress.
+FundLimits103	Die Nothilfe beträgt bis zum Doppelten deines Anteils, die Sanierungshilfe bis zum Fünffachen. Der Betrag hängt von den Reserven und deiner Zahlungsfähigkeit ab. Pro Runde fallen 1 % Zinsen auf die Restschuld an.
+FundRisk103	Kapital im Zahlungsausfall {0}    Verlorenes Kapital {1}
+FundExit103	Geschätzter Wert deines Anteils beim Austritt   {0}. Forderungen aus ausgefallenen Krediten zählen nicht mit. Laufende Verpflichtungen können die Auszahlung verzögern.
+Recovery103	Eingefrorene Schulden {0}    Verbleibende Inkassorunden {1}
+RecoveryTip103	Es fallen keine weiteren Zinsen an. Nach den laufenden Raten wird die Schuld möglichst vollständig getilgt. Reicht das Geld nicht aus, wird die Hälfte der verfügbaren Mittel zur Tilgung verwendet. Nach Ablauf der Frist verliert der Kreditgeber das ausstehende Kapital.
+Loss103	Verlorenes Kapital {0}
+H150	Endgültiger Zahlungsausfall
+H151	noch ausstehender Betrag {0}
+H152	Nach einem Verlust des Fonds kannst du ab Runde {0} erneut einen Antrag stellen
+FundHistory104	Gesamtverluste des Fonds aus Krediten an dieses Reich   {0}    Letzter Verlust in Runde {1}
+InviteUnavailable104	Einladung nicht verfügbar
+TreasuryRoom104	Diese Zahlung würde das Limit deiner Schatzkammer überschreiten. Gib mindestens {0} aus, um sie zu erhalten.
+MineHidden108	Um das Vorkommen zu finden, müssen der Ort und sein Eigentümer bekannt sein.
+MineYield108	{0} pro Runde
+MineBuilt108	Erschlossen
+MinePlan108	Bau erforderlich
+MineOffer108	Angebot von {0}
+MineReply108	Gegenangebot gesendet
+AirTown108	Stadt wählen
+FundFound108	Fonds gründen
+FundFirst108	Deine Einzahlung bildet das Startkapital. Für den Aurabonus im Kongress sind zwei aktive Mitglieder nötig.
+FundUnknown108	Unbekannte Mitglieder
+FundLenders108	Für Kredit nötige bekannte Stimmberechtigte   {0}/2
+FundRange108	Einzahlung   {0} bis {1}
+FundAfterCash108	Schatzkammer nach Einzahlung
+FundAfterPart108	Dein Anteil nach Einzahlung
+FundAura108	Geschätzte Aura im Kongress
+FundLoan108	Kredit aufnehmen
+Cancel108	Abbrechen
+MineTo108	Dein Angebot an {0}
+LbFull	Vollständig
+LbCustom	Benutzerdefiniert
+LbOff	Deaktiviert
+LbScope	Für alle Reiche bis zum Spielende. Die Spieleinstellungen haben Vorrang.
+LbInactive	In dieser Partie bleiben alle Funktionen von Concert ausgeschaltet.
+LbSummary	{0} von 9 Optionen aktiv
+LbCredit	Direkte Kredite
+LbFund	Internationaler Fonds
+LbTrade	Handelssanktionen
+LbCongress	Kongresssanktionen
+LbSupport	Unterstützung und Koalitionen
+LbMines	Rohstoffkonzessionen
+LbApply	Übernehmen
+LbNeeds	Fonds und kollektive Sanktionen erfordern den Kongress. Der friedliche Modus schränkt die militärische Unterstützung ein.
+Bonds109	Staatsanleihen ({0})
+IssueMine109	Meine Anleihen
+IssueLive109	Offen
+IssuePast109	Archiv
+IssueNone109	Keine früheren Anleihen
+IssueFail109	Ausgabe gescheitert
+IssueBid109	Dein Gebot über {0} zu mindestens {1} % pro Runde
+IssueUntil109	Rückzug bis einschließlich Runde {0}. Ergebnis in Runde {1}.
+IssueCost109	Du verleihst den angenommenen Betrag zum einheitlichen Zins. Wird der Mindestbetrag von {0} verfehlt, zahlst du nichts.
+IssueHeld109	Du hast bereits {0} geboten. Ziehe deine Gebote zurück oder warte bis Runde {1}, um die Bedingungen neu zu prüfen.
+IssueSoon109	Weitere Ausgabe erst nächste Runde
+IssueTwo109	Weniger als zwei geeignete Kreditgeber
+IssueWait109	Kreditantrag offen
+IssueScore109	Mindestbonität 55/100
+IssueStability109	Stabilität oder Zahlungsstatus unzureichend
+IssueDeficit109	Haushaltsdefizit
+IssueCurrent109	Eigene Ausgabe läuft
+IssueDebt109	Eigene Staatsanleihe noch nicht getilgt
+IssuePeer109	Kredit zwischen diesen Reichen gesperrt
+IssueFree109	Weniger als 20 frei für Gebote
+IssueSize109	Kreditrahmen unter dem Minimum von 80
+Received109	Kredit getilgt und {0} Zinsen erhalten
+Paid109	Kredit getilgt und {0} Zinsen gezahlt
+NoLoan109	Keine laufenden Kredite mit {0}
+ClosedLoan109	Der Vorgang ist abgeschlossen.
+LoanCount109	Die Zahlen in den Reitern geben die Anzahl der Vorgänge an.
+LoanEmpty109	Keine Einträge in dieser Kategorie
+Tranche109	Anleiheanteil
+LbYes	Ja
+LbNo	Nein
+LbFullHelp	Aktiviere für alle Reiche sämtliche Funktionen, die die Spieleinstellungen erlauben.
+LbCustomHelp	Wähle die Funktionen für alle Reiche oder stelle deine letzte Auswahl wieder her.
+LbOffHelp	Spiele diese Partie ohne Concert.
+LbAidHint	Biete Zuschüsse pro Runde an oder bitte darum. Auch in Friedenszeiten, ohne Rückzahlung.
+LbCreditHint	Handle direkte Kredite zwischen Reichen aus. Staatsanleihen und Fonds sind davon unabhängig.
+LbBondsHint	Gib Anleihen aus oder zeichne sie. Aktiver Kongress und ein Reich im Industriezeitalter nötig.
+LbFundHint	Zahle in den Fonds ein und beantrage Kredite. Der Kongress muss aktiv sein.
+LbTradeHint	Schränke Käufe, Verkäufe oder Transit mit einem Reich ohne Abstimmung im Kongress ein.
+LbCongressHint	Schlage im Kongress Sanktionen gegen einen Angreifer vor oder stimme darüber ab.
+LbSupportHint	Bilde Koalitionen und hilf einem Reich im Krieg. Der friedliche Modus begrenzt militärische Hilfe.
+LbMinesHint	Finanziere den Abbau eines freien Vorkommens bei einem Partner und teile den Ertrag.
+LbAirHint	Finanziere einen Flughafen beim Partner oder miete Transitrechte an einem bestehenden Flughafen.
+RequiredMods115	Für diesen Spielstand fehlen folgende Erweiterungen oder ihre Version stimmt nicht.    {0}
+OpposedSupport115	Du unterstützt bereits die Gegenseite.
+VoteMax115	Wie weit willst du gehen?
+VoteLower115	Deine Stimme zählt auch für niedrigere Stufen.
+VoteFor115	Für Stufe {0} stimmen
+VoteImpact115	Maßnahmen auf Stufe {0}
+VoteKnown115	Bekannte Unterzeichner   {0}
+VoteAtWar115	Laufender Konflikt
+VoteAgainst115	Keine Sanktionen
+FundDelta115	Auragewinn im Kongress durch Beitrag
+FundSolo115	Zwei aktive Mitglieder nötig
+FlowContract115	Nach Vertrag
+FlowLast115	Letzte Zahlung
+FlowFirst115	Erste Zahlung
+FlowNext115	Nächste Fälligkeit
+FundDeltaHint115	Der Zuwachs misst die Bonusänderung für aktive Anteile ohne ausstehende Rückzüge. Bei laufenden Abstimmungen bleibt das Stimmgewicht gleich.
+TalkDebt115	Ihr schuldet uns {0}. Wir schulden euch {1}. Die Beträge enthalten keine Zinsen.
+TalkAid115	Laufende Hilfsabkommen zwischen unseren Reichen   {0}
+TalkPact115	Verteidigungspakt mit {0}
+TalkCall115	Hilferuf gegen {0}
+TalkFunds115	Ich gebe euch {0} für den Kampf gegen {1}
+TalkLessons115	Ausbilderbudget von {0} gegen {1}
+TalkResearch115	Forschungsbudget von {0} gegen {1}
+VoteFinance115	Die Unterzeichner setzen Hilfen und neue Kredite mit {0} aus. Rückzahlungen laufen weiter.
+VoteTrade115	Die Unterzeichner setzen Hilfen, neue Kredite, Handel mit strategischen Ressourcen, Konzessionen und Transporte mit {0} aus.
+VoteBreak115	Die Unterzeichner stoppen Hilfen, neue Kredite, Konzessionen, Transporte und jeden Handel mit {0}. Botschaftsabkommen werden aufgehoben.
+AwaitReply116	Antwort von {0} ausstehend
+LastDelivery116	Rechte enden in Runde {0}
+BondUnavailable116	Bei Abschluss war der Markt nicht verfügbar.
+BondGrade116	Die Bonität des Emittenten sank vor Abschluss.
+BondIneligible116	Der Emittent erfüllte die Kreditbedingungen nicht mehr.
+BondNeedEnded116	Bei Abschluss war der Kredit unnötig oder zu teuer.
+BondShortfall116	Die gültigen Gebote erreichten bei Abschluss den Mindestbetrag nicht.
+BondSettlement116	Abwicklung fehlgeschlagen. Es wurde nichts ausgezahlt.
+AirBuilder116	Bauherr
+AirShare116	Anteil des Gastgebers
+AirDate116	Bei sofortiger Eröffnung Zugang bis einschließlich Runde {0}
+AirRules116	{0} erhält ab Eröffnung Zugang. Der Gastgeber behält den Flughafen, erhält aber keine Technologie.
+AirSplit116	Nur die Geldkosten werden geteilt. Der Bauherr stellt die nötige Bevölkerung, den Einfluss und die Ressourcen. Der Gastgeber darf ein Gegenangebot machen.
+BatchSelect117	Auswählen
+BatchAll117	Alle auswählen
+BatchHint117	Wählt zuerst einen Eintrag. Gleicher Partner und gleiche Rolle.
+BatchSign117	Bei Unterzeichnung
+Board117	Interventionen
+BoardTerms117	Betrag / Frist
+BoardAttack117	Angriff durch {0}
+FundPair117	Bei 2 aktiven Mitgliedern gibt es nur Nothilfe. Dafür ist 1 Ja-Stimme des anderen Mitglieds nötig.
+PactNeutral117	Neutral wegen unvereinbarer Bündnisse
+PactAdmission117	Krieg, offene Feindschaft oder schwere Sanktionen zwischen Unterzeichnern.
+BatchResult117	Bestätigt {0}/{1}
+StopAid118	Hilfen und neue Kredite ausgesetzt
+StopFund118	Fondsmittel eingefroren
+StopRes118	Embargo auf strategische Rohstoffe
+StopTransit118	Konzessionen und Transit begrenzt
+StopTrade118	Vollständiges Handelsembargo
+StopEmbassy118	Botschaftsabkommen aufgehoben
+Kept118	Geltende Abkommen
+KeptShort118	Frieden, Nichtangriff, Rückzahlungen
+StopVote118	Das betroffene Reich verliert sein Stimmrecht im Fonds und seinen Aurabonus im Kongress.
+KeptDetail118	Frieden und Nichtangriffspakte können weiterhin ausgehandelt werden. Rückzahlungen laufen weiter.
+FundVoters118	Nicht genug bekannte Stimmberechtigte für Nothilfe
+FundSuggested118	Empfohlener Betrag   {0}
+FundCompare118	Antrag {0}    Obergrenze {1}    Zur Abstimmung {2}
+FundBounds118	Der kleinste Wert gilt.\nVerfügbar {0}\nAnteil × 2 = {1}\nRückzahlungsfähigkeit × 5 = {2}\nHöchstbetrag {3}
+FundCapital118	Vom aktiven Kapital ({0} %, mindestens 100)   {1}\n2 aktive Mitglieder 15 %\n3–4    20 %\nab 5    25 %
+FreezeDraw118	Keine neuen Fondskredite oder weiteren Auszahlungen an das betroffene Reich.
+AudienceRetry119	Audienz nicht verfügbar. Erneut über Depeschen versuchen.
+NoPeerMail119	Keine Anfragen dieses Reichs.
+AidNames119	Namen sind in der Hilfsübersicht auf der Karte sichtbar.
+FundFill119	Trägt den Betrag ohne Absenden ein. Er ist änderbar und deckt die Lücke bis zur Schwelle, höchstens bis zum Kreditlimit.
+Offensive119	Unterzeichner dürfen sich keinem Angriff des Ziels anschließen.
+Reserved119	Hilfe für diesen Partner bereits zugesagt. Der Kriegseintritt ist eine eigene Entscheidung.
+Coattacker119	Angriff mit {0}
+Preview119	Vorschau. Der Antrag eröffnet die Abstimmung, ohne eine Stimme abzugeben.
+Info120	Zur Info
+Action120	Zu erledigen
+AutoEnd120	Letzte gültige Runde {0}. Die Rechte enden automatisch in Runde {1}.
+NoRenew120	Keine Aktion nötig. Keine automatische Verlängerung. Eine Pause verschiebt das Ende nicht.

@@ -1,0 +1,1385 @@
+A001	Koncert narodów
+A002	Stosunki
+A003	Finanse
+A004	Obrona
+A005	Handel
+A006	Rejestry
+A007	Pomoc
+A008	Umowy o pomocy
+A009	Pokwitowania
+A010	Dziennik
+A011	Kadencje
+A012	Wpływ
+A013	Pożyczki
+A014	Fundusz
+A015	Pakty i interwencje
+A016	Sankcje
+A017	Koncesje
+A018	Dialog
+A019	Pokój
+A020	Sojusz
+A021	Wasalstwo
+A022	Wspólny senior
+A023	Stosunki zagraniczne
+A024	Wojna
+A025	Kontakt
+A026	Misja
+A027	Ty
+A028	Imperium
+A029	Skarbiec
+Turn	Tura {0}
+TurnShort	T{0}
+Economy	{0}   /   {1} na turę
+WelcomeTurn	Dyplomacja   /   Tura {0}
+A034	Twoi wysłannicy mogą negocjować pakty, finansować sojusznika lub eksploatować złoża za granicą. Inne imperia mają te same możliwości i negocjują też między sobą.
+A035	Płatności zmienią stan skarbców. Kolejne zapisy gry będą zawierać umowy. Zachowaj kopię pierwotnego zapisu.
+A036	Później
+A037	Włącz w tej rozgrywce
+A038	Zamknij
+A039	Oczekiwanie na twoją turę…
+A040	Płatności wstrzymane. Zachowaj poprzedni zapis gry i sprawdź dziennik BepInEx.
+A041	Trwa analiza propozycji…
+A042	Brak spraw do rozstrzygnięcia
+A043	Jeden dział wymaga twojej decyzji
+Pending	Działy wymagające twojej decyzji   {0}
+A045	Trwa podejmowanie decyzji…
+A046	Decyzja zapisana
+A047	Odmowa. Sprawdź umowę, turę i saldo.
+A048	Przed wznowieniem sprawdź oba skarbce
+A049	Potwierdź
+A050	Kliknij ponownie „Potwierdź”, aby zatwierdzić decyzję.
+A051	Przyjmij
+A052	Odmów
+A053	Odrzuć
+A054	Kontroferta
+A055	Wypowiedz
+A056	Wycofaj
+A057	Wstecz
+A058	Dalej
+DealNumber	Nr {0}
+Pages	Pozycje {0}    /    Strona {1} z {2}
+A061	Rząd tymczasowy
+Countries	Imperia   /   {0}
+A063	Negocjacje są możliwe po pierwszym kontakcie.
+Mandate	{0}   Kadencja {1} od T{2}
+A065	Decyzje odroczone
+CurrentPolicy	Obecna doktryna   {0}
+A067	Zatwierdź na tę kadencję
+A068	Umowy i długi wiążą państwo. Nowy rząd może renegocjować ich warunki.
+A069	Ty decydujesz o działaniach imperium. Po zmianie władzy możesz ponownie wybrać doktrynę.
+A070	Nazwa określa rząd w Concert. Awatar w HUMANKIND pozostaje bez zmian.
+InfluenceEstimate	Twój szacowany wpływ   /   {0}%
+InfluenceWeight	Waga po uwzględnieniu doktryny drugiej strony    {0}%    /    {1}
+A073	Zależność
+A074	Twoja
+A075	Drugiej strony (szac.)
+A076	Finansowanie
+A077	Kredyt
+A078	Ochrona
+A079	Zaopatrzenie
+A080	Znajdź drugie źródło finansowania lub zmniejsz otrzymywane wpłaty.
+A081	Poproś o odroczenie lub znajdź innego pożyczkodawcę, który wykupi dług.
+A082	Wystąpienie z paktu osłabia ochronę. Porównaj inne gwarancje.
+A083	Kupuj u różnych dostawców lub uruchom produkcję w innym miejscu.
+A084	Podczas wojny walczące strony tracą na siebie wpływ.
+A085	Żadne zobowiązanie nie uzależnia cię obecnie od tego imperium.
+A086	Dziennik wskazuje wezwania, przy których wpływ zmienił odpowiedź.
+AidPower	Szacowana zależność od twojej pomocy    {0}%
+AidNeed	Twoja zależność od pomocy tego imperium    {0}%
+A089	Wojna wstrzymuje bezpośrednie płatności między waszymi imperiami.
+A090	Kwota na turę
+A091	Liczba tur  (od 1 do 30)
+A092	Wniosek o pomoc na wyłączność
+A093	Można łączyć pomoc z kilku źródeł
+AidTotal	Przewidywana suma  {0}    /    Pierwsza wpłata po zawarciu umowy.
+A095	Umowa zastępuje pozostałą otrzymywaną pomoc.
+A096	Każda ze stron może wstrzymać kolejne wpłaty.
+A097	Podaj prawidłową kwotę i czas trwania.
+A098	Zaoferuj pomoc
+A099	Poproś o pomoc
+A100	Brak aktywnych umów o pomocy. Wpłaty znajdziesz w sekcji „Pokwitowania”.
+A101	Brak potwierdzonych wpłat.
+A102	Brak wydarzeń dyplomatycznych.
+A103	W toku
+A104	Do decyzji
+A105	Oczekuje
+AidLine	{0} na turę    wypłacono {1}/{2}    {3}
+A107	Na wyłączność
+AidCounter	Warunki pomocy   {0} × {1}
+A109	Rada obrony
+A110	Rząd
+B001	Kapitał
+B002	Odsetki na turę (%)
+B003	Liczba rat
+B004	Nowa oferta
+MyLoans	Moje pożyczki ({0})
+RatingAndDue	Ocena {0}/100   Najbliższe płatności {1}
+B007	Brak partnerów w stanie pokoju.
+LoanQuote	Przewidywana suma    {0}    /    Odsetki    {1}\nStała stopa od pozostałego kapitału. Pierwsza rata w następnej turze.
+B009	Kapitał od liczby rat do 1 000 000. Stopa 0–12%. Okres spłaty od 2 do 40 tur.
+B010	Wojna wstrzymuje płatności między przeciwnikami. Brak spłaty trzech kolejnych rat oznacza niewypłacalność.
+B011	Zaoferuj pożyczkę
+B012	Poproś o pożyczkę
+B013	Brak aktywnych pożyczek i wniosków.
+LoanTerms	Kapitał {0}    /    Stopa {1}%    /    Liczba tur {2}    /    Przewidywana suma {3}
+B015	Zawarcie umowy jest niemożliwe do końca konfliktu.
+B016	Złóż kontrofertę
+LoanRevised	Nowa suma    {0}
+B018	Wycofaj ofertę
+LoanDetails	Pozostały kapitał {0}    Należne odsetki {1}    Zaległy kapitał {2}\nSpłacono {3}
+B020	Przyznaj 2 tury bez odsetek
+B021	Poproś o odroczenie
+Payoff	Spłać {0}
+B023	Wstrzymaj i ryzykuj niewypłacalność
+Buyout	Dług wykupi {0}
+B025	Stopa %
+B026	Okres
+Refinance	Poproś o wykup długu {0}
+B028	Nowy pożyczkodawca spłaca poprzedniego wraz z odsetkami.
+FundEquity	Kapitał funduszu
+Dockets	Wnioski ({0})
+Rating	Ocena    {0} / 100
+B032	Fundusz stabilizacyjny
+B033	Dołącz od epoki przemysłowej. Dwóch aktywnych członków może sfinansować pomoc awaryjną. Program naprawczy wymaga epoki współczesnej i co najmniej trzech aktywnych członków.
+FundStats	Kasa {0}    Dostępne {1}    Należności {2}    Twój udział {3}
+MemberCount	Znani członkowie   {1}/{0}      Kapitał   {2}
+Quota	Udział {0}
+B037	Trwa wystąpienie
+B038	Brak kontaktu z członkami. Wkłady poszczególnych członków są poufne.
+B039	Środki na rozpatrywane wnioski są zarezerwowane. Chronione są wycofywane udziały i 20% czynnego kapitału. Przy wystąpieniu pomija się pożyczki niewypłacalnych dłużników. Późniejsze spłaty zostają w kasie.
+B040	Pierwsza wpłata od 10.
+B041	Przystąp i wpłać
+B042	Prawo głosu zawieszone. Spłać długi. Tylko wcześniejsze wnioski mogą jeszcze opóźnić wystąpienie.
+B043	Zgłoś wystąpienie
+B044	Twój udział zostanie wydzielony. Obecne zobowiązania mogą opóźnić zwrot lub zmniejszyć jego kwotę.
+B045	Pilna pomoc   /   jedna wypłata
+B046	Program naprawczy   /   trzy transze
+Programme	Każdą transzę spłacasz przez 10 tur przy stopie 1% na turę. Co dwie tury saldo netto musi wynosić co najmniej {0}, bez zaległości w spłacie. Po trzech nieudanych kontrolach wypłaty ustają.
+B048	Spłata przez 8 tur z odsetkami 1% na turę. Po przekroczeniu limitu otrzymasz kontrofertę.
+B049	Poproś o kontrofertę
+B050	Poddaj pod głosowanie
+B051	Brak wniosków do rozpatrzenia.
+B052	Program naprawczy
+B053	Pilna pomoc
+CaseAmount	Wniosek {0}    Oferta {1}    Wypłata {2}    Ocena początkowa {3}/100
+Ballot	Głosy {0} / {1}    Kworum {2}    Za {3}%    Większość bezwzględna
+RecoveryGoal	Docelowe saldo netto {0} i brak zaległości. Trzy transze, każda na 10 tur przy stopie 1% na turę.
+B057	Jedna wypłata na 8 tur przy stopie 1% na turę. Połowa siły głosów zależy od udziałów, druga jest dzielona po równo.
+B058	Przyjmij środki
+B059	Głosuj za
+B060	Głosuj przeciw
+B061	Twoje imperium nie głosuje nad własnym wnioskiem.
+B062	Prawo głosu zawieszone.
+B063	Głos zapisany.
+B064	Wypłaty wstrzymane
+DefaultBalance	Niewypłacalność    {0}
+B066	Rata niespłacona w czasie moratorium
+NextPayment	Rata w T{0}    {1}
+ReplyDate	odpowiedź przed T{0}
+C001	Obrona zbiorowa
+C002	Konflikty
+Calls	Wezwania   ({0})
+C004	Utwórz pakt obronny
+C005	Gdy członek paktu zostanie zaatakowany, wszyscy otrzymują wezwanie. Każdy wybiera swój wkład. Udział w ofensywie lub wojnie rozpoczętej przed przystąpieniem jest dobrowolny. Wystąpienie może osłabić gwarancje.
+C006	Musisz znać dwa inne imperia, które nie prowadzą wojny.
+C007	Poproś o oba podpisy
+C008	Wymagana jest jednomyślność. Każde imperium może należeć do jednego paktu. Wszyscy trzej partnerzy muszą żyć w pokoju.
+PactNo	Pakt nr {0}
+ActiveSince	W mocy od T{0}
+C011	Ratyfikacja
+VotesCount	{0} z {1}
+C013	Możesz przekazać środki, wysłać misję lub przystąpić do wojny. Odmowa pomocy w obronie podważa zaufanie.
+C014	Ratyfikuj
+C015	Zaproś do paktu
+C016	Opuść pakt
+C017	Twoje wystąpienie spowoduje rozwiązanie paktu.
+C018	Instruktorzy
+C019	Badania
+C020	Przystąpienie do wojny
+C021	Odpowiedź
+C022	Budżet
+C023	Bezpośrednia wpłata. Darczyńca nie włącza się do wojny.
+C024	Doświadczenie jednostki
+C025	Znana technologia
+MissionPrice	{0} / {1} za punkt   Maks. budżet {2}
+C027	Wnieś wkład
+C028	Zaproponuj
+C029	Brak odpowiedniego frontu
+C030	Poproś członka paktu o wsparcie w wojnie lub zaoferuj pośrednią pomoc walczącej potędze. Otwarte prośby znajdziesz w sekcji „Wezwania”.
+FrontStart	Od T{0}   Inicjator {1}
+C032	Sojusznik sam wybiera formę interwencji. Kampania ofensywna nie zobowiązuje pozostałych członków do udziału.
+C033	Wezwij na pomoc
+SupportTerms	Zaoferuj pośrednie wsparcie dla imperium {0}. Odbiorca musi wyrazić zgodę. Misje wymagają dostępnej jednostki lub trwających badań nad znaną ci technologią.
+C035	Brak zarejestrowanych wezwań.
+C036	Wsparcie pośrednie
+C037	Dobrowolne wsparcie
+SupportParties	Wsparcie    {0}   →   {1}    /    Przeciwnik    {2}
+C039	Formalne wypowiedzenie wojny oznacza bezpośredni udział w konflikcie.
+C040	Inne formy wsparcia pozostają dostępne.
+C041	Wypowiedz wojnę
+C042	Odrzuć wezwanie
+EffortBudget	{0}    /    Budżet {1}
+Received	Otrzymano {0}
+C045	Przyjmij wsparcie
+C046	Odrzucenie wezwania do obrony lub brak odpowiedzi w terminie obniża zaufanie. Nadal obowiązują zasady sojuszu z gry.
+ResourceNo	Zasób {0}
+C048	Dobra luksusowe
+C049	Zasoby strategiczne
+C050	Wszystkie zasoby
+C051	Nowa sankcja
+Rules	W mocy   ({0})
+Imports	Import   ({0})
+C054	Brak dostępnych stosunków handlowych.
+C055	Wstrzymaj zakupy
+C056	Zawieś sprzedaż
+C057	Zablokuj tranzyt
+C058	Wszystkie
+C059	Luksusowe
+C060	Strategiczne
+C061	Jeden zasób
+C062	Czas trwania w turach
+RouteCount	Szlaki między znanymi imperiami na twoim terytorium    {0}. Trasa okrężna może ominąć sankcję.
+C064	Nowe zakupy zostaną zablokowane w wybranym kierunku. Nabyte prawa dostępu pozostaną w mocy.
+C065	Zakupy zbiorcze w tej kategorii również będą niedostępne.
+C066	Nałóż sankcję
+C067	Czas trwania od 1 do 30 tur. Sankcję można znieść wcześniej.
+C068	Brak sankcji dotyczących twojego imperium.
+RuleScope	{0}    Cel {1}   Koniec na początku tury {2}
+NewSales	{0} (Dotyczy nowych zakupów)
+C071	Zaproszono cię do nałożenia tej samej sankcji. Możesz ją znieść niezależnie od innych członków.
+C072	Dołącz
+C073	Zgodnie z zasadami handlu w grze opłacony import i szlaki omijające zamknięte terytorium pozostają dostępne.
+Partners	Partnerzy    {0}    /    Zaproszenia    {1}
+Loss	Porzucone prawa dostępu {0}   Utracone dostawy {1}
+C076	Zaproś do sankcji
+C077	Znieś sankcję
+C078	Sprawdź istniejące zakupy
+C079	Nie znaleziono zakupów ani dostaw w handlu ze znanymi imperiami.
+Supplies	Zakupione prawa {0}    Dostarczono {1}    Łącznie praw {2}
+Estimate	Szacowany koszt ponownego zakupu    {0}    /    Cena może się zmienić.
+C082	Możesz zrezygnować tylko z zakupów objętych twoim bojkotem.
+C083	Rezygnacja anuluje zakupy bez zwrotu kosztów. Zakończenie bojkotu nie przywróci utraconego dostępu.
+DropAccess	Porzuć zakupione prawa dostępu ({0})
+C085	Bojkot zakupów
+C086	Ograniczenie sprzedaży
+C087	Zakaz tranzytu
+D001	Złoże
+D002	Konie
+D003	Miedź
+D004	Żelazo
+D005	Węgiel
+D006	Saletra
+D007	Ropa naftowa
+D008	Aluminium
+D009	Uran
+Sites	Złoża  ({0})
+MySites	Moje koncesje  ({0})
+D012	Brak dostępnych złóż
+D013	Brak koncesji do zarządzania
+D014	Operator musi zbadać pole i znać technologię wydobycia. Gospodarz może podpisać umowę bez tej technologii. Wymagany jest pokój i wolne złoże.\n\nGranice pozostają bez zmian. Operator kieruje budową i może wstrzymywać lub wznawiać eksploatację.
+SiteTitle	{0} / {1}   Pole {2}
+D016	Obie strony znają technologię wydobycia.
+D017	Zapewniasz wiedzę, której brakuje gospodarzowi.
+Building	Kierujesz budową.\nGospodarz otrzyma {0} za prace i zachowa obiekt. Planowana produkcja    {1} na turę.
+D019	Opłata za turę produkcji
+D020	Udział operatora
+ChangeShare	{0}%    /    Zmień
+D022	Brak produkcji oznacza brak opłaty. Podział dotyczy sumy dotychczasowych dostaw.
+D023	Sprawdź saldo, opłatę od 0 do 100 000 i czas trwania od 2 do 60 tur.
+D024	Zaproponuj koncesję
+D025	Po podpisaniu umowy przez obie strony płacisz za budowę. Opłata zależy od produkcji.
+LeaseTitle	Nr {0} {1}    Pole {2}   {3}
+D027	Jesteś operatorem
+D028	Jesteś gospodarzem
+D029	Zakończona
+LeaseParties	Operator    {0}    /    Gospodarz    {1}
+LeaseTerms	Budowa {0}    Opłata {1} za turę produkcji    Liczba tur {2}\nOperator {3}%    Gospodarz {4}%
+EndAt	Koniec na początku T{0}
+LeaseOutput	Łączna produkcja    {0}    /    Operator    {1}    /    Gospodarz    {2}\nWniesione opłaty    {3}
+D034	Koncesja wygasła przed rozpoczęciem budowy.
+D035	Kontroferta    /    Opłata i udział
+OperatorShare	Operator   {0}%
+D037	Wyślij kontrofertę
+D038	Po zawarciu umowy operator płaci i rozpoczyna się budowa.
+D039	Gospodarz zachowuje obiekt. Opłata za pierwszą turę produkcji jest naliczana przy uruchomieniu.
+BuildFee	Buduj   {0} + {1} przy produkcji
+D041	Wznów eksploatację
+D042	Wstrzymaj eksploatację
+D043	Wypowiedz koncesję
+D044	zaokrąglono na korzyść operatora
+OutputSplit	Wyprodukowano {0} jednostek    /    operator {1}    /    gospodarz {2}
+BuildCap	Koszt początkowy    do {0}    /    Limit umowy    {1}
+E001	Urzędujący rząd
+E002	Pierwsza kadencja
+E003	Nieustalony
+E004	Mała rada
+E005	Autokracja
+E006	Arystokracja
+E007	Republika
+E008	Monarchia
+E009	Monarchia absolutna
+E010	Monarchia konstytucyjna
+E011	Państwo jednopartyjne
+E012	Republika demokratyczna
+E013	Oligarchia
+E014	Niezależność
+E015	Bezpieczeństwo zbiorowe
+E016	Równowaga regionalna
+E017	Solidarność
+E018	Wierność traktatom
+E019	Ekspansja
+E020	Otwarty handel
+E021	Oportunizm
+E022	Sojusz ochronny
+E023	Neutralność
+E024	Obrona zasad
+E025	Odwet
+E026	Hegemonia
+E027	Ogranicz zależność od jednego partnera
+E028	Połącz siły obronne i podziel koszty
+E029	Powstrzymaj rywala bez udziału w odległych wojnach
+E030	Wspieraj zagrożonych partnerów
+E031	Dotrzymuj udzielonych gwarancji
+E032	Zaryzykuj ofensywę, by zdobyć terytorium
+E033	Utrzymuj otwarte szlaki i inwestuj
+E034	Zmień stronę w zamian za lepszą ofertę
+E035	Zapewnij sobie ochronę potężnego partnera
+E036	Ogranicz zobowiązania wojenne
+E037	Wybieraj partnerów o podobnych instytucjach
+E038	Uzbrój się ponownie po porażce
+E039	Przyciągaj państwa klienckie kredytem i gwarancjami
+E040	Wybrano kierunek polityki
+E041	Tymczasowy rząd rewolucyjny
+E042	zobowiązania zachowane
+E043	Renegocjuj warunki i chroń skarbiec
+E044	Wycofaj się i szukaj porozumienia
+E045	Przywróć porządek publiczny
+E046	Odbudowa po stabilizacji
+E047	Kryzys
+E048	Wyjście z kryzysu
+E049	Koniec rewolucji
+E050	Reforma ustrojowa
+E051	Kryzys polityczny
+TermNo	Kadencja {0}
+E053	wybierz kierunek polityki
+E054	Nowa epoka
+E055	ponowna ocena partnerów
+E056	Powrót do dyplomacji
+EmpireNo	Imperium {0}
+QGive	Oferuję wam pomoc w wysokości {0} na turę na okres {1} tur
+QAsk	Czy możecie mi płacić {0} na turę przez okres {1} tur?
+QLoan	Pożyczę wam {0} na {1}% na okres {2} tur
+QBorrow	Pożyczcie mi {0} na {1}% na okres {2} tur
+QGrace	Odroczcie mi spłatę pożyczki nr {0}
+QMine	Chcemy eksploatować pole {0} za {1} na turę przez okres {2} tur, z udziałem {3}% dla nas
+QPact	Zawrzyjmy pakt obronny z imperium {0}
+QCall	Pomóżcie mi w walce z imperium {0}
+QFunds	Przekażę wam {0} na walkę z imperium {1}
+QLessons	Przeznaczę dla was {0} na instruktorów do walki z imperium {1}
+QResearch	Przeznaczę dla was {0} na badania do walki z imperium {1}
+QInfluence	Jaki mam wpływ?
+QDoctrine	Jakie są wasze cele?
+QBalance	Ile wynosi mój dług wobec was?
+QReasons	Ostatnia umowa
+QBoycott	Bojkotuję wasze zasoby strategiczne na okres {0} tur
+QLuxury	Bojkotuję wasze dobra luksusowe na okres {0} tur
+QAll	Bojkotuję wszystkie wasze zasoby na okres {0} tur
+QExclusive	Oferuję wam pomoc na wyłączność w wysokości {0} na turę na okres {1} tur
+QRequestExclusive	Proszę was o pomoc na wyłączność w wysokości {0} na turę na okres {1} tur
+QWelcome	Witajcie
+F001	Dotacja
+F002	Prośba o pomoc
+F003	Udziel pożyczki
+F004	Zaciągnij pożyczkę
+F005	Odroczenie
+F006	Koncesja
+F007	Pakt
+F008	Wezwanie
+F009	Doktryna
+F010	Zadłużenie
+F011	Historia
+F012	Sankcja
+F013	Propozycja wygasła
+F014	Wysyłka odrzucona. Sprawdź turę, partnerów, zobowiązania i dostępne środki.
+F015	Propozycja przekazana. Sprawdź dziennik.
+AidRevised	Proponujemy {0} na turę przez okres {1} tur. Wymagana jest wasza zgoda.
+F017	Umowa zawarta
+YouPaid	Przekazano {0}.
+YouGot	Otrzymano {0}.
+F020	Oczekiwanie na odpowiedź.
+F021	Klauzula wyłączności koliduje z inną pomocą.
+F022	Wymagana jest twoja zgoda.
+F023	Pożyczka przyznana
+F024	Budowa po podpisaniu
+Committed	Przydzielony budżet {0}
+F026	Sankcja w mocy
+BlockedUntil	Nowe zakupy zablokowane do początku tury {0}.
+F028	Doprecyzuj prośbę
+F029	Wybierz znane ci imperium.
+F030	Kontakt niedostępny.
+F031	Porusz jeden temat i używaj liczb całkowitych. Przejrzyj przykłady i dostosuj kwoty.
+F032	Rozmowy można rozpocząć po nawiązaniu stosunków dyplomatycznych.
+F033	Układ sił
+PowerBalance	Szacujemy wasz wpływ na {0}%. Po uwzględnieniu naszej doktryny wynosi on {1}%. Wasza zależność od naszej pomocy to {2}%.
+F035	Nieznana kadencja.
+F036	Rząd jest tymczasowy.
+F037	Wzajemne zobowiązania
+TwoDebts	Wasz dług wobec nas    {0}    /    Nasz dług wobec was    {1}\nPozostały kapitał bez odsetek. Aktywne dotacje    {2}.
+F039	Ostatnia rozmowa
+F040	Nie odnotowano wspólnych decyzji.
+F041	Audiencja
+F042	Możemy omówić finansowanie, złoże lub sojusz. Wybierzcie przykład i określcie warunki.
+F043	Nasze imperia są w stanie wojny. Bezpośrednia umowa wymaga pokoju.
+F044	Podaj dodatnią kwotę pomocy na okres od 1 do 30 tur.
+F045	W skarbcu brakuje środków na pierwszą wpłatę.
+F046	Propozycja w tym kierunku jest już otwarta.
+F047	Wyłączność wymaga co najmniej dwóch tur.
+F048	Oferta pomocy
+GiveSummary	Płacisz {0} na turę przez okres {1} tur, łącznie {2}. Pierwsza wpłata przy zawarciu umowy.
+AskSummary	Prosisz o {0} na turę przez okres {1} tur, łącznie {2}. Pierwsza wpłata przy zawarciu umowy.
+F051	Zastępuje pozostałą pomoc otrzymywaną przez odbiorcę.
+F052	Pomoc można łączyć.
+F053	Stopa od 0 do 12% na turę, od 2 do 40 rat. Kapitał musi pokryć co najmniej jedną jednostkę na ratę.
+F054	W skarbcu brakuje środków na wypłatę kapitału.
+F055	Wniosek jest już otwarty. Sprawdź obecną pożyczkę lub poproś o odroczenie.
+F056	Oferta pożyczki
+F057	Wniosek o pożyczkę
+LendSummary	Udzielasz pożyczki w wysokości {0} na {1}% na turę. Liczba rat {2}. Oczekiwana suma {3}, w tym {4} odsetek od pozostałego kapitału.
+BorrowSummary	Zaciągasz pożyczkę w wysokości {0} na {1}% na turę. Liczba rat {2}. Oczekiwana suma {3}, w tym {4} odsetek od pozostałego kapitału.
+F060	Podaj numer pożyczki zaciągniętej u tego partnera, której spłatę można jeszcze odroczyć.
+F061	Prośba o odroczenie
+GraceSummary	Pożyczka nr {0}. Za zgodą pożyczkodawcy dwie tury bez dodatkowych odsetek. Dług trzeba spłacić.
+F063	Podaj pole, opłatę, okres od 2 do 60 tur i swój udział wynoszący 25, 50, 75 lub 100%.
+F064	Na tym polu u tego gospodarza nie ma dostępnego złoża. Sprawdź stan eksploracji, technologię i obowiązujące prawa.
+F065	W skarbcu brakuje środków na budowę i pierwszą opłatę.
+ConcessionTile	Koncesja    /    Pole {0}
+MineSummary	Jesteś operatorem. Za ewentualne prace płacisz {0} przy podpisaniu umowy. Opłata za każdą turę wydobycia wynosi {1}. Liczba tur {2}. Twój udział wynosi {3}%. Limit wydatków {4}.
+F068	Musisz znać trzecie imperium.
+F069	Pakt jest już otwarty lub uczestnicy są ze sobą w stanie wojny.
+F070	Pakt obronny
+PactSummary	Zaproś rozmówcę i imperium {0} do trójstronnego paktu. Wymagana jest jednomyślność. W razie agresji każdy wybiera swój wkład.
+F072	Nie możesz wezwać tego partnera do pomocy na tym froncie.
+F073	Wezwanie sojusznika
+CallSummary	Poproś o interwencję przeciwko imperium {0}. Sojusznik sam wybierze formę wsparcia.
+F075	Podaj dostępny budżet, a następnie numer przeciwnika.
+F076	Brak odpowiedniego frontu. Rozmówca musi prowadzić wojnę, a ty zachować pokój z obiema stronami.
+BudgetLimit	Budżet musi być wielokrotnością {0}. Dostępna pula {1}.
+F078	Wsparcie naukowe
+ProxyCash	Przeciwko imperium {0}. Budżet {1}.
+ProxyPoints	Przeciwko imperium {0}. Budżet {1}, maks. {2} pkt.
+F081	Wymagana jest zgoda odbiorcy. Nie przystępujesz do wojny.
+F082	Wymagany jest dostęp do handlu i okres od 1 do 30 tur.
+F083	Te zakupy są już objęte sankcją.
+F084	Jednostronny bojkot
+BoycottSummary	Blokujesz nowe zakupy w tym imperium ({0}). Liczba tur {1}. Opłacone umowy importowe pozostają w mocy.
+F086	Nie zaproponowano działania.
+F087	Lokalna odpowiedź przyszła za późno lub okoliczności się zmieniły. Sprawdź ponownie.
+F088	Sytuacja się zmieniła. Sprawdź ponownie propozycję przed wysłaniem.
+F089	Użyj przykładu
+F090	Twoja wiadomość
+F091	Napisz tutaj lub wybierz przykład powyżej.
+F092	Sprawdź
+F093	Wyczyść
+F094	Interpretuj lokalnie
+F095	Bez połączenia
+F096	Trwa analiza twojej propozycji.
+F097	Trwa interpretacja. Nadal możesz sprawdzić propozycję bez połączenia.
+F098	Nowa rozmowa
+F099	Otwórz wniosek
+F100	„Sprawdź” przygotowuje propozycję. Wysyłka wymaga twojego potwierdzenia.
+F101	Lokalna usługa może rozpoznać zamiar. Kliknięcie przekazuje jej twoje zdanie z ukrytymi liczbami.
+F102	Sprawdź, jak Concert odczytał wniosek i kwoty.
+PendingLetter	Projekt do zatwierdzenia (T{0})
+F104	Potwierdź bojkot
+F105	Potwierdź wysłanie
+F106	Projekt wygasł. Sprawdź koszty i stosunki.
+F107	Trwa podejmowanie decyzji. Sprawdź ponownie.
+SeeTab	Zobacz    {0}
+F109	Interpretacja niedostępna. Użyj przykładu lub sformułuj prośbę dokładniej.
+F110	Zmień liczby w przykładzie. Sprawdź propozycję i potwierdź, aby ją wysłać.
+H001	zbyt kosztowna wyłączność lub lepsza oferta konkurencji
+H002	Kontroferta nr {0}
+H003	Oferta {0} × {1}
+H004	Wniosek o {0} × {1}
+H005	Oferta na wyłączność {0} × {1}
+H006	Wniosek o pomoc na wyłączność {0} × {1}
+H007	Stosunki przerwane
+H008	Oferta wygasła
+H009	Brak wpłaty
+H010	niewystarczające środki
+H011	Płatność przerwana
+H012	Wpłacono {0}
+H013	zakończono
+H014	Propozycja odrzucona
+H015	Umowa wymaga renegocjacji z odbiorcą
+H016	Zastąpiono nową ofertą
+H017	Anulowano przyszłe raty
+H018	Propozycja wycofana
+H019	Oczekiwanie na gospodarza
+H020	Koncesja nr {0}
+H021	Budowa {0}
+H022	{0} za turę produkcji
+H023	{0}% dla operatora
+H024	Kopalnia nr {0}
+H025	{0} i {1}% dla operatora
+H026	Koncesja odrzucona
+H027	Podpisano
+H028	operator musi zlecić budowę
+H029	Odmowa budowy
+H030	sprawdź pokwitowania
+H031	Sfinansowano budowę i wzniesiono obiekt
+H032	Gospodarz cofnął koncesję
+H033	Operator się wycofał
+H034	Utracono kontrolę nad terenem
+H035	Stosunki zerwane
+H036	Prawa wygasły
+H037	Wstrzymano
+H038	brak nowych opłat
+H039	Produkcja lub dostawa wstrzymana
+H040	W eksploatacji
+H041	{0} z {1} dla operatora
+H042	Zawieszono
+H043	brak środków na opłatę
+H044	Dostawa niepotwierdzona
+H045	płatność wstrzymana
+H046	Odmowa opłaty
+H047	dostęp zawieszony
+H048	Oferta do rozpatrzenia
+H049	Pożyczka nr {0}
+H050	Refinansowanie
+H051	{0} na {1}% na okres {2} tur
+H052	Wypłata środków niemożliwa
+H053	Dług wykupiony za pomocą pożyczki nr {0}
+H054	Pożyczka wypłacona
+H055	Poprzedni wierzyciel spłacony bezpośrednio
+H056	Oferta odrzucona
+H057	Warunki straciły ważność
+H058	Prośba o dwie tury bez dodatkowych odsetek
+H059	Odmowa odroczenia
+H060	Odroczenie bez dodatkowych odsetek
+H061	wznowienie w T{0}
+H062	Jednostronne moratorium
+H063	ryzyko niewypłacalności
+H064	Przywrócono wypłacalność
+H065	Jeden z sygnatariuszy przestał istnieć
+H066	odpisany kapitał {0}
+H067	Prośba o odroczenie wygasła
+H068	Zawieszono na czas konfliktu
+H069	Spłata długu niepotwierdzona
+H070	Problem z płatnością
+H071	kapitał zachowany
+H072	Spłacono
+H073	zapłacone odsetki {0}
+H074	Niewypłacalność
+H075	wierzytelność zamrożona na poziomie {0}
+H076	Wpłacono {0}
+H077	zaległość {0}
+H078	odroczenie do uzgodnienia
+H079	Rata {0}
+H080	pozostały kapitał {0}
+H081	Oferta wycofana
+H082	Moratorium w celu ochrony niezbędnych wydatków. Zaległości nadal trzeba spłacić.
+H083	Koniec pomocy nr {0}
+H084	Odbiorca znów może swobodnie negocjować.
+H085	W czasie kryzysu pierwszeństwo mają wydatki krajowe.
+H086	Koniec koncesji nr {0}
+H087	Liczba tur bezczynności   {0}.
+H088	Członkostwo od epoki przemysłowej
+H089	Program od epoki współczesnej
+H090	Musisz znać dwóch innych członków
+H091	Wniosek lub spłata już w toku
+H092	Niewypłacalność lub ocena poniżej 35 na 100
+H093	Środki wystarczające przy obecnym saldzie i kosztach obsługi długu
+H094	Za małe rezerwy lub niewystarczająca zdolność spłaty
+H095	Limit    {0}
+H096	Ocena    {0}/100
+H097	Obsługa długu    {0}
+H098	Wniosek nr {0}
+H099	Kontroferta na kwotę {0}
+H100	wymagana zgoda wnioskodawcy
+H101	Głosowanie otwarte
+H102	koniec na początku tury {0}
+H103	Kontroferta odrzucona
+H104	Nowy limit
+H105	Nowa kwota przyjęta
+H106	zagłosuj przed turą {0}
+H107	głos za
+H108	głos przeciw
+H109	Brak kworum
+H110	Brak wymaganej większości ważonej
+H111	Pogorszenie sytuacji wnioskodawcy lub spadek rezerw
+H112	Wypłata przerwana
+H113	sprawdź stan kasy
+H114	Wypłaty zakończone
+H115	raty w sekcji „Pożyczki”
+H116	Wypłacono transzę {0}
+H117	kontrola w turze {0}
+H118	Wnioskodawca się wycofał
+H119	kolejne wypłaty anulowane
+H120	Kontroferta wygasła
+H121	Trzy nieudane kontrole
+H122	dług nadal wymaga spłaty
+H123	Za niskie saldo netto
+H124	Ureguluj zaległości
+H125	kolejna kontrola w T{0}
+H126	Saldo netto {0}
+H127	Tury z deficytem {0}
+H128	Wojny {0}
+H129	Opóźnienia {0}
+H130	Niewypłacalność {0}
+H131	Przystąpienie
+H132	Wpłacono {0} do wspólnej rezerwy
+H133	Zgłoszono wystąpienie
+H134	tylko wcześniejsze wnioski mogą opóźnić wystąpienie
+H135	Wolne miejsce
+H136	udział pozostaje w funduszu
+H137	Wystąpienie
+H138	Zwrócono {0}, strata {1}
+I001	Kryzys nr {0}
+I002	zaufanie spadło
+I003	Zaoferowano wsparcie
+I004	Wezwanie do obrony
+I005	Prośba o dobrowolny udział
+I006	Oferta wsparcia odrzucona
+I007	Zmiana frontu lub sojuszu
+I008	Misja niedostępna
+I009	zwrócono koszty
+I010	Nie można zweryfikować misji
+I011	operacja wstrzymana
+I012	Wypłacono pomoc {0}
+I013	Szkolenie
+I014	Współpraca
+I015	{0} pkt za {1}
+I016	Rozkaz już wydano
+I017	możliwe wsparcie pośrednie
+I018	Niezgodny traktat lub status
+I019	Rozkaz oczekuje
+I020	Brak możliwości przekazania wypowiedzenia wojny
+I021	Wezwanie odrzucone
+I022	Wybrano neutralność
+I023	Nie przekazano wypowiedzenia wojny
+I024	Przekazano formalne wypowiedzenie wojny
+I025	oczekiwanie na potwierdzenie
+I026	Potwierdzono przystąpienie do wojny
+I027	Gra odrzuciła rozkaz
+I028	możliwy wkład pośredni
+I029	Rozkaz niepotwierdzony
+I030	bez ponowienia
+I031	Koniec konfliktu lub podstaw do interwencji
+I032	Minął termin odpowiedzi
+I033	Traktat obronny do ratyfikacji przed T{0}
+I034	Rozszerzenie wymaga jednomyślności przed T{0}
+I035	Odmowa członkostwa
+I036	Wzajemnie wykluczające się kandydatury
+I037	Gwarancja obowiązuje
+I038	Sygnatariusze {0}
+I039	Rozszerzenie przerwane
+I040	Wystąpienie sygnatariusza
+I041	Rozwiązanie
+I042	mniej niż trzech sygnatariuszy
+I043	Wystąpienie z paktu
+I044	Minął termin ratyfikacji lub zerwano stosunki
+I045	Rozłam między sygnatariuszami
+I046	pakt rozwiązany
+I047	Wezwanie nr {0}
+I048	Wpływ przesądził o interwencji wojskowej.
+I049	Wpływ przesądził o wsparciu pośrednim.
+I050	Kryzys wewnętrzny ograniczył zaangażowanie.
+I051	Odmowa w czasie kryzysu wewnętrznego.
+I052	Odmowa w czasie zmiany władzy.
+I053	Sankcja nr {0}
+I054	Bojkot zakupów do początku tury {0}
+I055	Ograniczenie sprzedaży do początku tury {0}
+I056	Zakaz tranzytu do początku tury {0}
+I057	Wcześniejsze zniesienie
+I058	sankcja nr {0}
+I059	Porzucone prawa dostępu    {0}
+I060	Zaproszenie do sankcji nr {0}
+I061	Udział
+I062	Odmowa
+I063	Wygaśnięcie
+I064	Działanie niedostępne
+I065	Niewystarczające poparcie dla wojny
+I066	Formalne wypowiedzenie wojny niedostępne w sekcji „Stosunki”
+I067	Nieprawidłowe
+I068	Już opłacono
+I069	Konflikt płatności
+I070	Płatność anulowana
+I071	Skarbiec zablokowany
+X001	Rozpakuj folder na dysku lokalnym poza katalogami gry i jej danych.
+X002	Niedozwolona ścieżka pliku.
+X003	Ścieżka poza profilem.
+X004	Wybierz krótszą ścieżkę lokalną.
+X005	Odrzucono łącze do pliku
+X006	Brak pliku lub niezgodna wersja
+X007	Źródło uległo zmianie
+WrongContent	Nieoczekiwana zawartość w {0}
+X009	Wybierz zapis gry jednoosobowej .ctr o rozmiarze do 256 MB.
+X010	Brak metadanych lub przekroczony limit.
+X011	Nie można odczytać metadanych.
+X012	Niespójne metadane.
+X013	Concert działa tylko w grze jednoosobowej.
+X014	Nie rozpoznano tury.
+X015	Wybierz zapis źródłowy spoza profilu Concert.
+X016	Inna rozgrywka ma już tę nazwę. Zmień nazwę kopii źródłowej, aby zachować obie.
+X017	Uszkodzona lista wersji.
+X018	Niepełna lista wersji.
+X019	Przed importem zamknij grę.
+X020	Zbyt wiele poziomów folderów w profilu.
+X021	Najpierw zamknij HUMANKIND.
+X022	Nie znaleziono klienta Steam.
+X023	Zamknij HUMANKIND, wyjdź ze Steam przez jego menu, a potem kliknij „Graj”. Profil Concert musi zostać wybrany przy uruchomieniu.
+X024	Nie udało się uruchomić Steam.
+InstallCheck	Instalacja sprawdzona    Mody mod.io {0} / 5.
+SoloChecked	Sprawdzono kopię gry solo z tury {0}.
+SteamStarted	Uruchomiono klienta Steam (PID {0})
+X028	Nieznane polecenie.
+X029	H U M A N K I N D      /      GRA SOLO
+X030	OSOBNA ROZGRYWKA
+X031	Zacznij nową grę lub zaimportuj zapis gry solo.\nW grze otwórz Concert klawiszem F8 lub z menu Esc.
+X032	Sprawdzanie gry i plików…
+X033	Importuj kopię
+X034	Pomoc
+X035	GRAJ
+X036	Trwa uruchamianie Steam. Po grze wróć tutaj i zamknij Steam, aby przywrócić zwykły profil.
+X037	Zamknij Steam przed uruchomieniem Concert i po grze.\nZapisy Concert pozostają w folderze „Profil”.
+X038	OTWÓRZ DYPLOMACJĘ
+X039	1    Zamknij Steam przez jego menu i kliknij „Graj”.\n2    Wczytaj kopię lub zacznij grę solo. Zamknij powiadomienia.\n3    Otwórz Concert klawiszem F8 lub z menu Esc i włącz mod.\n4    W dyplomacji Concert jest po prawej stronie kart.\n5    Po grze zamknij Steam, zanim znów zagrasz bez Concert.
+X040	Wstecz
+GameCheck	Gra sprawdzona    Mody mod.io {0} / 5    Zapisy    {1}
+X042	Niektóre zapisy mogą wymagać brakujących modów.
+Versions	Wersja Steam {0}   /   Concert {1}
+X044	Sprawdzanie plików…
+X045	Importuj kopię gry solo
+X046	Zapis gry HUMANKIND (*.ctr)
+ImportedCopy	Kopia z tury {0} dostępna w „Wczytaj grę”.
+X048	Zasób
+X049	Tłumaczenie niedostępne
+X050	Pomoc na wyłączność
+X051	Prośba o wyłączność
+X052	Bojkot dóbr luksusowych
+X053	Bojkot ogólny
+ToolsHint	Auto Turn prosi o szybkie bitwy w trybie solo.\nSpacja pokazuje pasek. Tab otwiera przegląd.
+ToolsMissing	Nie wykryto zgodnej wersji. Możesz grać z samym Concert.
+ToolsCheck	Sprawdź GUI Tools lub odznacz opcję, aby grać bez narzędzi.
+VCabinet	Twój rząd
+VMail	Depesze
+VUrgent	Odpowiedz w tej turze
+VLast	Odpowiedz do tury {0}
+VReceive	Otrzymujesz
+VGive	Płacisz
+VGift	Bez zwrotu, ryzyko zależności
+VPer	Za turę × liczba tur
+VGet	Do otrzymania
+VOwe	Do zapłaty
+VNext	Następna tura
+VBalance	Pozostały kapitał
+VExpected	Prognoza przy terminowych wpłatach
+VLocate	Pokaż
+VSplit	Podział w tej turze
+VProducing	Wydobycie trwa
+VInterest	Odsetki
+VPending	Oczekujące decyzje
+VAtOnce	Przy podpisaniu
+VPayTotal	Łącznie do spłaty
+VGainTotal	Łącznie do otrzymania
+VBreak	Utracona przyszła pomoc   −{0}
+VSign	Podpisy
+VUnanimous	Wymagana jednomyślność
+VProtect	W razie ataku każdy członek sam wybiera formę pomocy.
+VBuyout	Kapitał trafia do poprzedniego wierzyciela.
+VSince	Zmiana stanu skarbca od ostatniego pokwitowania   {0}
+VGap	Poza płatnościami Concert   {0}
+VAudience	Spotkaj przywódcę
+VAidTotal	Planowana suma
+VPaid	Już zapłacono
+VNoCash	Brak środków
+VFundDoor	Pożyczki awaryjne od epoki przemysłowej przy 2 aktywnych członkach.
+VReserve	Rezerwy
+VFree	Dostępne
+VLoans	Należności
+VQuota	Twój udział
+VQuorum	Kworum
+VYes	Za
+VVoice	Waga głosu
+VMajority	Ponad 50% ogółu głosów
+VWeights	Wnioskodawca nie głosuje. Połowę głosów dzieli się równo między uprawnionych, a resztę proporcjonalnie do ich udziałów.
+Dipl01	Ryzyko wojny
+Dipl02	Spór terytorialny
+Dipl03	Agresja bez zadośćuczynienia
+Dipl04	Obrona partnera
+Dipl05	Spór o zasady
+Dipl06	Żądanie reparacji
+Dipl07	Odpowiedzieć na prośbę o pomoc
+Dipl08	Wesprzeć sojusznika na wojnie
+Dipl09	Pomóc partnerowi w kryzysie
+Dipl10	Zabezpieczyć dostawy
+Dipl11	Powstrzymać wspólnego wroga
+Dipl12	Odwzajemnić przysługę
+Dipl13	Zyskać wpływy
+Dipl14	Warunki partnerskie
+Dipl15	Ryzyko niewypłacalności
+Dipl16	Okres pożyczki
+Dipl17	Płynność pożyczkodawcy
+Dipl18	Zdolność do spłaty
+Dipl19	Konkurencyjna oferta
+Dipl20	Niezależność finansowa
+Dipl21	Ugoda w sprawie żądania może zapobiec wojnie.
+Dipl22	Więcej pożyczkodawców lub refinansowanie długu ogranicza wpływ wierzyciela.
+BMMarket	Rynek ({0})
+BMSovereign	Obligacje skarbowe
+BMNew	Emituj
+BMPublish	Opublikuj
+BMBid	Złóż ofertę
+BMEmpty	Brak otwartych emisji
+BMLock	Wymagany aktywny Kongres i jedno imperium w epoce przemysłowej
+BMCap	Maks. stopa na turę
+BMFloor	Min. stopa na turę
+BMMin	Kwota minimalna
+BMCloses	Zamknięcie w turze {0}
+BMPrice	{0}% na turę
+BMLots	Wielokrotność 20. Minimum musi wynosić co najmniej 60% żądanej kwoty.
+BMRules	Potrzeba co najmniej dwóch wierzycieli. Każdy może objąć do 60% zebranej kwoty.
+BMRateHelp	Najpierw najniższe stopy. Ostatnia przyjęta stawka obowiązuje wszystkich.
+BMReserve	Oferta jest tajna i odwołalna. Kontrola i przelew środków następują przy zamknięciu.
+BMPeak	Najwyższa rata
+BMMaxCost	Przy pełnej emisji i maksymalnej stopie
+BMOpen	Trwają zapisy
+BMPlaced	Sfinansowano
+BMFail	Bez wypłaty
+BMCancel	Emisja wycofana
+BMMyBid	Twoja oferta
+BMNeed	Emisja niedostępna
+BMCheck	Dostęp zależy od dochodów, długów, rezerw i pokojowych kontaktów.
+BMGrade	Ryzyko
+BMRisks	Ryzyko rośnie od I do III. Spadek oceny przed zamknięciem anuluje emisję.
+BMWorks	Inwestycja
+BMOperating	Kapitał obrotowy
+BMVol	Zebrana kwota
+BMUnmet	Nie osiągnięto minimum lub nie spełniono wymogów bezpieczeństwa.
+BMShare	Twój limit
+BMReleased	Środki odblokowane
+H139	Obligacja skarbowa nr {0}
+H140	Oferty przyjmowane przed turą {0}
+H141	Pozyskano {0} na {1}% na turę
+H142	Zainwestowano {0} na {1}% na turę
+H143	Zamknięto bez wypłaty
+BMShort	Rynek
+BMRate	Stopa na turę
+BMNext	Rata w turze {0}
+BMLenders	Wierzyciele
+Assembly15	Kongres
+Call15	Zwołaj głosowanie
+Majority15	Głosy potrzebne do większości   {0}
+Ceiling15	Zobowiązanie obejmuje tylko imperia popierające przyjęty lub wyższy poziom.
+Vote15	Twój głos
+For15	Sygnatariusze
+Finance15	Kredyty i pomoc
+Strategic15	Zasoby strategiczne i transport
+General15	Wszystkie zasoby
+Lost15	Odrzucono wniosek
+Ports15	Lotniska
+Port15	Lotnisko na polu {0}
+Rent15	Czynsz za turę
+OnLoan15	Wypłacona pożyczka
+Shared15	Tylko transport na tym lotnisku. Bez prawa do bazy wojskowej. W okresie zawieszenia nie płacisz czynszu.
+EmptyPort15	Brak dostępnych wspólnych lotnisk
+Cut15	Zagrożone dostawy   {0}
+PortNeed15	Potrzebujesz własnego czynnego lotniska i widocznego lotniska gospodarza. Od 2 do 30 tur. Zerowy czynsz oznacza darmowy dostęp.
+PortLoan15	Pożyczkodawca uzyskuje dostęp bez kolejnej wypłaty. Spłata trwa dalej.
+Cap15	Maksymalnie   {0}
+LeaseRenew	Odnów
+OilRenew	Renegocjuj
+OilLast	Ostatnia tura
+OilRemain	Pozostałe tury   {0}
+OilThrough	Ostatnia tura   {0}
+OilExpired	Umowa wygasła
+OilHost	Gospodarz
+OilOperator	Operator
+OilSum	Dostarczono   {0} z {1}
+OilTerm	Po wygaśnięciu umowy obiekt zostaje u gospodarza
+OilNone	Po wygaśnięciu umowy gospodarz zachowuje obiekt. Technologia nie jest przekazywana. Jeśli gospodarz nadal nie zna technologii wydobycia, może zawrzeć nową umowę.
+OilOption	Przekazanie technologii
+OilRequires	Po wygaśnięciu umowy gospodarz kupuje technologię naftową ze wszystkimi jej efektami. Konieczne są wydobycie i spełnienie wymagań. Wojna, brak środków lub rozpoczęte bądź ukończone badania anulują sprzedaż.
+OilCost	Po przekazaniu gospodarz płaci operatorowi {0}
+OilSale	Przekazano technologię naftową
+OilMiss	Przekazanie anulowane bez opłat
+OilMore	Nowa koncesja
+OilOffer	Zaproponowano przedłużenie
+OilAgreed	Podpisano przedłużenie
+OilRejected	Odrzucono przedłużenie
+OilCarry	Gospodarz zachowuje obiekt, ale nie zna jeszcze technologii wydobycia. Nowy operator ma potrzebną wiedzę. Dodatkowe prace nie są wymagane.
+OilRange	Od tury {0} do tury {1} włącznie
+OilDate	Początek w turze {0}
+OilHold	Obiekt pozostaje u gospodarza
+OilRate	Opłata   {0} za turę
+OilClosed	Po wygaśnięciu umowy możesz złożyć nowy wniosek, jeśli gospodarz nadal nie zna technologii wydobycia.
+OilTech	Technologia już znana
+OilPause	Wstrzymaj
+OilPlay	Wznów
+LoanTo	Pożyczka dla imperium {0}
+LoanFrom	Pożyczka od imperium {0}
+LoanTermsBrief	{0} na {1}% za turę, liczba rat {2}
+LoanBooked	Otrzymano w turze {0}
+LoanDebit	Zapłacono w turze {0}
+LoanPlanned	Plan na turę {0}
+LoanGraph	Kapitał do odebrania
+LoanToPay	Kapitał do spłaty
+LoanLegend	Linia ciągła przedstawia zaksięgowane wpłaty, a przerywana prognozę bez zakłóceń. Najedź na punkt, aby zobaczyć szczegóły.
+LoanLast	Ostatnia rata w turze {0}
+LoanDue	Moje długi   {0}
+LoanOffers	Propozycje
+LoanDetailsKey	Zarządzaj kredytem
+LoanRating	Twoja ocena   {0}/100
+LoanService	Twoje raty   {0}
+LoanCost	Pozostały kapitał nie obejmuje przyszłych odsetek. Rata składa się z części kapitału i odsetek za daną turę.
+LoanInterest	Odsetki są naliczane co turę od pozostałego kapitału. Maleją wraz z nim.
+LoanSplit	Raty na następną turę, bez nowych kredytów. Zawieszenie spłaty może zmienić tę kwotę.
+LoanFailed	Oferty nie osiągnęły minimum {0}. Brak wypłaty.
+PoolEquity	Składki członków tworzą kapitał Funduszu. Środki zgłoszone do wycofania wlicza się do chwili wypłaty.
+PoolFree	Zobowiązania {0}    Wypłaty {1}    Bufor {2}. Fundusz chroni 20% aktywnego kapitału.
+PoolBalance	Stan kasy obejmuje zarezerwowane środki. Należności to niespłacony kapitał udzielonych kredytów.
+PoolJoin	Musisz znać dwóch uprawnionych do głosu. Przy dwóch aktywnych członkach do pożyczki awaryjnej wystarczy zgoda drugiego.
+PoolKnown	Inni poznani członkowie   {0}/2
+PoolOwn	Twój wkład do Funduszu wpływa na wagę głosu i limit kredytowy.
+RelHelp	Wsparcie dla imperium {0}
+RelAlly	Twój sojusznik
+RelPower	Odbiorca
+RelEnemy	Przeciwnik
+RelWar	Wojna
+RelAmount	Maksymalny budżet
+RelEvery	Środki trafiają do odbiorcy co turę. Za misje płacisz raz. Pokój lub zerwanie paktu kończy wypłaty.
+RelConsent	Drugie imperium musi wyrazić zgodę. Pomoc nie oznacza wypowiedzenia wojny. Brak środków wstrzymuje wypłaty.
+RelUnit	+{0} doświadczenia
+RelTech	+{0} nauki
+RelTeacher	Jednorazowa misja z dostępną jednostką. Pięć monet za punkt doświadczenia.
+RelResearch	Jednorazowa pomoc w badaniach nad technologią znaną już darczyńcy, którą bada odbiorca. Dwie monety za punkt nauki.
+RelEdit	Zmień ofertę
+RelEdits	Wysłanie propozycji wstrzymuje stare zlecenie. Odbiorca musi przyjąć nowe warunki. Po odmowie możesz wznowić stare zlecenie.
+RelOK	Wsparcie przyjęte
+RelNo	Wsparcie niedostępne
+RelFailed	Misja niedostępna
+RelPause	Wsparcie wstrzymane
+RelEnd	Koniec wsparcia
+RelModified	Wsparcie zastąpione
+RelCount	Wpłaty   {0} z {1}
+RelStatus	Wsparcie aktywne
+RelStop	Zakończ wsparcie
+RelRates	Tur   {0}
+RelJoin	Dołącz do wojny
+RelPaused	Podczas przerwy nie ma wypłat. Po wznowieniu nie płacisz za minione tury.
+RelMore	Wsparcie
+AidPropose	Zaoferuj wsparcie
+RelGroup	Koalicja
+RelOne	1 tura
+RelFront	Fronty
+RelAlone	Jednorazowa wpłata
+RelBill	Pierwsza wpłata i misje   {0}
+RelCap	Wybierz formę wsparcia. Łączny budżet do {0}.
+RelCall	Prośba   {0}
+RelDonor	Wsparcie od imperium {0}
+RelGiven	Wydatki   {0} z {1}
+RelStarted	Wojna od tury {0}
+RelNoLesson	Brak jednostki dostępnej na tę misję.
+RelNoStudy	Partner nie prowadzi odpowiednich badań.
+RelWait	Oczekiwanie na odpowiedź
+RelResume	Po wznowieniu nastąpi wypłata za tę turę, jeśli nadal jest należna.
+H144	Przedłużenie o {0} tur
+H145	Do tury {0} włącznie
+OilPrereq	Niespełnione wymagania
+OilStudying	Badania już trwają
+OilInterrupted	Przerwano produkcję lub umowę
+OilTotal	Koszt do tej pory   {0}
+RelDone	Misja już wykonana
+RelDeferred	Poprzednia umowa pokryła tę turę. Kolejna płatność w turze {0}.
+OilAfter	Bez tej technologii gospodarz nie może eksploatować złoża. Można zawrzeć nową umowę.
+BondBase	Together We Rule nieaktywne
+BondOff	Kongres jest wyłączony w tej grze
+BondWait	Kongres jeszcze nie obraduje
+BondIndustry	Żadne imperium nie osiągnęło ery przemysłowej
+BondUnknown	Status Kongresu jest niedostępny
+BondLocal	Nadal można udzielać pożyczek dwustronnych.
+IntelBorder	Śledzona armia na twojej granicy
+IntelFront	Śledzona armia na tym froncie
+IntelDetail	Tura {0}. Pozycja potwierdzona. Cel nieznany.
+Tasks15	Do rozpatrzenia  ({0})
+Build15	Zbuduj
+Types15	Wszystkie typy
+Partners15	Wszyscy partnerzy
+List15	Lista
+Chart15	Wykres
+In15	Otrzymano
+Out15	Zapłacono
+Net15	Zmiana netto
+Other15	Inne
+NoFlow15	Brak potwierdzeń dla tych filtrów.
+Flows15	Liczą się tylko przelewy Concert. Sumy obejmują wszystkie tury dla wybranego typu i partnera. Kliknij Otrzymano lub Zapłacono, by zobaczyć jeden kierunek, albo Zmiana netto, by zobaczyć oba. Wskaż wykres, by odczytać sumę lub kwoty z danej tury.
+Running15	Łącznie
+Daily15	Na turę
+RulingLost15	Porażka
+RulingWon15	Zwycięstwo
+RulingDefault15	Brak odpowiedzi oznacza zgodę
+RulingWait15	Czekamy na drugą stronę
+RulingBlocked15	Odpowiedź zablokowana
+RulingCheck15	Trwa weryfikacja
+RulingDone15	Żądania przyjęte automatycznie
+RulingTrust15	Zaufanie zwycięzcy do przegranego   −{0}
+RulingPending15	Concert czeka na potwierdzenie gry. Na razie nie nałożono kary.
+RulingPause15	Odliczanie wstrzymano bez kary. Concert nie może potwierdzić, czy udzielenie odpowiedzi jest możliwe.
+RulingChoice15	Odpowiedz w Kongresie. Jeśli nie odpowiesz w terminie, Concert przyjmie żądania w twoim imieniu, o ile gra na to pozwoli.
+RulingOther15	Odpowiedzieć może tylko imperium, które przegrało głosowanie. Żądania możesz sprawdzić w Kongresie.
+RulingGo15	Zobacz kryzys w Kongresie
+RulingBack15	Powrót do Kongresu
+RulingPath15	Otwórz sprawę kryzysu w Kongresie Ludzkości, aby sprawdzić żądania.
+RulingIntro15	Jeśli przegrasz głosowanie w sprawie kryzysu w Kongresie, masz dwie pełne tury na odpowiedź. Potem Concert przyjmie żądania w twoim imieniu, o ile gra na to pozwoli.
+AirHome151	Zbuduj lub ponownie uruchom lotnisko w swoim imperium
+AirRead151	Dane o lotniskach są niedostępne
+AirPartner151	Ten partner nie ma dostępnych lotnisk
+AirHint151	Potrzebny jest pokój między imperiami i czynne lotnisko w każdym z nich. Lotnisko partnera musi być widoczne i bez pełnego dostępu. Sankcje II i III stopnia blokują dostęp. Tylko transport cywilny.
+CallHint151	Aby zgłosić sankcje, wybierz wojnę z potwierdzonym agresorem, bez obrony sojusznika. Musisz być ofiarą ataku lub żyć w pokoju z obiema stronami. Co najmniej 2 imperia spoza konfliktu muszą mieć głos.
+RulingClaims151	Żądania uległy zmianie lub nie można ich zweryfikować. Odliczanie wstrzymano.
+RulingLaw151	Gra nie pozwala teraz na przyjęcie żądań.
+RulingOtherCase151	Najpierw trzeba rozstrzygnąć inną sprawę dyplomatyczną.
+RulingCash151	Jeśli klauzula dotycząca sojusznika nie ma już zastosowania, gra przewiduje wypłatę odszkodowania.
+RulingCashTag151	Możliwe odszkodowanie
+AirBuild16	Sfinansuj lotnisko
+AirProject16	Projekt lotniska
+AirPick16	Wybierz na mapie
+AirInvalid16	Pole niedostępne
+AirCancel16	Anuluj (Esc)
+AirCost16	Jednorazowy koszt   {0}
+AirTile16	Pole {0}
+AirSuggest16	Sugerowane pole
+AirTransit16	Tranzyt w cenie
+AirWorks16	W budowie
+AirEnd16	Do tury {0} włącznie
+AirSkill16	Do sfinansowania budowy potrzebna jest technologia lotniska cywilnego.
+AirNone16	Brak widocznych i dostępnych pól pod lotnisko cywilne.
+AirOffer16	Oferta wysłana
+AirAccepted16	Lotnisko otwarte. Tranzyt dozwolony do końca tury {0}.
+AirClosed16	Oferta budowy zamknięta
+AirFailed16	Budowę anulowano bez opłat.
+AirPaid16	Budowa lotniska
+AirPop16	{0} mieszk. stolicy
+AirInf16	{0} wpływu
+AirStrat16	Zasoby strategiczne tylko do budowy
+AirView16	Pokaż na mapie
+AirSpot16	Proponowane miejsce
+AirFocus16	Wyśrodkuj
+Mandate16	Handel zawieszony, umowy ambasady anulowane
+MandateHint16	Handel sygnatariuszy z celem ustaje w obu kierunkach. Sześć zerwanych umów ambasady wymaga ponownych negocjacji. Pakt o nieagresji nie znosi embarga.
+Target16	Cel sankcji
+Victim16	Zaatakowane imperium
+Requester16	Wnioskodawca
+Motion16	{0} wnioskuje o sankcje wobec imperium {1}
+MotionUnknown16	Sankcje wobec imperium {0}
+MotionCall16	Zaproponuj sankcje wobec imperium {0}
+Agenda16	Kongres międzynarodowy
+AgendaHint16	Głosuj w sprawie sankcji lub rozpatrz wniosek o pożyczkę z Funduszu Międzynarodowego.
+MineTrade16	To złoże jest już eksploatowane. Otwórz handel, aby kupić zasób.
+MineBuild16	Finansowanie budowy
+MineFee16	Opłata za turę produkcji
+MineTerms16	{0} finansuje ewentualne prace. {1} zachowuje złoże.
+OwnBan16	Środek jednostronny
+OwnBuy16	Odrzucasz nowe zakupy od imperium {0}.
+OwnSell16	Odrzucasz nowe transakcje sprzedaży na rzecz imperium {0}.
+OwnRoute16	Blokujesz tranzyt nowych dostaw z imperium {0} do innych imperiów.
+OwnKeep16	Opłacony dostęp pozostaje w mocy.
+OwnEstimate16	Znane szlaki, które mogą ucierpieć   {0}
+Signed93	Popiera poziom {0}
+Ended93	Potwierdzone zerwania umów   {0}
+Interrupted93	Przerwany dostęp
+Estimate93	Szacowana utrata dostępu
+Private93	Poufne skutki dwustronne
+Unmeasured93	Strata niezmierzona
+In93	Twój import
+Out93	Twój eksport
+Card0_93	Korespondencja naukowa
+Card1_93	Sojusz zbrojeniowy
+Card2_93	Budowniczowie monumentów
+Card3_93	Współpraca dyplomatyczna
+Card4_93	Pomoc humanitarna
+Card5_93	Porozumienie kulturalne
+InfBase93	Twój wpływ dyplomatyczny to największa zależność tego imperium plus jedna trzecia pozostałych (do 95%). Twoje punkty wpływu pozostają bez zmian.
+InfWeight93	Doktryna, cechy i niedawne porażki tego imperium w starciach z tobą wpływają na wagę twoich żądań.
+InfMine93	Twoja zależność od imperium {0} wynosi {1}.
+InfTheir93	Szacowana zależność imperium {0} od ciebie   {1}
+InfBand93	Szacunki zaokrągla się w górę do wielokrotności 5%.
+InfNone93	W tej dziedzinie nie zależysz od tego imperium.
+InfAid93	Otrzymana pomoc, opłaty i czynsze liczą się proporcjonalnie do ich udziału w budżecie odbiorcy.
+InfCredit93	Raty obciążają pożyczkobiorcę. Pożyczkodawca zależy od zwrotu kapitału, zwłaszcza gdy spłata się opóźnia.
+InfGuard93	Ochrona zależy od paktu i ostatnich odpowiedzi na wezwania o pomoc.
+InfSupply93	Import zasobów, czynne kopalnie i trudne do zastąpienia lotniska zwiększają tę zależność.
+RetryMine16	Tę samą ofertę możesz złożyć w turze {0}. Możesz też zmienić warunki.
+FlowIn93	Kwoty otrzymane od innych stron, w tym spłaty.
+FlowOut93	Kwoty przekazane innym stronom, w tym udzielone pożyczki.
+FlowNet93	Różnica między kwotami otrzymanymi i wypłaconymi przez twoje imperium w Concert. Zwykły handel i inne dochody skarbca są pomijane.
+TermsChanged16	Warunki się zmieniły. Nadal możesz odrzucić lub wycofać ofertę.
+InfEstimated16	Twój szacowany wpływ
+InfAdjusted16	Waga twoich żądań
+InfSource16	Główna zależność
+TooltipEffect16	Skutki
+TooltipTerms16	Warunki
+TooltipCost16	Koszty
+FundMember16	Dołącz do Funduszu, aby złożyć wniosek o pożyczkę.
+FundCash16	Fundusz udziela pomocy, gdy stan skarbca spada poniżej {0}. Obecnie masz {1}.
+FundAmount16	Wpisz kwotę od {0} do {1}.
+FundWaiting16	Możesz ponownie dołączyć w następnej turze.
+FundFull16	Ta wpłata przekroczyłaby limit Funduszu.
+FundLeaving16	Nie można zaciągnąć pożyczki w trakcie występowania z Funduszu.
+FundInactive16	Operacje Funduszu są chwilowo niedostępne.
+FundMembers94	Członkowie i wpłaty
+FundBallots94	Głosy i spłaty ({0})
+FundTrack94	Śledź swoje wnioski i odpowiadaj na kontroferty. Głosuj nad wnioskami innych członków.
+FundAmount94	Wnioskowana kwota
+FundJoin94	Warunki członkostwa
+AirAverage94	Średni koszt za turę tranzytu
+AirAverageTip94	Twój udział w kosztach budowy podzielony przez czas tranzytu. Płacisz jednorazowo, nawet bez lotów.
+AirPower94	Gdy tranzyt jest przydatny, korzystające z niego imperium może uzależnić się od gospodarza. Ogólne prawo transportu usuwa tę zależność na tym lotnisku.
+CreditRisk94	Im większy pozostały kapitał w stosunku do rezerw pożyczkodawcy, tym dotkliwsze są dla niego opóźnienia w spłacie.
+MineRisk94	Operator zależy od dostaw. Gospodarz jest mniej zależny od opłat, jeśli może sam wznowić wydobycie.
+TransitRights94	Aktywne prawa tranzytu
+TransitHere94	Twoje prawa na terytorium imperium {0}    {1}
+TransitThere94	Prawa imperium {0} na twoim terytorium    {1}
+FundAfter94	Po wpłacie pozostanie ci {0}. Aby ubiegać się o pożyczkę, musisz mieć mniej niż {1}.
+AirRange94	Odległość od twojego najbliższego czynnego lotniska    {0} pól
+AirCompare94	Lotniska gospodarza, na których możesz poprosić o tranzyt    {0}
+AirScope94	Dostęp dotyczy tylko uzgodnionego lotniska. Każdy lot musi spełniać warunki gry HUMANKIND.
+MineUnit95	Koszt dostarczonej jednostki
+MinePaid95	Operator zapłacił {0} za budowę i wniósł opłaty w wysokości {1}. Otrzymał {2} jedn. zasobu. Koszt nie obejmuje przekazania technologii.
+CreditPaid95	Zapłacone odsetki    {0} ({1}% kapitału początkowego)
+CreditPlan95	Odsetki przewidywane przy podpisaniu umowy    {0}
+HostAdvice95	Aby zmniejszyć zależność, zróżnicuj źródła dochodu.
+AirAdvice95	Inne pobliskie lotnisko lub ogólne prawo transportu może zastąpić ten tranzyt.
+Flows95	Opłaty i czynsze z aktywnych umów
+AirGeneral95	Masz już prawo transportu w tym imperium. Budowa lotniska da ci nowy cel podróży.
+AirFuel95	Brakuje ci teraz paliwa do korzystania z tego lotniska.
+AirClose95	Masz już lotnisko w pobliżu. Porównaj obie lokalizacje przed sfinansowaniem budowy.
+NavRelations96	Sprawdź kadencje rządów, porównaj wpływy i rozpocznij dialog z innym imperium.
+NavFinance96	Uzgodnij warunki pomocy lub pożyczki albo otwórz rynek obligacji.
+NavDefence96	Wybierz front, który chcesz wesprzeć, odpowiedz na wezwania lub utwórz koalicję.
+NavTrade96	Negocjuj koncesje i zdecyduj, jakie ograniczenia wprowadzić w handlu.
+NavRecords96	Sprawdź umowy o pomocy, płatności i ostatnie wydarzenia dyplomatyczne.
+NavGrants96	Zaproponuj bezzwrotną pomoc lub poproś o nią. Ustal kwotę na turę i czas trwania.
+NavAid96	Sprawdź pomoc udzielaną i otrzymywaną. Zdecyduj, czy kontynuować wypłaty.
+NavReceipts96	Filtruj płatności w Koncercie narodów według typu lub partnera. Porównaj kwoty otrzymane i wypłacone.
+NavJournal96	Sprawdź ostatnie decyzje i wydarzenia dotyczące twojego imperium.
+NavMandates96	Sprawdź rządy znanych imperiów. Na początku każdej kadencji wybierz doktrynę swojego imperium.
+NavInfluence96	Wybierz partnera i porównaj wzajemne zależności. Wskaż pasek kursorem, aby poznać przyczyny.
+NavLoans96	Negocjuj pożyczkę bezpośrednią, śledź spłaty lub weź udział w emisji obligacji skarbowych.
+NavFund96	Sprawdź udziały w Funduszu, złóż wniosek o pożyczkę lub głosuj nad wnioskami innych członków.
+NavMeasures96	Ogranicz zakupy, sprzedaż lub tranzyt. Sprawdź obowiązujące ograniczenia i import.
+NavLeases96	Sfinansuj wydobycie, wynegocjuj dostęp do lotniska lub rozpatrz otrzymaną ofertę.
+NavTalk96	Przygotuj propozycję i sprawdź jej warunki przed wysłaniem.
+NavCoalition96	Zawrzyj pakt obronny lub sprawdź zobowiązania swojej koalicji.
+NavCongress96	Wybierz konflikt, aby zaproponować sankcje, zagłosować lub sprawdzić decyzję Kongresu.
+NavProposal96	Wybierz partnera i ustal kwotę, oprocentowanie oraz okres pożyczki, którą chcesz zaoferować lub zaciągnąć.
+NavPortfolio96	Sprawdź aktywne pożyczki, oferty do rozpatrzenia i zamknięte sprawy.
+NavMarket96	Kilka imperiów finansuje pożyczkę w drodze aukcji bez udziału Funduszu. Złóż ofertę u emitenta. Aby wyemitować obligacje, otwórz Concert na mapie.
+NavCurrent96	Wybierz pożyczkę, aby sprawdzić harmonogram i dokonane spłaty.
+NavOffers96	Przejrzyj warunki oczekujących propozycji i odpowiedz na otrzymane oferty.
+NavArchive96	Sprawdź zakończone pożyczki i oferty, które nie doszły do skutku.
+NavDebts96	Pokaż tylko pożyczki, które musisz spłacić. Widoczna kwota to pozostały kapitał.
+NavSchedule96	Porównaj spłacony kapitał, odsetki i pozostałe zadłużenie w kolejnych turach.
+NavSites96	Wybierz wolne złoże na terytorium partnera i zaproponuj podział wydobycia.
+NavContracts96	Otwórz umowę, aby zlokalizować złoże i sprawdzić wyniki wydobycia.
+NavTasks96	Przejrzyj otrzymane propozycje i sprawy wymagające twojej decyzji.
+NavActive96	Sprawdź dotyczące cię ograniczenia. Możesz znieść własne.
+NavImports96	Sprawdź zakupy według dostawcy. Rezygnacja z zakupu objętego bojkotem jest nieodwracalna.
+NavTypes96	Wybierz typ płatności, aby filtrować pokwitowania i wykres.
+NavPartners96	Wybierz partnera, aby zobaczyć tylko płatności między wami.
+NavList96	Sprawdź turę, źródło i kwotę każdej płatności.
+NavChart96	Wskaż krzywą kursorem, aby porównać płatności i zmianę netto w wybranej turze.
+NavRunning96	Zsumuj płatności od pierwszej widocznej tury do tury wskazanej kursorem.
+NavDaily96	Porównaj płatności w poszczególnych turach bez dodawania kwot z poprzednich tur.
+FundNeed96	Próg pomocy
+FundRich96	Masz zbyt dużo środków w skarbcu, aby otrzymać pomoc z Funduszu.
+FundPath96	Fundusz wspiera imperia w trudnej sytuacji. Aby zaciągnąć zwykłą pożyczkę, otwórz Finanse i wybierz Pożyczki.
+AirValid96	Odpowiednie miejsce
+AirChoose96	Kliknij, aby wybrać ten teren. Projekt trzeba jeszcze zatwierdzić.
+AirCity96	Wybierz pole należące do miasta {0}.
+AirCenter96	Lotnisko nie może zastąpić centrum miasta.
+AirGround96	Na tym terenie nie można zbudować lotniska. Wybierz inne pole.
+AirFog96	Wskaż kursorem widoczne pole wybranego miasta.
+AirOther96	To pole należy do innego miasta. Wróć do wyceny, aby zmienić miasto.
+AirFunds96	Miejsce dostępne. Za mało środków na twój udział. Zmień podział.
+MapMove96	Przeciągnij mapę lub użyj strzałek. Zmień przybliżenie kółkiem myszy.
+TradeNone99	Brak importu od tego partnera.
+TradeBought99	Kupione dostępy
+TradeDelivered99	Dostarczono
+TradeCost99	Koszt odkupu (szac.)
+TradeRules99	Tu znajdziesz środki dwustronne. Sankcje zbiorowe są dostępne w Kongresie.
+FundCap101	Zwiększenie udziału wymaga wpłat innych członków.
+FundPaid101	Kolejna wpłata w następnej turze.
+FundReach101	Waga kolejnego głosu
+FundEffect101	Od dwóch członków Funduszu udział na koniec poprzedniej tury zwiększa wpływy w Kongresie przy głosowaniach nad prawami i kryzysami. Premia rośnie wraz z kapitałem do 10 000. Wtedy udział 10% daje 0,4% dodatkowych wpływów. Maksimum 2,4%. Głosowania Funduszu są odrębne.
+FundTerms101	Jedna wpłata na turę. Po założeniu funduszu udział po wpłacie nie może przekraczać 60%.
+FundIdle101	Wpływ w tym Kongresie jest niedostępny.
+HistoryGone103	{0} (upadłe imperium)
+HistoryTip103	To imperium upadło. Jego akta są nadal dostępne w archiwum. Nawiązanie kontaktu dyplomatycznego nie jest już możliwe.
+FundBlocked103	Finansowanie wstrzymane przez Kongres
+FundFreeze103	Sankcje wstrzymują udzielanie nowych pożyczek i wypłatę kolejnych transz. Spłaty trwają nadal. Na poziomie III zawieszeniu ulegają też prawo głosu w Funduszu i premia do wpływu w Kongresie.
+FundLimits103	W ramach pilnej pomocy możesz otrzymać do dwukrotności swojego udziału, a w programie naprawczym do pięciokrotności. Kwota zależy od rezerw i twojej zdolności do spłaty. Odsetki wynoszą 1% pozostałego kapitału na turę.
+FundRisk103	Kapitał u niewypłacalnych dłużników {0}    Utracony kapitał {1}
+FundExit103	Szacowana wartość twojego udziału przy wystąpieniu z Funduszu {0}. Wyliczenie pomija niespłacane pożyczki. Bieżące zobowiązania mogą opóźnić wypłatę.
+Recovery103	Zamrożony dług {0}    Pozostałe tury windykacji {1}
+RecoveryTip103	Odsetki już nie rosną. Po opłaceniu bieżących rat dług jest w miarę możliwości spłacany w całości. W przeciwnym razie na spłatę trafia połowa pozostałych środków. Po upływie terminu pożyczkodawca traci niespłacony kapitał.
+Loss103	Utracony kapitał {0}
+H150	Trwała niewypłacalność
+H151	pozostała zaległość {0}
+H152	Fundusz poniósł stratę. Kolejny wniosek możesz złożyć od tury {0}
+FundHistory104	Łączne straty Funduszu z pożyczek dla tego imperium   {0}    Ostatnia strata w turze {1}
+InviteUnavailable104	Zaproszenie niedostępne
+TreasuryRoom104	Ta wypłata przekroczyłaby limit skarbca. Wydaj co najmniej {0}, aby ją otrzymać.
+MineHidden108	Aby zlokalizować złoże, musisz widzieć teren i potwierdzić jego właściciela.
+MineYield108	{0} na turę
+MineBuilt108	Złoże zagospodarowane
+MinePlan108	Do zbudowania
+MineOffer108	Oferta od {0}
+MineReply108	Wysłano kontrofertę
+AirTown108	Wybierz miasto
+FundFound108	Utwórz Fundusz
+FundFirst108	Twoja wpłata stanowi kapitał początkowy. Premia do wpływu w Kongresie wymaga dwóch aktywnych członków.
+FundUnknown108	Niepoznani członkowie
+FundLenders108	Znani głosujący wymagani do pożyczki   {0}/2
+FundRange108	Możliwa wpłata   od {0} do {1}
+FundAfterCash108	Skarbiec po wpłacie
+FundAfterPart108	Twój udział po wpłacie
+FundAura108	Szacowany wpływ w Kongresie
+FundLoan108	Weź pożyczkę
+Cancel108	Anuluj
+MineTo108	Twoja oferta dla {0}
+LbFull	Pełny
+LbCustom	Własny
+LbOff	Wyłączony
+LbScope	Obowiązują wszystkie imperia do końca gry. Ustawienia gry mają pierwszeństwo.
+LbInactive	Wszystkie funkcje Concert pozostaną wyłączone w tej grze.
+LbSummary	Włączono {0} z 9 opcji
+LbCredit	Pożyczki bezpośrednie
+LbFund	Fundusz międzynarodowy
+LbTrade	Sankcje handlowe
+LbCongress	Sankcje Kongresu
+LbSupport	Wsparcie i koalicje
+LbMines	Koncesje na zasoby
+LbApply	Zastosuj
+LbNeeds	Fundusz i wspólne sankcje wymagają Kongresu. Tryb pokojowy ogranicza wsparcie wojskowe.
+Bonds109	Obligacje ({0})
+IssueMine109	Moje emisje
+IssueLive109	Otwarte
+IssuePast109	Archiwum
+IssueNone109	Brak wcześniejszych emisji
+IssueFail109	Emisja nieudana
+IssueBid109	Twoja oferta {0} przy co najmniej {1}% na turę
+IssueUntil109	Wycofaj ofertę do końca tury {0}. Wynik w turze {1}.
+IssueCost109	Pożyczasz przyjętą kwotę po wspólnej stopie. Jeśli nie zebrano {0}, nic nie płacisz.
+IssueHeld109	Zadeklarowano już {0}. Wycofaj oferty lub poczekaj do tury {1} na ponowną ocenę.
+IssueSoon109	Kolejna emisja od następnej tury
+IssueTwo109	Mniej niż dwóch uprawnionych pożyczkodawców
+IssueWait109	Wniosek kredytowy w toku
+IssueScore109	Minimalna ocena 55/100
+IssueStability109	Niespełnione warunki stabilności lub spłaty
+IssueDeficit109	Deficyt budżetowy
+IssueCurrent109	Masz już otwartą emisję
+IssueDebt109	Twoje obligacje wymagają spłaty
+IssuePeer109	Pożyczki między tymi imperiami są zablokowane
+IssueFree109	Na ofertę dostępne jest mniej niż 20
+IssueSize109	Limit emisji poniżej minimum 80
+Received109	Pożyczka spłacona. Otrzymano {0} odsetek.
+Paid109	Pożyczka spłacona. Zapłacono {0} odsetek.
+NoLoan109	Brak aktywnych pożyczek z partnerem {0}
+ClosedLoan109	Sprawa została zamknięta.
+LoanCount109	Liczby na kartach oznaczają liczbę spraw.
+LoanEmpty109	Brak spraw w tej kategorii
+Tranche109	Udział w obligacji
+LbYes	Tak
+LbNo	Nie
+LbFullHelp	Włącz dla wszystkich imperiów funkcje dozwolone przez ustawienia gry.
+LbCustomHelp	Wybierz funkcje dla wszystkich imperiów lub przywróć swój poprzedni wybór.
+LbOffHelp	Rozegraj tę partię bez Concert.
+LbAidHint	Zaoferuj bezzwrotną pomoc finansową co turę lub o nią poproś, także w czasie pokoju.
+LbCreditHint	Uzgodnij pożyczkę między dwoma imperiami. Obligacje skarbowe i Fundusz działają niezależnie.
+LbBondsHint	Emituj lub kupuj obligacje. Potrzeba aktywnego Kongresu i jednego imperium w epoce przemysłowej.
+LbFundHint	Wpłacaj do Funduszu i ubiegaj się o pożyczki. Kongres musi być aktywny.
+LbTradeHint	Ogranicz zakupy, sprzedaż lub tranzyt w kontaktach z innym imperium bez udziału Kongresu.
+LbCongressHint	Gdy Kongres rozpocznie obrady, proponuj wspólne sankcje wobec agresora i głosuj nad nimi.
+LbSupportHint	Twórz koalicje i pomagaj imperium na wojnie. Tryb pokojowy ogranicza wsparcie wojskowe.
+LbMinesHint	Sfinansuj wydobycie z wolnego złoża w innym imperium i podziel się surowcami.
+LbAirHint	Sfinansuj lotnisko w innym imperium lub wykup prawo tranzytu przez istniejące lotnisko.
+RequiredMods115	Brakuje następujących dodatków do tego zapisu lub ich wersje się różnią.    {0}
+OpposedSupport115	Już wspierasz przeciwną stronę.
+VoteMax115	Jak daleko chcesz się posunąć?
+VoteLower115	Twój głos popiera też niższe poziomy.
+VoteFor115	Głosuj za poziomem {0}
+VoteImpact115	Środki na poziomie {0}
+VoteKnown115	Znani sygnatariusze   {0}
+VoteAtWar115	Trwający konflikt
+VoteAgainst115	Bez sankcji
+FundDelta115	Przyrost wpływu w Kongresie po wpłacie
+FundSolo115	Potrzeba dwóch aktywnych członków
+FlowContract115	Według umowy
+FlowLast115	Ostatnia wpłata
+FlowFirst115	Pierwsza wpłata
+FlowNext115	Następny termin spłaty
+FundDeltaHint115	Przyrost to zmiana premii za aktywne udziały, bez udziałów oczekujących na wycofanie. W trwających głosowaniach głosy zachowują początkową wagę.
+TalkDebt115	Jesteście nam winni {0}. My jesteśmy wam winni {1}. Kwoty nie obejmują odsetek.
+TalkAid115	Aktywne umowy o pomocy między naszymi imperiami   {0}
+TalkPact115	Pakt obronny z państwem {0}
+TalkCall115	Prośba o pomoc przeciwko państwu {0}
+TalkFunds115	Przekażę {0} na walkę z państwem {1}
+TalkLessons115	Budżet na instruktorów do walki z państwem {1} wynosi {0}
+TalkResearch115	Budżet badań do walki z państwem {1} wynosi {0}
+VoteFinance115	Sygnatariusze zawieszają pomoc i nowe pożyczki w relacjach z państwem {0}. Spłaty trwają.
+VoteTrade115	W relacjach z państwem {0} sygnatariusze zawieszają pomoc, nowe pożyczki, handel zasobami strategicznymi, koncesje i transport.
+VoteBreak115	Sygnatariusze zawieszają pomoc, nowe pożyczki, koncesje, transport i cały handel z państwem {0}. Umowy ambasad zostają anulowane.
+AwaitReply116	Oczekiwanie na odpowiedź od {0}
+LastDelivery116	Prawa wygasną w turze {0}
+BondUnavailable116	Rynek był niedostępny w chwili zamknięcia.
+BondGrade116	Ocena emitenta spadła przed zamknięciem.
+BondIneligible116	Emitent przestał spełniać warunki kredytu.
+BondNeedEnded116	W chwili zamknięcia pożyczka była zbędna lub zbyt droga.
+BondShortfall116	Ważne oferty nie osiągnęły minimum przy zamknięciu.
+BondSettlement116	Rozliczenie nie powiodło się. Nie wypłacono środków.
+AirBuilder116	Budowniczy
+AirShare116	Udział gospodarza
+AirDate116	Przy otwarciu teraz tranzyt do końca tury {0}
+AirRules116	{0} zyskuje prawo tranzytu od otwarcia. Gospodarz zachowuje lotnisko bez przejęcia technologii.
+AirSplit116	Podział dotyczy tylko pieniędzy. Budowniczy zapewnia wymaganą ludność, wpływy i zasoby. Gospodarz może złożyć jedną kontrofertę.
+BatchSelect117	Wybierz
+BatchAll117	Zaznacz wszystko
+BatchHint117	Wybierz wiersz. W grupie muszą być ten sam partner i ta sama rola.
+BatchSign117	Przy podpisaniu
+Board117	Interwencje
+BoardTerms117	Kwota / termin
+BoardAttack117	Atak ze strony {0}
+FundPair117	Przy 2 aktywnych członkach dostępne są tylko pożyczki awaryjne. Potrzebny jest 1 głos za od drugiego członka.
+PactNeutral117	Neutralność z powodu sprzecznych sojuszy
+PactAdmission117	Wojna, jawna wrogość lub surowe sankcje między sygnatariuszami.
+BatchResult117	Zatwierdzono {0}/{1}
+StopAid118	Wstrzymano pomoc i nowe pożyczki
+StopFund118	Finansowanie z Funduszu zamrożone
+StopRes118	Embargo na surowce strategiczne
+StopTransit118	Ograniczono koncesje i tranzyt
+StopTrade118	Pełne embargo handlowe
+StopEmbassy118	Anulowano umowy ambasad
+Kept118	Umowy nadal w mocy
+KeptShort118	Pokój, nieagresja i spłaty
+StopVote118	Ukarane imperium traci prawo głosu w Funduszu i premię do wpływu w Kongresie.
+KeptDetail118	Nadal można negocjować pokój i pakty o nieagresji. Spłaty trwają nadal.
+FundVoters118	Znasz za mało uprawnionych do głosu, by uzyskać pomoc awaryjną.
+FundSuggested118	Zalecana kwota   {0}
+FundCompare118	Wniosek {0}    Limit {1}    Do głosowania {2}
+FundBounds118	Obowiązuje najniższa kwota.\nDostępne {0}\nUdział × 2 = {1}\nZdolność do spłaty × 5 = {2}\nMaksimum {3}
+FundCapital118	Z aktywnego kapitału ({0}%, minimum 100)   {1}\n2 aktywnych członków 15%\n3–4    20%\nod 5    25%
+FreezeDraw118	Fundusz wstrzymuje nowe pożyczki i wypłatę kolejnych transz dla objętego sankcjami imperium.
+AudienceRetry119	Audiencja niedostępna. Spróbuj ponownie z poziomu depesz.
+NoPeerMail119	Brak próśb od tego imperium.
+AidNames119	Otwórz pomoc na mapie, aby zobaczyć nazwy.
+FundFill119	Wpisuje kwotę bez wysyłania. Możesz ją zmienić. Pokrywa niedobór do progu w ramach limitu.
+Offensive119	Sygnatariusze nie mogą dołączyć do ataku objętego sankcjami imperium.
+Reserved119	Wsparcie dla partnera już zarezerwowane. Przystąpienie do wojny to odrębna decyzja.
+Coattacker119	Atakuje z {0}
+Preview119	Podgląd. Zgłoszenie otwiera głosowanie bez oddania głosu.
+Info120	Informacja
+Action120	Do rozpatrzenia
+AutoEnd120	Ostatnia tura obowiązywania to {0}. Prawa wygasną automatycznie w turze {1}.
+NoRenew120	Nie musisz nic robić. Brak automatycznego odnowienia. Zawieszenie nie przesuwa terminu.

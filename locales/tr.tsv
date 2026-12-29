@@ -1,0 +1,1385 @@
+A001	Uluslar Konseri
+A002	İlişkiler
+A003	Maliye
+A004	Savunma
+A005	Ticaret
+A006	Kayıtlar
+A007	Yardım
+A008	Yardım anlaşmaları
+A009	Makbuzlar
+A010	Günlük
+A011	Görev süreleri
+A012	Nüfuz
+A013	Krediler
+A014	Fon
+A015	Paktlar ve müdahaleler
+A016	Yaptırımlar
+A017	İmtiyazlar
+A018	Diyalog
+A019	Barış
+A020	İttifak
+A021	Vasallık
+A022	Aynı hükümdara bağlı
+A023	Dış ilişkiler
+A024	Savaş
+A025	Temas
+A026	Heyet
+A027	Siz
+A028	İmparatorluk
+A029	Hazine
+Turn	Tur {0}
+TurnShort	T{0}
+Economy	{0}   /   tur başına {1}
+WelcomeTurn	Diplomasi   /   Tur {0}
+A034	Elçileriniz pakt kurmak için görüşebilir, bir müttefiki finanse edebilir veya yurt dışında bir maden yatağını işletebilir. Diğer imparatorluklar da aynı imkânlara sahiptir ve kendi aralarında görüşür.
+A035	Ödemeler hazineleri etkiler. Sonraki kayıtlara anlaşmalar da dâhil edilir. İlk oyun kaydınızın bir kopyasını saklayın.
+A036	Daha sonra
+A037	Bu oyunda etkinleştir
+A038	Kapat
+A039	Sıranız bekleniyor…
+A040	Ödemeler askıya alındı. Önceki oyun kaydınızı saklayın ve BepInEx günlüğüne bakın.
+A041	Teklif inceleniyor…
+A042	Karar bekleyen konu yok
+A043	Bir bölümde kararınız bekleniyor
+Pending	Kararınızı bekleyen bölüm sayısı   {0}
+A045	Karar işleniyor…
+A046	Karar kaydedildi
+A047	İşlem reddedildi. Anlaşmayı, turu ve bakiyeyi kontrol edin.
+A048	Devam etmeden önce iki hazineyi de kontrol edin
+A049	Onayla
+A050	Kararı kesinleştirmek için tekrar “Onayla” düğmesine tıklayın.
+A051	Kabul et
+A052	Geri çevir
+A053	Reddet
+A054	Karşı teklif
+A055	Feshet
+A056	Geri çek
+A057	Önceki
+A058	Sonraki
+DealNumber	No. {0}
+Pages	Öğe sayısı {0}    /    Sayfa {1} / {2}
+A061	Geçici hükûmet
+Countries	İmparatorluklar   /   {0}
+A063	Görüşmeler ilk temastan sonra başlar.
+Mandate	{0}   Görev dönemi {1}, başlangıç T{2}
+A065	Kararlar ertelendi
+CurrentPolicy	Yürürlükteki doktrin   {0}
+A067	Bu dönem için onayla
+A068	Anlaşmalar ve borçlar devleti bağlar. Yeni hükûmet bunları yeniden müzakere edebilir.
+A069	İmparatorluğunuzun eylemlerine siz karar verirsiniz. Yönetim değişince yeniden doktrin seçebilirsiniz.
+A070	Ad, Concert içindeki yönetimi belirtir. HUMANKIND avatarınız değişmez.
+InfluenceEstimate	Tahminî nüfuzunuz   /   %{0}
+InfluenceWeight	Karşı tarafın doktrinine göre ağırlık    %{0}    /    {1}
+A073	Bağımlılık
+A074	Sizin
+A075	Karşı tarafın (tah.)
+A076	Finansman
+A077	Kredi
+A078	Koruma
+A079	Tedarik
+A080	İkinci bir finansman kaynağı bulun veya aldığınız ödemeleri azaltın.
+A081	Erteleme isteyin veya borcu devralacak başka bir alacaklı bulun.
+A082	Pakttan ayrılmak korumayı azaltır. Diğer güvenceleri karşılaştırın.
+A083	Farklı tedarikçilerden alım yapın veya yeni bir üretim kaynağı geliştirin.
+A084	Savaşan taraflar birbirleri üzerindeki nüfuzlarını savaş boyunca kullanamaz.
+A085	Şu anda hiçbir yükümlülük sizi bu imparatorluğa bağımlı kılmıyor.
+A086	Günlükte, nüfuzun yanıtı değiştirdiği çağrılar işaretlenir.
+AidPower	Yardımınıza tahminî bağımlılığı    %{0}
+AidNeed	Yardımına bağımlılığınız    %{0}
+A089	Savaş, imparatorluklarınız arasındaki doğrudan ödemeleri durdurur.
+A090	Tur başına tutar
+A091	Tur sayısı  (1–30)
+A092	Tek kaynaktan yardım talebi
+A093	Birden çok kaynaktan yardım alınabilir
+AidTotal	Tahminî toplam  {0}    /    İlk ödeme anlaşma sağlanınca yapılır.
+A095	Anlaşma, alınan diğer tüm yardımların yerini alır.
+A096	Her iki taraf da gelecekteki ödemeleri durdurabilir.
+A097	Geçerli bir tutar ve süre girin.
+A098	Yardım teklif et
+A099	Yardım iste
+A100	Etkin yardım anlaşması yok. Ödemeler için Makbuzlar bölümüne bakın.
+A101	Onaylanmış ödeme yok.
+A102	Diplomatik olay yok.
+A103	Etkin
+A104	Karar gerekli
+A105	Beklemede
+AidLine	Tur başına {0}    {1}/{2} ödendi    {3}
+A107	Tek kaynak
+AidCounter	Yardım koşulları   {0} × {1}
+A109	Savunma konseyi
+A110	Hükûmet
+B001	Anapara
+B002	Tur başına faiz (%)
+B003	Taksit sayısı
+B004	Yeni teklif
+MyLoans	Kredilerim ({0})
+RatingAndDue	Kredi notu {0}/100   Sıradaki ödemeler {1}
+B007	Barış içinde olduğunuz ortak yok.
+LoanQuote	Tahminî toplam    {0}    /    Faiz    {1}\nKalan anaparaya sabit faiz uygulanır. İlk taksit gelecek turda.
+B009	Anapara en az taksit sayısı kadar, en fazla 1.000.000 olmalı. Faiz %0–12. Vade 2–40 tur.
+B010	Savaşta rakipler arasındaki ödemeler durur. Art arda üç taksit ödenmezse borçlu temerrüde düşer.
+B011	Kredi teklif et
+B012	Kredi iste
+B013	Etkin kredi veya başvuru yok.
+LoanTerms	Anapara {0}    /    Faiz %{1}    /    Vade {2} tur    /    Tahminî toplam {3}
+B015	Çatışma sürdükçe anlaşma yapılamaz.
+B016	Karşı teklif sun
+LoanRevised	Yeni toplam    {0}
+B018	Teklifi geri çek
+LoanDetails	Kalan anapara {0}    Ödenecek faiz {1}    Gecikmiş anapara {2}\nÖdenen tutar {3}
+B020	2 tur faiz alma
+B021	Erteleme iste
+Payoff	{0} öde
+B023	Durdur ve temerrüdü göze al
+Buyout	Devralan {0}
+B025	Faiz %
+B026	Vade
+Refinance	Borç devri iste   {0}
+B028	Yeni alacaklı, eski alacaklıya borcu faiziyle öder.
+FundEquity	Fon sermayesi
+Dockets	Dosyalar ({0})
+Rating	Kredi notu    {0} / 100
+B032	İstikrar fonu
+B033	Sanayi Çağı’ndan itibaren katılabilirsiniz. İki etkin üye acil kredi sağlayabilir. Toparlanma programı için Çağdaş Çağ ve en az üç etkin üye gerekir.
+FundStats	Kasa {0}    Kullanılabilir {1}    Alacaklar {2}    Payınız {3}
+MemberCount	Bilinen üyeler   {1}/{0}      Sermaye   {2}
+Quota	Kota {0}
+B037	Ayrılma sürüyor
+B038	Henüz hiçbir üyeyle tanışmadınız. Bireysel katkılar gizli tutulur.
+B039	Bekleyen başvurular için kaynak ayrılır. Ayrılanların payları ve etkin sermayenin %20’si korunur. Ayrılma hesabına temerrütteki krediler katılmaz. Sonraki tahsilatlar fonda kalır.
+B040	İlk katkı en az 10.
+B041	Katıl ve öde
+B042	Oy hakkınız askıda. Borçlarınızı ödeyin. Yalnızca önceki dosyalar ayrılmanızı geciktirebilir.
+B043	Ayrılma talebi ver
+B044	Payınız ayrılır. Mevcut yükümlülükler geri ödemenizi geciktirebilir veya azaltabilir.
+B045	Acil yardım   /   tek ödeme
+B046	Toparlanma   /   üç dilim
+Programme	Her dilim 10 turda, tur başına %1 faizle geri ödenir. İki turda bir net bakiye en az {0} olmalı ve gecikmiş borç bulunmamalı. Üç başarısız denetimden sonra ödemeler durur.
+B048	8 tur boyunca tur başına %1 faizle geri ödeyin. Sınır aşılırsa karşı teklif alırsınız.
+B049	Karşı teklif iste
+B050	Oylamaya sun
+B051	İncelenecek dosya yok.
+B052	Toparlanma
+B053	Acil yardım
+CaseAmount	Talep {0}    Teklif {1}    Ödenen {2}    İlk not {3}/100
+Ballot	Oylar {0} / {1}    Yeter sayı {2}    Kabul %{3}    Salt çoğunluk
+RecoveryGoal	Hedef net bakiye {0}. Gecikmiş borç olmamalı. Üç dilimin her biri 10 tur vadeli, tur başına faiz %1.
+B057	Tek ödeme, 8 tur vade ve tur başına %1 faiz. Oy ağırlığının yarısı kotalara göre, yarısı eşit dağıtılır.
+B058	Finansmanı kabul et
+B059	Lehte oy ver
+B060	Aleyhte oy ver
+B061	İmparatorluğunuz kendi dosyası için oy kullanamaz.
+B062	Oy hakkı askıya alındı.
+B063	Oyunuz kaydedildi.
+B064	Ödemeler askıda
+DefaultBalance	Temerrüt    {0}
+B066	Moratoryum sırasında taksit ödenmedi
+NextPayment	T{0} taksiti    {1}
+ReplyDate	T{0} öncesinde yanıt
+C001	Ortak savunma
+C002	Çatışmalar
+Calls	Çağrılar   ({0})
+C004	Savunma paktı kur
+C005	Bir üyeye saldırıldığında herkese yardım çağrısı gider. Her üye katkısını kendi seçer. Taarruza veya üyelikten önce başlamış bir savaşa katılım isteğe bağlıdır. Pakttan ayrılmak güvenceyi zayıflatabilir.
+C006	Barış hâlinde olan iki başka imparatorlukla tanışmış olmalısınız.
+C007	İki imzayı da iste
+C008	Oybirliği gerekir. Her imparatorluk tek bir pakta katılabilir. Üç ortak da barış hâlinde olmalıdır.
+PactNo	Pakt no. {0}
+ActiveSince	T{0} itibarıyla etkin
+C011	Onay
+VotesCount	{0} / {1}
+C013	Mali yardım yapabilir, heyet gönderebilir veya savaşa katılabilirsiniz. Savunma çağrısını reddetmek güveni sarsar.
+C014	Onayla
+C015	Pakta davet et
+C016	Pakttan ayrıl
+C017	Ayrılırsanız pakt dağılır.
+C018	Eğitmenler
+C019	Araştırma
+C020	Savaşa katılım
+C021	Yanıt
+C022	Bütçe
+C023	Doğrudan ödeme. Destek veren taraf savaşa girmez.
+C024	Birim deneyimi
+C025	Bilinen teknoloji
+MissionPrice	{0}    puan başına {1}   Azami bütçe {2}
+C027	Katkı sun
+C028	Teklif et
+C029	Uygun cephe yok
+C030	Savaşınız için bir pakt üyesinden destek isteyebilir veya savaşan bir devlete dolaylı yardım sunabilirsiniz. Açık talepler Çağrılar bölümünde listelenir.
+FrontStart	Başlangıç T{0}   Başlatan {1}
+C032	Müttefikiniz müdahale biçimini kendi seçer. Taarruz harekâtı diğer üyelere yükümlülük getirmez.
+C033	Destek çağrısı yap
+SupportTerms	Dolaylı destek sunulacak taraf {0}. Alıcı kabul etmelidir. Heyet için uygun bir birim veya bildiğiniz bir teknoloji üzerinde süren araştırma gerekir.
+C035	Kayıtlı çağrı yok.
+C036	Dolaylı destek
+C037	Gönüllü destek çağrısı
+SupportParties	Destek    {0}   →   {1}    /    Rakip    {2}
+C039	Resmen savaş ilan ederseniz savaşa doğrudan katılırsınız.
+C040	Diğer katkı seçenekleri hâlâ geçerli.
+C041	Savaş ilan et
+C042	Çağrıyı reddet
+EffortBudget	{0}    /    Bütçe {1}
+Received	Alınan {0}
+C045	Katkıyı kabul et
+C046	Savunma çağrısını reddetmek veya süresini geçirmek güveni azaltır. Oyunun ittifak kuralları geçerlidir.
+ResourceNo	Kaynak {0}
+C048	Lüks kaynaklar
+C049	Stratejik kaynaklar
+C050	Tüm kaynaklar
+C051	Yeni tedbir
+Rules	Yürürlükte   ({0})
+Imports	İthalat   ({0})
+C054	Ticari ilişki yok.
+C055	Alımları durdur
+C056	Satışları askıya al
+C057	Geçişi engelle
+C058	Tümü
+C059	Lüks
+C060	Stratejik
+C061	Tek kaynak
+C062	Tur cinsinden süre
+RouteCount	Tanıdığınız imparatorluklar arasında topraklarınızdan geçen hat sayısı    {0}. Alternatif bir yol tedbiri etkisiz kılabilir.
+C064	Seçilen yöndeki yeni alımlar engellenir. Daha önce edinilen erişim hakları korunur.
+C065	Bu kategoride toplu alım da yapılamaz.
+C066	Tedbiri uygula
+C067	Süre 1–30 tur. Tedbiri erken kaldırabilirsiniz.
+C068	İmparatorluğunuzu ilgilendiren tedbir yok.
+RuleScope	{0}    Hedef {1}   T{2} başında sona erer
+NewSales	{0} (Yeni alımları etkiler)
+C071	Aynı tedbiri uygulamaya davet edildiniz. Tedbiri diğer üyelerden bağımsız olarak kaldırabilirsiniz.
+C072	Katıl
+C073	Oyunun ticaret kurallarına göre önceden ödenmiş ithalat ve kapalı topraklara uğramayan yollar kullanılabilir.
+Partners	Ortaklar    {0}    /    Davetler    {1}
+Loss	Bırakılan haklar {0}   Kaybedilen teslimatlar {1}
+C076	Tedbire davet et
+C077	Tedbiri kaldır
+C078	Mevcut alımları incele
+C079	Tanıdığınız imparatorluklarla alım veya sevkiyat tespit edilmedi.
+Supplies	Satın alınan haklar {0}    Teslim edilen {1}    Toplam hak {2}
+Estimate	Yeniden alım için tahminî bedel    {0}    /    Fiyat değişebilir.
+C082	Yalnızca kendi boykotunuzun kapsadığı alımlardan vazgeçebilirsiniz.
+C083	Vazgeçilen alımlar bedel iadesi olmadan iptal edilir. Boykotu kaldırmak kaybedilen erişim haklarını geri getirmez.
+DropAccess	Satın alınan {0} haktan vazgeç
+C085	Alım boykotu
+C086	Satış kısıtlaması
+C087	Geçiş yasağı
+D001	Yatak
+D002	At
+D003	Bakır
+D004	Demir
+D005	Kömür
+D006	Güherçile
+D007	Petrol
+D008	Alüminyum
+D009	Uranyum
+Sites	Yataklar  ({0})
+MySites	İmtiyazlarım  ({0})
+D012	Uygun kaynak yatağı yok
+D013	Yönetilecek imtiyaz yok
+D014	İşletmeci hücreyi keşfetmiş ve kaynağı çıkarma teknolojisini öğrenmiş olmalıdır. Ev sahibi teknolojiye sahip olmadan da imza atabilir. Barış ve boş bir yatak gerekir.\n\nSınırlar değişmez. İşletmeci inşaatı yönetir, işletmeyi durdurabilir ve yeniden başlatabilir.
+SiteTitle	{0} / {1}   Hücre {2}
+D016	İki taraf da çıkarma teknolojisine sahip.
+D017	Ev sahibinde eksik olan teknik bilgiyi siz sağlıyorsunuz.
+Building	İnşaatı siz yönetirsiniz.\nEv sahibi çalışmalar için {0} alır ve tesis onda kalır. Beklenen üretim    tur başına {1}.
+D019	Üretim yapılan tur başına bedel
+D020	İşletmecinin payı
+ChangeShare	%{0}    /    Değiştir
+D022	Üretim yoksa bedel ödenmez. Paylaşım toplam teslimata göre yapılır.
+D023	Bakiyenizi, bedelin 0–100.000 arasında ve sürenin 2–60 tur olduğunu kontrol edin.
+D024	İmtiyaz teklif et
+D025	İki taraf da imzaladığında inşaat bedelini ödersiniz. Kullanım ücreti üretime bağlıdır.
+LeaseTitle	No. {0} {1}    Hücre {2}   {3}
+D027	İşletmecisiniz
+D028	Ev sahibisiniz
+D029	Sona erdi
+LeaseParties	İşletmeci    {0}    /    Ev sahibi    {1}
+LeaseTerms	İnşaat {0}    Bedel üretim yapılan tur başına {1}    Süre {2} tur\nİşletmeci %{3}    Ev sahibi %{4}
+EndAt	T{0} başında sona erer
+LeaseOutput	Toplam üretim    {0}    /    İşletmeci    {1}    /    Ev sahibi    {2}\nÖdenen bedeller    {3}
+D034	İmtiyaz, inşaat başlamadan sona erdi.
+D035	Karşı teklif    /    Bedel ve pay
+OperatorShare	İşletmeci   %{0}
+D037	Karşı teklifi gönder
+D038	Anlaşma sağlanınca işletmeci ödeme yapar ve inşaat başlar.
+D039	Tesis ev sahibinde kalır. İlk üretim turunun bedeli tesis devreye girdiğinde alınır.
+BuildFee	İnşa et   {0} + üretim varsa {1}
+D041	İşletmeyi sürdür
+D042	İşletmeyi durdur
+D043	İmtiyazı feshet
+D044	işletmeci lehine yuvarlandı
+OutputSplit	Toplam üretim {0} birim    /    işletmeci {1}    /    ev sahibi {2}
+BuildCap	Başlangıç    en fazla {0}    /    Sözleşme üst sınırı    {1}
+E001	Görevdeki hükûmet
+E002	İlk görev dönemi
+E003	Belirsiz
+E004	Küçük konsey
+E005	Otokrasi
+E006	Aristokrasi
+E007	Cumhuriyet
+E008	Monarşi
+E009	Mutlak monarşi
+E010	Meşruti monarşi
+E011	Tek parti rejimi
+E012	Demokratik cumhuriyet
+E013	Oligarşi
+E014	Bağımsızlık
+E015	Ortak güvenlik
+E016	Bölgesel denge
+E017	Dayanışma
+E018	Antlaşmalara bağlılık
+E019	Yayılma
+E020	Açık ticaret
+E021	Fırsatçılık
+E022	Himaye arayışı
+E023	Tarafsızlık
+E024	İlkelerin savunulması
+E025	İntikam
+E026	Hegemonya
+E027	Tek bir ortağa bağımlılığı sınırla
+E028	Savunmayı birleştir ve maliyeti paylaş
+E029	Uzak savaşlara girmeden rakibi dizginle
+E030	Savunmasız ortaklara yardım et
+E031	Mevcut güvenceleri yerine getir
+E032	Toprak kazanmak için taarruzu göze al
+E033	Yolları açık tut ve yatırım yap
+E034	Daha iyi bir teklif için taraf değiştir
+E035	Güçlü bir ortağın korumasını sağla
+E036	Savaşa katılma yükümlülüklerini sınırla
+E037	Benzer kurumlara sahip ortakları tercih et
+E038	Yenilgiden sonra yeniden silahlan
+E039	Kredi ve güvencelerle devletleri himayene çek
+E040	Siyasi yönelim seçildi
+E041	Geçici devrim hükûmeti
+E042	yükümlülükler korundu
+E043	Koşulları yeniden müzakere et ve hazineyi koru
+E044	Geri çekil ve uzlaşma ara
+E045	Kamu düzenini yeniden sağla
+E046	İstikrar sonrası toparlanma
+E047	Kriz
+E048	Krizden çıkış
+E049	Devrimin sonu
+E050	Kurumsal reform
+E051	Siyasi kriz
+TermNo	Görev dönemi {0}
+E053	yönelim seçilmeli
+E054	Yeni çağ
+E055	ortaklar yeniden değerlendiriliyor
+E056	Diplomasiye dön
+EmpireNo	İmparatorluk {0}
+QGive	Size {1} tur boyunca tur başına {0} yardım teklif ediyorum
+QAsk	Bana {1} tur boyunca tur başına {0} öder misiniz?
+QLoan	Size {2} tur vadeyle %{1} faizli {0} kredi veriyorum
+QBorrow	Bana {2} tur vadeyle %{1} faizli {0} kredi verin
+QGrace	{0} numaralı kredimin ödemesini erteleyin
+QMine	{0} numaralı hücreyi tur başına {1} ödeyerek {2} tur işletmek istiyoruz, payımız %{3} olsun
+QPact	{0} numaralı imparatorlukla birlikte savunma paktı kuralım
+QCall	{0} numaralı imparatorluğa karşı bana yardım edin
+QFunds	{1} numaralı imparatorluğa karşı size {0} mali destek sunuyorum
+QLessons	{1} numaralı imparatorluğa karşı eğitmenler için size {0} bütçe ayırıyorum
+QResearch	{1} numaralı imparatorluğa karşı araştırma için size {0} bütçe ayırıyorum
+QInfluence	Ne kadar nüfuzum var?
+QDoctrine	Hedefleriniz neler?
+QBalance	Size ne kadar borcum var?
+QReasons	Son anlaşma
+QBoycott	Stratejik kaynaklarınızı {0} tur boykot ediyorum
+QLuxury	Lüks kaynaklarınızı {0} tur boykot ediyorum
+QAll	Tüm kaynaklarınızı {0} tur boykot ediyorum
+QExclusive	Tek yardım kaynağınız olmam şartıyla size {1} tur boyunca tur başına {0} teklif ediyorum
+QRequestExclusive	Tek yardım kaynağım olmanız şartıyla sizden {1} tur boyunca tur başına {0} istiyorum
+QWelcome	Merhaba
+F001	Hibe
+F002	Yardım talebi
+F003	Kredi verme
+F004	Borç alma
+F005	Erteleme
+F006	İmtiyaz
+F007	Pakt
+F008	Çağrı
+F009	Doktrin
+F010	Kalan borç
+F011	Geçmiş
+F012	Yaptırım
+F013	Teklifin süresi doldu
+F014	Gönderim reddedildi. Turu, ortakları, yükümlülükleri ve mevcut kaynakları kontrol edin.
+F015	Teklif iletildi. Günlüğe bakın.
+AidRevised	{1} tur boyunca tur başına {0} öneriyoruz. Onayınız gerekiyor.
+F017	Anlaşma sağlandı
+YouPaid	{0} ödediniz.
+YouGot	{0} aldınız.
+F020	Yanıt bekleniyor.
+F021	Tek kaynak şartınız diğer yardımlarla çelişiyor.
+F022	Onayınız gerekiyor.
+F023	Kredi verildi
+F024	İmzayla inşaat
+Committed	Ayrılan bütçe {0}
+F026	Tedbir yürürlükte
+BlockedUntil	Yeni alımlar {0}. turun başına kadar engellendi.
+F028	Talebinizi netleştirin
+F029	Daha önce tanıştığınız bir imparatorluğu seçin.
+F030	Temas kurulamıyor.
+F031	Tek bir konu seçin ve tam sayılar kullanın. Örneklere göz atıp tutarları düzenleyin.
+F032	Görüşmeler için önce diplomatik ilişkiler kurulmalı.
+F033	Güç dengesi
+PowerBalance	Tahminî nüfuzunuz %{0}. Doktrinimiz hesaba katıldığında bu oran %{1} oluyor. Yardımlarımıza bağımlılığınız %{2}.
+F035	Görev dönemi bilinmiyor.
+F036	Hükûmet geçici.
+F037	Karşılıklı yükümlülükler
+TwoDebts	Bize borcunuz    {0}    /    Size borcumuz    {1}\nFaiz hariç kalan anapara. Etkin hibeler    {2}.
+F039	Son görüşme
+F040	Kayıtlı ikili karar yok.
+F041	Huzura kabul
+F042	Finansman, bir kaynak yatağı veya ittifak üzerine görüşebiliriz. Bir örnek seçip koşulları belirtin.
+F043	İmparatorluklarımız savaşta. Doğrudan anlaşma için barış şart.
+F044	1–30 tur süreyle sıfırdan büyük bir yardım tutarı belirtin.
+F045	Hazineniz ilk ödemeyi karşılamıyor.
+F046	Bu yönde açık bir dosya zaten var.
+F047	Tek kaynak şartı en az iki tur gerektirir.
+F048	Yardım teklifi
+GiveSummary	{1} tur boyunca tur başına {0}, toplam {2} ödersiniz. İlk ödeme anlaşma sağlanınca yapılır.
+AskSummary	{1} tur boyunca tur başına {0}, toplam {2} istersiniz. İlk ödeme anlaşma sağlanınca yapılır.
+F051	Alıcının diğer yardımlarının yerini alır.
+F052	Yardımlar birleşebilir.
+F053	Tur başına faiz %0–12, taksit sayısı 2–40. Anapara taksit başına en az bir birimi karşılamalı.
+F054	Hazineniz anaparayı karşılamıyor.
+F055	Açık bir dosya var. Mevcut krediyi kontrol edin veya erteleme isteyin.
+F056	Kredi teklifi
+F057	Kredi talebi
+LendSummary	{2} taksitle tur başına %{1} faizli {0} kredi verirsiniz. Tahminî toplam {3}. Bunun {4} kadarı kalan anaparanın faizidir.
+BorrowSummary	{2} taksitle tur başına %{1} faizli {0} kredi alırsınız. Tahminî toplam {3}. Bunun {4} kadarı kalan anaparanın faizidir.
+F060	Bu ortaktan aldığınız ve ödemesi hâlâ ertelenebilen bir kredinin numarasını girin.
+F061	Erteleme talebi
+GraceSummary	Kredi no. {0}. Alacaklı onaylarsa iki tur ek faiz işlemez. Borç devam eder.
+F063	Hücreyi, bedeli, 2–60 tur arasında bir süreyi ve payınızı (%25, %50, %75 veya %100) belirtin.
+F064	Bu ev sahibinin seçili hücresinde işletilebilir yatak yok. Keşfi, teknolojiyi ve mevcut hakları kontrol edin.
+F065	Hazineniz inşaat ve ilk işletme bedelini karşılamıyor.
+ConcessionTile	İmtiyaz    /    Hücre {0}
+MineSummary	İşletmeci sizsiniz. İnşaat gerekirse imza sırasında {0} ödersiniz. {2} tur boyunca üretim yapılan her tur için {1} ödersiniz. Payınız %{3}. Harcama sınırı {4}.
+F068	Üçüncü bir imparatorlukla tanışmış olmalısınız.
+F069	Açık bir pakt var veya katılımcılar arasında savaş sürüyor.
+F070	Savunma paktı
+PactSummary	Muhatabınızı ve {0} numaralı imparatorluğu üçlü pakta davet edin. Oybirliği gerekir. Saldırıya uğranırsa herkes katkısını kendi seçer.
+F072	Bu cephe için bu ortağa çağrı yapılamaz.
+F073	Müttefike çağrı
+CallSummary	{0} numaralı imparatorluğa karşı müdahale isteyin. Müttefikiniz destek biçimini kendi seçer.
+F075	Önce karşılayabileceğiniz bütçeyi, ardından rakibin numarasını girin.
+F076	Uygun cephe yok. Muhatabınız savaşta, siz de iki tarafla barış hâlinde olmalısınız.
+BudgetLimit	Bütçe {0} sayısının katı olmalı. Mevcut kapasite {1}.
+F078	Bilimsel destek
+ProxyCash	{0} numaralı imparatorluğa karşı. Bütçe {1}.
+ProxyPoints	{0} numaralı imparatorluğa karşı. Bütçe {1}, en fazla {2} puan.
+F081	Alıcının onayı gerekir. Savaşın dışında kalırsınız.
+F082	Ticarete erişim ve 1–30 tur arasında bir süre gerekir.
+F083	Bu alımlar zaten bir tedbir kapsamında.
+F084	Tek taraflı boykot
+BoycottSummary	Bu imparatorluktan yeni alımları {1} tur engellersiniz ({0}). Ödenmiş ithalat sözleşmeleri korunur.
+F086	İşlem önerilmedi.
+F087	Yerel yanıt gecikti veya koşullar değişti. Yeniden inceleyin.
+F088	Durum değişti. Göndermeden önce teklifi yeniden inceleyin.
+F089	Örneği kullan
+F090	Mesajınız
+F091	Buraya yazın veya yukarıdan bir örnek seçin.
+F092	İncele
+F093	Temizle
+F094	Yerel olarak yorumla
+F095	Çevrimdışı
+F096	Teklifiniz inceleniyor.
+F097	Yorumlanıyor. Çevrimdışı inceleme hâlâ kullanılabilir.
+F098	Yeni görüşme
+F099	Dosyayı aç
+F100	“İncele” bir teklif hazırlar. Teklif ancak onayınızla gönderilir.
+F101	Yerel hizmet niyetinizi tahmin edebilir. Tıkladığınızda cümleniz sayılar gizlenerek hizmete iletilir.
+F102	Concert’in talebinizi ve tutarları doğru yorumladığını kontrol edin.
+PendingLetter	Onay bekleyen taslak (T{0})
+F104	Boykotu onayla
+F105	Gönderimi onayla
+F106	Taslağın süresi doldu. Maliyeti ve ilişkileri kontrol edin.
+F107	Bir karar bekleniyor. Yeniden inceleyin.
+SeeTab	Görüntüle    {0}
+F109	Yorumlama kullanılamıyor. Bir örnek veya daha açık bir ifade kullanın.
+F110	Örnekteki sayıları değiştirin. Teklifi inceleyin ve göndermek için onaylayın.
+H001	tek kaynak şartı çok maliyetli veya rakip teklif daha avantajlı
+H002	Karşı teklif no. {0}
+H003	Teklif {0} × {1}
+H004	Talep {0} × {1}
+H005	Tek kaynak şartlı teklif {0} × {1}
+H006	Tek kaynak şartlı talep {0} × {1}
+H007	İlişkilere ara verildi
+H008	Teklifin süresi doldu
+H009	Ödeme yapılmadı
+H010	yetersiz kaynak
+H011	Ödeme kesildi
+H012	{0} ödendi
+H013	tamamlandı
+H014	Teklif reddedildi
+H015	Anlaşma alıcıyla yeniden müzakere edilmeli
+H016	Yerine yeni bir teklif geldi
+H017	Gelecekteki taksitler iptal edildi
+H018	Teklif geri çekildi
+H019	Ev sahibi bekleniyor
+H020	İmtiyaz no. {0}
+H021	İnşaat {0}
+H022	üretim yapılan tur başına {0}
+H023	işletmeciye %{0}
+H024	Maden no. {0}
+H025	{0} ve işletmeciye %{1}
+H026	İmtiyaz reddedildi
+H027	İmzalandı
+H028	işletmeci inşaat emri vermeli
+H029	İnşaat reddedildi
+H030	makbuzlara bakın
+H031	İnşaat finanse edildi ve tesis kuruldu
+H032	Ev sahibi imtiyazı geri aldı
+H033	İşletmeci çekildi
+H034	Sahanın denetimi kaybedildi
+H035	İlişkiler kesildi
+H036	Haklar sona erdi
+H037	Duraklatıldı
+H038	yeni bedel alınmıyor
+H039	Üretim veya teslimat askıda
+H040	Faaliyette
+H041	işletmeci payı {0} / {1}
+H042	Askıya alındı
+H043	işletme bedeli karşılanamıyor
+H044	Teslimat onaylanmadı
+H045	ödeme askıda
+H046	İşletme bedeli reddedildi
+H047	erişim askıda
+H048	İncelenecek teklif
+H049	Kredi no. {0}
+H050	Yeniden finansman
+H051	{2} tur vadeyle %{1} faizli {0}
+H052	Ödeme yapılamıyor
+H053	Borç {0} numaralı krediyle devralındı
+H054	Kredi kullandırıldı
+H055	Eski alacaklıya doğrudan ödeme yapıldı
+H056	Teklif reddedildi
+H057	Koşullar geçerliliğini yitirdi
+H058	İki tur ek faiz alınmaması talebi
+H059	Erteleme reddedildi
+H060	Ek faizsiz erteleme
+H061	devam tarihi T{0}
+H062	Tek taraflı moratoryum
+H063	temerrüt riski
+H064	Temerrüt sona erdi
+H065	İmzacılardan biri artık yok
+H066	silinen anapara {0}
+H067	Erteleme talebinin süresi doldu
+H068	Çatışma boyunca askıda
+H069	Borç ödemesi onaylanmadı
+H070	Ödeme sorunu
+H071	anapara korundu
+H072	Borç kapandı
+H073	ödenen faiz {0}
+H074	Temerrüt
+H075	alacak {0} tutarında donduruldu
+H076	Ödenen {0}
+H077	gecikmiş tutar {0}
+H078	erteleme müzakere edilmeli
+H079	Taksit {0}
+H080	kalan anapara {0}
+H081	Teklif geri çekildi
+H082	Zorunlu harcamaları korumak için moratoryum. Gecikmiş borçlar hâlâ ödenmeli.
+H083	{0} numaralı yardım sona erdi
+H084	Alıcı yeniden serbestçe müzakere edebilir.
+H085	Krizde iç harcamalar önceliklidir.
+H086	{0} numaralı imtiyaz sona erdi
+H087	{0} tur faaliyet olmadı.
+H088	Üyelik Sanayi Çağı’nda başlar
+H089	Program Çağdaş Çağ’da açılır
+H090	İki başka üyeyi tanımanız gerekir
+H091	Bir başvuru veya geri ödeme zaten sürüyor
+H092	Temerrüt veya 35/100 altında not
+H093	Bakiye ve borç ödemelerine göre hazine yeterli
+H094	Rezerv veya geri ödeme kapasitesi yetersiz
+H095	Üst sınır    {0}
+H096	Kredi notu    {0}/100
+H097	Borç ödemesi    {0}
+H098	Dosya no. {0}
+H099	Karşı teklif {0}
+H100	başvuranın onayı gerekli
+H101	Oylama başladı
+H102	T{0} başında kapanır
+H103	Karşı teklif reddedildi
+H104	Yeni üst sınır
+H105	Yeni tutar kabul edildi
+H106	T{0} başlamadan oy verin
+H107	lehte oy
+H108	aleyhte oy
+H109	Yeter sayı sağlanamadı
+H110	Ağırlıklı çoğunluk yetersiz
+H111	Başvuranın durumu kötüleşti veya rezervler azaldı
+H112	Ödeme kesildi
+H113	fon kasasını kontrol edin
+H114	Ödemeler tamamlandı
+H115	taksitler Krediler bölümünde
+H116	{0}. dilim ödendi
+H117	denetim {0}. turda
+H118	Başvuran çekildi
+H119	sonraki ödemeler iptal edildi
+H120	Karşı teklifin süresi doldu
+H121	Üç denetim başarısız oldu
+H122	borç devam ediyor
+H123	Net bakiye yetersiz
+H124	Gecikmiş borçları ödeyin
+H125	sonraki denetim T{0}
+H126	Net bakiye {0}
+H127	Açık verilen tur sayısı {0}
+H128	Savaşlar {0}
+H129	Gecikmeler {0}
+H130	Temerrütler {0}
+H131	Üyelik
+H132	Ortak rezerve {0} ödendi
+H133	Ayrılma talep edildi
+H134	yalnızca mevcut dosyalar ayrılmayı geciktirir
+H135	Boş koltuk
+H136	kota fonda kaldı
+H137	Ayrılma
+H138	{0} iade edildi, kayıp {1}
+I001	Kriz no. {0}
+I002	güven azaldı
+I003	Destek teklif edildi
+I004	Savunma çağrısı
+I005	Gönüllü katılım istendi
+I006	Destek teklifi geri çevrildi
+I007	Cephe veya ittifak değişti
+I008	Heyet gönderilemiyor
+I009	masraflar iade edildi
+I010	Heyet görevi doğrulanamıyor
+I011	işlem askıda
+I012	{0} tutarında destek ödendi
+I013	Eğitim
+I014	İş birliği
+I015	{1} karşılığında {0} puan
+I016	Emir zaten iletildi
+I017	dolaylı destek mümkün
+I018	Antlaşma veya statü uyumsuz
+I019	Emir beklemede
+I020	Savaş ilanı iletilemiyor
+I021	Çağrı reddedildi
+I022	Tarafsızlık seçildi
+I023	Savaş ilanı iletilmedi
+I024	Resmî savaş ilanı iletildi
+I025	onay bekleniyor
+I026	Savaşa katılım onaylandı
+I027	Oyun reddetti
+I028	dolaylı katkı mümkün
+I029	Emir onaylanmadı
+I030	yeniden gönderilmeyecek
+I031	Çatışma sona erdi veya müdahale koşulları ortadan kalktı
+I032	Yanıt süresi doldu
+I033	Savunma antlaşması T{0} öncesinde onaylanmalı
+I034	Genişleme için T{0} öncesinde oybirliği gerekli
+I035	Üyelik reddedildi
+I036	Başvurular birbiriyle uyumsuz
+I037	Güvence yürürlükte
+I038	İmzacı sayısı {0}
+I039	Genişleme durduruldu
+I040	Bir imzacı çekildi
+I041	Dağılma
+I042	üçten az imzacı
+I043	Pakttan ayrılma
+I044	Onay süresi doldu veya ilişkiler kesildi
+I045	İmzacılar arasında kopuş
+I046	pakt dağıldı
+I047	Çağrı no. {0}
+I048	Askerî müdahale kararında nüfuz belirleyici oldu.
+I049	Dolaylı destek kararında nüfuz belirleyici oldu.
+I050	İç kriz katılımı sınırladı.
+I051	İç kriz sırasında talep reddedildi.
+I052	Siyasi geçiş döneminde talep reddedildi.
+I053	Tedbir no. {0}
+I054	{0}. turun başına kadar alım boykotu
+I055	{0}. turun başına kadar satış kısıtlaması
+I056	{0}. turun başına kadar geçiş yasağı
+I057	Erken kaldırıldı
+I058	tedbir no. {0}
+I059	{0} erişim hakkından vazgeçildi
+I060	{0} numaralı tedbire davet
+I061	Katılım
+I062	Ret
+I063	Süre sonu
+I064	İşlem kullanılamıyor
+I065	Savaş desteği yetersiz
+I066	İlişkiler bölümünde resmen savaş ilan edilemiyor
+I067	Geçersiz
+I068	Zaten ödendi
+I069	Ödeme çakışması
+I070	Ödeme iptal edildi
+I071	Hazine işlemleri askıda
+X001	Klasörü yerel bir diske, oyunun ve oyun verilerinin klasörleri dışına çıkarın.
+X002	Dosya yoluna izin verilmiyor.
+X003	Yol profil dışında.
+X004	Daha kısa bir yerel yol seçin.
+X005	Dosya bağlantısı reddedildi
+X006	Dosya eksik veya sürümü farklı
+X007	Kaynak değişti
+WrongContent	{0} içinde beklenmeyen içerik
+X009	En fazla 256 MB boyutunda tek oyunculu bir .ctr kaydı seçin.
+X010	Üst veriler eksik veya sınırı aşıyor.
+X011	Üst veriler okunamıyor.
+X012	Üst veriler tutarsız.
+X013	Concert yalnızca tek oyunculu oyunlarda çalışır.
+X014	Tur tanınmadı.
+X015	Concert profili dışından bir kaynak kaydı seçin.
+X016	Başka bir oyun bu adı kullanıyor. İkisini de saklamak için kaynak kopyanın adını değiştirin.
+X017	Sürüm listesi bozuk.
+X018	Sürüm listesi eksik.
+X019	İçe aktarmadan önce oyunu kapatın.
+X020	Profilde çok fazla iç içe klasör var.
+X021	Önce HUMANKIND oyununu kapatın.
+X022	Steam istemcisi bulunamadı.
+X023	HUMANKIND oyununu kapatın, Steam menüsünden çıkış yapın ve “Oyna”ya tıklayın. Concert profili başlangıçta seçilmelidir.
+X024	Steam başlatılamadı.
+InstallCheck	Kurulum doğrulandı    mod.io modları {0} / 5.
+SoloChecked	{0}. tura ait tek oyunculu kayıt kopyası doğrulandı.
+SteamStarted	Steam istemcisi başlatıldı (PID {0})
+X028	Bilinmeyen komut.
+X029	H U M A N K I N D      /      TEK OYUNCULU
+X030	AYRI BİR OYUN
+X031	Yeni oyun başlatın veya tek oyunculu bir kaydı içe aktarın.\nOyun sırasında Concert’i F8 ile veya Esc menüsünden açın.
+X032	Oyun ve dosyalar denetleniyor…
+X033	Kopyayı içe aktar
+X034	Yardım
+X035	OYNA
+X036	Steam başlatılıyor. Oyun bitince buraya dönüp normal profiliniz için Steam’den çıkın.
+X037	Concert’i başlatmadan önce ve oyun bittikten sonra Steam’den çıkın.\nConcert kayıtları Profil klasöründe kalır.
+X038	DİPLOMASİYİ AÇ
+X039	1    Steam menüsünden çıkış yapın ve “Oyna”ya tıklayın.\n2    Kopya yükleyin veya tek kişilik oyun açın. Bildirimleri kapatın.\n3    F8 ile veya Esc menüsünden Concert’i açıp etkinleştirin.\n4    Diplomasi ekranında Concert sekmelerin sağındadır.\n5    Concert’siz oynamak için oyun bitince Steam’den çıkın.
+X040	Geri
+GameCheck	Oyun doğrulandı    mod.io modları {0} / 5    Kayıtlar    {1}
+X042	Bazı kayıtlar eksik modları gerektirebilir.
+Versions	Steam sürümü {0}   /   Concert {1}
+X044	Dosyalar denetleniyor…
+X045	Tek oyunculu kopyayı içe aktar
+X046	HUMANKIND kaydı (*.ctr)
+ImportedCopy	{0}. turun kopyası “Oyun Yükle” bölümünde.
+X048	Kaynak
+X049	Çeviri yok
+X050	Tek kaynaklı yardım
+X051	Tek kaynaklı talep
+X052	Lüks boykotu
+X053	Genel boykot
+ToolsHint	Auto Turn tek oyuncuda anında savaş ister.\nBoşluk araç çubuğunu, Tab genel görünümü açar.
+ToolsMissing	Uyumlu sürüm bulunamadı. Concert tek başına kullanılabilir.
+ToolsCheck	GUI Tools’u kontrol edin veya araçlar olmadan oynamak için işareti kaldırın.
+VCabinet	Hükûmetiniz
+VMail	Mesajlar
+VUrgent	Bu tur yanıtlayın
+VLast	En geç {0}. turda yanıtlayın
+VReceive	Alacağınız
+VGive	Ödeyeceğiniz
+VGift	Geri ödemesiz, bağımlılık riski var
+VPer	Tur başına × tur sayısı
+VGet	Alacak
+VOwe	Ödeme
+VNext	Sonraki tur
+VBalance	Kalan anapara
+VExpected	Zamanında ödenirse
+VLocate	Haritada göster
+VSplit	Bu turdaki pay
+VProducing	Üretimde
+VInterest	Faiz
+VPending	Bekleyen kararlar
+VAtOnce	İmza anında
+VPayTotal	Toplam geri ödeme
+VGainTotal	Toplam alacak
+VBreak	İptal edilen gelecek yardım   −{0}
+VSign	İmzalar
+VUnanimous	Oy birliği gerekir
+VProtect	Saldırı hâlinde her üye nasıl destek vereceğini seçer.
+VBuyout	Anapara önceki alacaklıya gider.
+VSince	Son makbuzdan bu yana hazinedeki değişim   {0}
+VGap	Concert ödemeleri dışında   {0}
+VAudience	Liderle görüş
+VAidTotal	Beklenen toplam
+VPaid	Ödenen tutar
+VNoCash	Yetersiz bakiye
+VFundDoor	Sanayi Çağı’ndan itibaren 2 etkin üyeyle acil kredi alınabilir.
+VReserve	Rezerv
+VFree	Kullanılabilir
+VLoans	Alacaklar
+VQuota	Payın
+VQuorum	Yeter sayı
+VYes	Evet
+VVoice	Oy ağırlığın
+VMajority	Tüm oyların %50’sinden fazlası
+VWeights	Borç alan oy kullanamaz. Oy ağırlığının yarısı oy hakkı olanlara eşit olarak, diğer yarısı payları oranında dağıtılır.
+Dipl01	Savaş riski
+Dipl02	Toprak anlaşmazlığı
+Dipl03	Telafi edilmeyen saldırı
+Dipl04	Ortağı savunma
+Dipl05	İlke çatışması
+Dipl06	Tazminat talebi
+Dipl07	Yardım talebini karşıla
+Dipl08	Savaştaki bir müttefiki destekle
+Dipl09	Krizdeki bir ortağa istikrar kazandır
+Dipl10	İkmali güvenceye al
+Dipl11	Ortak bir rakibi dizginle
+Dipl12	İyiliğe karşılık ver
+Dipl13	Nüfuz kazan
+Dipl14	Ortaklar arası koşullar
+Dipl15	Geri ödenmeme riski
+Dipl16	Kredi vadesi
+Dipl17	Alacaklının nakit durumu
+Dipl18	Ödeme gücü
+Dipl19	Rakip teklif
+Dipl20	Mali bağımsızlık
+Dipl21	Talep üzerinde uzlaşmak savaşı önleyebilir.
+Dipl22	Farklı kaynaklardan borç almak veya borcu yenilemek alacaklının baskısını azaltır.
+BMMarket	Piyasa ({0})
+BMSovereign	Devlet tahvilleri
+BMNew	İhraç et
+BMPublish	Yayımla
+BMBid	Teklif ver
+BMEmpty	Açık ihraç yok
+BMLock	Etkin bir Kongre ve Sanayi Çağı'nda en az bir imparatorluk gerekli
+BMCap	Tur başına azami faiz
+BMFloor	Tur başına asgari faiz
+BMMin	Asgari tutar
+BMCloses	{0}. turda kapanır
+BMPrice	Tur başına %{0}
+BMLots	20'ün katlarını kullan. Asgari tutar talebin en az %60'ı olmalı.
+BMRules	En az iki kredi veren gerekir. Her biri toplanan tutarın en fazla %60'ını karşılayabilir.
+BMRateHelp	Düşük faizlere öncelik verilir. Son kabul edilen faiz herkes için geçerlidir.
+BMReserve	Gizli teklif geri çekilebilir. Para kapanışta kontrol edilir ve aktarılır.
+BMPeak	En yüksek taksit
+BMMaxCost	Tam finansman ve azami faizle
+BMOpen	Teklife açık
+BMPlaced	Finanse edildi
+BMFail	Ödeme yok
+BMCancel	İhraç geri çekildi
+BMMyBid	Teklifin
+BMNeed	İhraç yapılamıyor
+BMCheck	Gelir, borçlar, rezervler ve barışçıl ilişkiler erişimi belirler.
+BMGrade	Risk
+BMRisks	Risk I'den III'e yükselir. Kapanıştan önce kredi notu düşerse ihraç iptal olur.
+BMWorks	Yatırım
+BMOperating	İşletme sermayesi
+BMVol	Toplanan tutar
+BMUnmet	Asgari tutara ulaşılamadı veya güvenlik şartları sağlanmadı.
+BMShare	Üst sınırın
+BMReleased	Para serbest bırakıldı
+H139	{0} numaralı devlet tahvili
+H140	{0}. turdan önce teklifler kabul edilir
+H141	Tur başına %{1} ile {0} toplandı
+H142	Tur başına %{1} ile {0} yatırıldı
+H143	Ödeme olmadan kapandı
+BMShort	Piyasa
+BMRate	Tur başına faiz
+BMNext	{0}. tur ödemesi
+BMLenders	Alacaklılar
+Assembly15	Kongre
+Call15	Oylama talep et
+Majority15	Çoğunluk için {0} oy
+Ceiling15	Yalnızca kabul edilen düzeyi veya üstünü destekleyen imparatorluklar yükümlüdür.
+Vote15	Oyun
+For15	İmzacılar
+Finance15	Krediler ve yardım
+Strategic15	Stratejik kaynaklar ve ulaşım
+General15	Tüm kaynaklar
+Lost15	Önerge reddedildi
+Ports15	Havalimanları
+Port15	{0}. karodaki havalimanı
+Rent15	Tur başına kira
+OnLoan15	Ödenmiş kredi
+Shared15	Yalnızca bu havalimanında ulaşım sağlanır. Askerî üs hakkı vermez. Askıdayken kira alınmaz.
+EmptyPort15	Ortak havalimanı yok
+Cut15	Risk altındaki ithalat   {0}
+PortNeed15	Kendi etkin havalimanın ve ortak ülkede görünen bir havalimanı gerekir. 2 ila 30 tur. Sıfır kira ücretsiz erişim sağlar.
+PortLoan15	Kredi veren erişim kazanır. Yeni ödeme yapılmaz. Geri ödemeler sürer.
+Cap15	En yüksek toplam   {0}
+LeaseRenew	Yenile
+OilRenew	Yeniden görüş
+OilLast	Son tur
+OilRemain	{0} tur kaldı
+OilThrough	Son tur   {0}
+OilExpired	Anlaşma sona erdi
+OilHost	Ev sahibi
+OilOperator	İşletmeci
+OilSum	Teslimat   {0} / {1}
+OilTerm	Süre bitince tesis ev sahibinde kalır
+OilNone	Süre dolunca tesis ev sahibinde kalır. Teknoloji devredilmez. Ev sahibi çıkarma teknolojisine hâlâ sahip değilse yeni bir anlaşma yapılabilir.
+OilOption	Teknoloji devri
+OilRequires	Süre bitince ev sahibi petrol teknolojisini tüm etkileriyle satın alır. Üretim sürmeli ve ön koşullar sağlanmalıdır. Savaş, yetersiz bütçe veya başlamış ya da tamamlanmış araştırma satışı iptal eder.
+OilCost	Aktarım olursa ev sahibi işletmeciye {0} öder
+OilSale	Petrol teknolojisi devredildi
+OilMiss	Devir iptal edildi, ödeme alınmadı
+OilMore	Yeni imtiyaz
+OilOffer	Uzatma önerildi
+OilAgreed	Uzatma imzalandı
+OilRejected	Uzatma reddedildi
+OilCarry	Tesis ev sahibinde kalır ancak ev sahibi henüz çıkarma teknolojisine sahip değildir. Yeni işletmeci gerekli uzmanlığı sağlar. Yeni inşaata gerek yoktur.
+OilRange	{0}. turdan {1}. tura kadar, son tur dâhil
+OilDate	{0}. turda başlar
+OilHold	Tesis ev sahibinde kalır
+OilRate	İşletme payı   Tur başına {0}
+OilClosed	Anlaşma sona erdiğinde ev sahibi hâlâ çıkarma teknolojisine sahip değilse yeniden başvurabilirsiniz.
+OilTech	Teknoloji zaten biliniyor
+OilPause	Askıya al
+OilPlay	Sürdür
+LoanTo	Verilen kredi   {0}
+LoanFrom	Alınan kredi   {0}
+LoanTermsBrief	{0}, tur başına %{1} ile {2} taksitte
+LoanBooked	{0}. turda alındı
+LoanDebit	{0}. turda ödendi
+LoanPlanned	{0}. tur için planlandı
+LoanGraph	Alınacak anapara
+LoanToPay	Ödenecek anapara
+LoanLegend	Düz çizgi kayıtlı ödemeleri, kesikli çizgi aksama olmazsa beklenen ödemeleri gösterir. Ayrıntılar için noktanın üzerine gel.
+LoanLast	Son taksit {0}. turda
+LoanDue	Borçlarım   {0}
+LoanOffers	Teklifler
+LoanDetailsKey	Krediyi yönet
+LoanRating	Puanın   {0}/100
+LoanService	Taksitlerin   {0}
+LoanCost	Kalan anaparaya gelecekteki faiz dâhil değildir. Her taksit anaparanın bir kısmını ve o turun faizini içerir.
+LoanInterest	Faiz her tur kalan anaparaya uygulanır. Anapara azaldıkça faiz de azalır.
+LoanSplit	Yeni krediler hariç gelecek tur ödenecek taksitler. Askıya alma bu tutarı değiştirebilir.
+LoanFailed	Teklifler {0} alt sınırına ulaşmadı. Ödeme yapılmadı.
+PoolEquity	Üyelerin katkıları Fonun sermayesini oluşturur. Bekleyen çekim talepleri ödenene kadar hesaba katılır.
+PoolFree	Taahhütler {0}    Çekimler {1}    Güvenlik payı {2}. Fon aktif sermayenin %20’sini korur.
+PoolBalance	Kasadaki tutar ayrılan parayı da içerir. Alacaklar geri ödenmemiş kredi anaparasıdır.
+PoolJoin	Oy hakkı olan iki üyeyi tanımanız gerekir. Yalnızca iki etkin üye varsa acil kredi için diğerinin onayı yeterlidir.
+PoolKnown	Tanışılan diğer üyeler   {0}/2
+PoolOwn	Fona katkın oy ağırlığını ve borçlanma sınırını etkiler.
+RelHelp	{0} için destek
+RelAlly	Müttefikin
+RelPower	Yararlanan
+RelEnemy	Rakip
+RelWar	Savaşta
+RelAmount	Azami bütçe
+RelEvery	Finansman her tur ödenir. Görevler için tek ödeme yapılır. Barış veya paktın sona ermesi ödemeleri durdurur.
+RelConsent	Diğer imparatorluk kabul etmelidir. Destek savaş başlatmaz. Para yetersizse ödemeler askıya alınır.
+RelUnit	+{0} deneyim
+RelTech	+{0} bilim
+RelTeacher	Uygun bir birimle tek seferlik görev. Deneyim puanı başına beş altın.
+RelResearch	Destek verenin bildiği ve desteği alanın araştırdığı bir teknolojiye tek seferlik katkı. Bilim puanı başına iki altın.
+RelEdit	Teklifi değiştir
+RelEdits	Gönderim eski emri askıya alır. Alıcı yeni şartları kabul etmelidir. Reddederse eski emri sürdürebilirsin.
+RelOK	Destek kabul edildi
+RelNo	Destek kullanılamıyor
+RelFailed	Görev kullanılamıyor
+RelPause	Destek askıya alındı
+RelEnd	Destek sona erdi
+RelModified	Destek değiştirildi
+RelCount	Ödemeler   {0} / {1}
+RelStatus	Destek sürüyor
+RelStop	Desteği bitir
+RelRates	{0} tur
+RelJoin	Savaşa katıl
+RelPaused	Askıdayken ödeme yapılmaz. Sürdürdüğünde geçmiş turlar için ödeme alınmaz.
+RelMore	Destek
+AidPropose	Destek öner
+RelGroup	Koalisyon
+RelOne	1 tur
+RelFront	Cepheler
+RelAlone	Tek seferlik ödeme
+RelBill	İlk ödeme ve görevler   {0}
+RelCap	Bir katkı seç. Toplam bütçe sınırı {0}.
+RelCall	Çağrı   {0}
+RelDonor	Destek veren   {0}
+RelGiven	Harcama   {0} / {1}
+RelStarted	{0}. turdan beri savaşta
+RelNoLesson	Göreve uygun birim yok.
+RelNoStudy	Ortağının devam eden uygun araştırması yok.
+RelWait	Yanıt bekleniyor
+RelResume	Sürdürdüğünde bu turun ödenmemiş taksiti ödenir.
+H144	{0} tur uzatma
+H145	{0}. tur dâhil
+OilPrereq	Ön koşullar eksik
+OilStudying	Araştırma sürüyor
+OilInterrupted	Üretim veya anlaşma kesintiye uğradı
+OilTotal	Şimdiye kadarki maliyet   {0}
+RelDone	Görev zaten tamamlandı
+RelDeferred	Önceki anlaşma kapsamında bu tur ödeme yapıldı. Sonraki ödeme {0}. turda bekleniyor.
+OilAfter	Ev sahibi gerekli teknoloji olmadan tesisi işletemez. Yeni bir anlaşma yapılabilir.
+BondBase	Together We Rule etkin değil
+BondOff	Kongre bu oyunda devre dışı
+BondWait	Kongre henüz açılmadı
+BondIndustry	Hiçbir imparatorluk Sanayi Çağı’na ulaşmadı
+BondUnknown	Kongrenin durumu bilinmiyor
+BondLocal	İkili krediler hâlâ kullanılabilir.
+IntelBorder	Sınırında bir ordu izleniyor
+IntelFront	Bu cephede bir ordu izleniyor
+IntelDetail	Tur {0}. Konum doğrulandı. Hedef bilinmiyor.
+Tasks15	Bekleyenler  ({0})
+Build15	İnşa et
+Types15	Tüm türler
+Partners15	Tüm ortaklar
+List15	Liste
+Chart15	Grafik
+In15	Alınan
+Out15	Ödenen
+Net15	Net değişim
+Other15	Diğer
+NoFlow15	Bu filtrelere uyan makbuz yok.
+Flows15	Yalnızca Concert aktarımları sayılır. Toplamlar seçili tür ve ortak için tüm turları kapsar. Tek yön için Alınan veya Ödenen, her iki yön için Net değişim seçeneğine tıklayın. Birikimli veya turluk tutarlar için imleci eğrinin üzerine getirin.
+Running15	Birikimli
+Daily15	Tur başına
+RulingLost15	Yenilgi
+RulingWon15	Zafer
+RulingDefault15	Yanıtsız kalırsa kabul edilir
+RulingWait15	Karşı tarafın yanıtı bekleniyor
+RulingBlocked15	Yanıt engellendi
+RulingCheck15	Yanıt doğrulanıyor
+RulingDone15	Talepler otomatik kabul edildi
+RulingTrust15	Kazananın kaybedene duyduğu güven   −{0}
+RulingPending15	Concert oyunun onayını bekliyor. Henüz ceza uygulanmadı.
+RulingPause15	Süre ceza uygulanmadan durduruldu. Concert yanıt vermenin mümkün olduğunu doğrulayamıyor.
+RulingChoice15	Kongrede yanıt verin. Süre içinde yanıt vermezseniz ve oyun izin verirse Concert talepleri sizin adınıza kabul eder.
+RulingOther15	Yalnızca oylamayı kaybeden imparatorluk yanıt verebilir. Talepleri Kongrede inceleyebilirsiniz.
+RulingGo15	Kongrede krizi incele
+RulingBack15	Kongreye dön
+RulingPath15	Talepleri incelemek için İnsanlık Kongresinde kriz dosyasını açın.
+RulingIntro15	Kongrede bir kriz oylamasını kaybederseniz yanıt vermek için iki tam turunuz olur. Ardından oyun izin verirse Concert talepleri sizin adınıza kabul eder.
+AirHome151	İmparatorluğunuzda bir havalimanı inşa edin veya yeniden hizmete açın
+AirRead151	Havalimanı verilerine ulaşılamıyor
+AirPartner151	Bu ortağın kullanılabilir havalimanı yok
+AirHint151	Karşılıklı barış ve her iki ülkede de faal bir havalimanı gerekir. Ortağın havalimanı görünür olmalı ve tam erişiminiz olmamalı. II. ve III. düzey yaptırımlar erişimi engeller. Yalnızca sivil taşıma.
+CallHint151	Yaptırım için saldırganı doğrulanmış bir savaş seçin. Savunma amaçlı müdahaleler hariçtir. Mağdur taraf olmalı veya iki tarafla da barış içinde olmalısınız. Savaş dışı en az iki imparatorluk oy kullanabilmelidir.
+RulingClaims151	Talepler değişti veya doğrulanamıyor. Geri sayım durduruldu.
+RulingLaw151	Oyun şu anda talepleri kabul etmenize izin vermiyor.
+RulingOtherCase151	Önce başka bir diplomatik konu çözülmelidir.
+RulingCash151	Müttefikle ilgili madde artık uygulanamıyorsa oyun bunun yerine tazminat ödenmesine izin verir.
+RulingCashTag151	Tazminat mümkün
+AirBuild16	Havalimanını finanse et
+AirProject16	Havalimanı projesi
+AirPick16	Haritadan seç
+AirInvalid16	Karo kullanılamıyor
+AirCancel16	İptal (Esc)
+AirCost16	Tek seferlik bedel   {0}
+AirTile16	Karo {0}
+AirSuggest16	Önerilen karo
+AirTransit16	Geçiş hakkı dâhil
+AirWorks16	İnşaat sürüyor
+AirEnd16	{0}. turun sonuna kadar
+AirSkill16	İnşaatı finanse etmek için sivil havalimanı teknolojisi gerekir.
+AirNone16	Sivil havalimanı için görünür ve uygun karo yok.
+AirOffer16	Teklif gönderildi
+AirAccepted16	Havalimanı açıldı. Geçiş hakkı {0}. turun sonuna kadar geçerli.
+AirClosed16	İnşaat teklifi kapandı
+AirFailed16	İnşaat ücret alınmadan iptal edildi.
+AirPaid16	Havalimanı inşaatı
+AirPop16	Başkentten {0} nüfus
+AirInf16	{0} nüfuz
+AirStrat16	Stratejik erişim yalnızca inşaat için
+AirView16	Haritada gör
+AirSpot16	Önerilen konum
+AirFocus16	Tekrar ortala
+Mandate16	Ticaret askıya alındı, elçilik anlaşmaları iptal edildi
+MandateHint16	İmzacıların hedefle ticareti iki yönde de durur. İptal edilen altı elçilik anlaşması yeniden görüşülmelidir. Saldırmazlık paktı ambargoyu kaldırmaz.
+Target16	Hedef imparatorluk
+Victim16	Saldırıya uğrayan imparatorluk
+Requester16	Talep eden
+Motion16	{0}, {1} için yaptırım talep ediyor
+MotionUnknown16	{0} için yaptırımlar
+MotionCall16	{0} için yaptırım öner
+Agenda16	Uluslararası Kongre
+AgendaHint16	Yaptırımları oylayın veya Uluslararası Fon kredi başvurusunu inceleyin.
+MineTrade16	Bu yatak zaten işletiliyor. Kaynağı satın almak için ticareti açın.
+MineBuild16	İnşaat finansmanı
+MineFee16	Üretim yapılan tur başına ücret
+MineTerms16	{0} gerekli inşaatı finanse eder. Saha {1} denetiminde kalır.
+OwnBan16	Tek taraflı önlem
+OwnBuy16	{0} ile yeni alım işlemlerini reddedersiniz.
+OwnSell16	{0} ile yeni satış işlemlerini reddedersiniz.
+OwnRoute16	{0} tarafından diğer imparatorluklara yapılan yeni satışların geçişini engellersiniz.
+OwnKeep16	Ücreti ödenmiş erişim hakları korunur.
+OwnEstimate16	Etkilenebilecek bilinen güzergâhlar   {0}
+Signed93	{0}. seviyeyi destekliyor
+Ended93	İptali doğrulanan anlaşmalar   {0}
+Interrupted93	Kesilen erişim
+Estimate93	Tahminî erişim kaybı
+Private93	İkili etkiler gizlidir
+Unmeasured93	Kayıp ölçülmedi
+In93	İthalatınız
+Out93	İhracatınız
+Card0_93	Bilimsel yazışma
+Card1_93	Silahlanma ittifakı
+Card2_93	Anıt müteahhitleri
+Card3_93	Diplomatik iş birliği
+Card4_93	İnsani yardım
+Card5_93	Kültürel uzlaşma
+InfBase93	Diplomatik nüfuzunuz, bu imparatorluğun en yüksek bağımlılığı ile diğerlerinin üçte birinin toplamıdır (en fazla %95). Nüfuz puanlarınız değişmez.
+InfWeight93	Bu imparatorluğun doktrini, özellikleri ve size karşı son yenilgileri taleplerinizin ağırlığını etkiler.
+InfMine93	{0} karşısındaki bağımlılığınız {1}.
+InfTheir93	{0} için size tahminî bağımlılık   {1}
+InfBand93	Tahminler %5’in katlarına yukarı yuvarlanır.
+InfNone93	Bu alanda bu imparatorluğa bağımlı değilsiniz.
+InfAid93	Alınan yardımlar, işletme payları ve kiralar alıcının bütçesindeki ağırlıklarına göre hesaba katılır.
+InfCredit93	Taksitler borçluya yük getirir. Kredi veren, özellikle ödemeler geciktiğinde anaparanın geri ödenmesine bağımlıdır.
+InfGuard93	Koruma, pakta ve son yardım çağrılarına verilen yanıtlara bağlıdır.
+InfSupply93	Kaynak ithalatı, faal madenler ve alternatifi az olan pistler bu bağımlılığı artırır.
+RetryMine16	Aynı teklifi {0}. turda yineleyebilirsiniz. Koşulları değiştirebilirsiniz.
+FlowIn93	Geri ödemeler dâhil diğer taraflardan alınan tutarlar.
+FlowOut93	Verilen krediler dâhil diğer taraflara ödenen tutarlar.
+FlowNet93	İmparatorluğunuzun Concert üzerinden aldığı ve ödediği tutarlar arasındaki fark. Olağan ticaret ve diğer hazine gelirleri hesaba katılmaz.
+TermsChanged16	Koşullar değişti. Teklifi hâlâ reddedebilir veya geri çekebilirsiniz.
+InfEstimated16	Tahminî nüfuzunuz
+InfAdjusted16	Taleplerinizin ağırlığı
+InfSource16	En büyük bağımlılık
+TooltipEffect16	Etkiler
+TooltipTerms16	Koşullar
+TooltipCost16	Maliyetler
+FundMember16	Kredi talebinde bulunmak için Fona katılın.
+FundCash16	Fon, hazinenizdeki miktar {0} sınırının altına düştüğünde destek sağlar. Şu anki miktar {1}.
+FundAmount16	{0} ile {1} arasında bir tutar girin.
+FundWaiting16	Gelecek tur yeniden katılabilirsiniz.
+FundFull16	Bu katkı Fonun kapasitesini aşar.
+FundLeaving16	Fondan ayrılma işlemi sürerken kredi alamazsınız.
+FundInactive16	Fon işlemleri şu anda kullanılamıyor.
+FundMembers94	Üyeler ve katkılar
+FundBallots94	Oylama ve ödemeler ({0})
+FundTrack94	Başvurularınızı takip edin ve karşı tekliflere yanıt verin. Diğer üyelerin başvurularını oylayın.
+FundAmount94	Talep edilen tutar
+FundJoin94	Üyelik koşulları
+AirAverage94	Geçiş hakkının tur başına ortalama maliyeti
+AirAverageTip94	İnşaat payınız geçiş süresine bölünür. Uçuş olmasa da tek seferde ödersiniz.
+AirPower94	Faydalı bir geçiş hakkı, konuk imparatorluğu ev sahibine bağımlı kılabilir. Genel taşıma hakkı o pistte bu bağımlılığı ortadan kaldırır.
+CreditRisk94	Kalan anapara kredi verenin rezervlerine oranla ne kadar yüksekse gecikmenin etkisi de o kadar büyük olur.
+MineRisk94	İşletmeci teslimatlara bağımlıdır. Ev sahibi üretime kendisi devam edebilirse işletme payına daha az bağımlı olur.
+TransitRights94	Geçerli geçiş hakları
+TransitHere94	{0} topraklarındaki haklarınız    {1}
+TransitThere94	{0} tarafının topraklarınızdaki hakları    {1}
+FundAfter94	Katkı payından sonra {0} kalır. Krediye başvurmak için hazinende {1} tutarından az para olmalıdır.
+AirRange94	En yakın faal pistinden uzaklık    {0} kare
+AirCompare94	Ev sahibi imparatorlukta geçiş isteyebileceğin mevcut pistler    {0}
+AirScope94	Erişim yalnızca belirlenen pist için geçerlidir. Her uçuş HUMANKIND koşullarını karşılamalıdır.
+MineUnit95	Teslim edilen birim başına maliyet
+MinePaid95	İşletmeci inşaat için {0}, işletme payı olarak {1} ödedi ve {2} birim kaynak aldı. Teknoloji devri hariçtir.
+CreditPaid95	Ödenen faiz    {0} (başlangıçtaki anaparaya oranı %{1})
+CreditPlan95	İmza sırasında öngörülen faiz    {0}
+HostAdvice95	Bağımlılığınızı azaltmak için gelir kaynaklarınızı çeşitlendirin.
+AirAdvice95	Yakındaki başka bir havalimanı veya genel taşıma hakkı bu geçişin yerini alabilir.
+Flows95	Etkin sözleşmelerin işletme payları ve kiraları
+AirGeneral95	Bu imparatorlukta zaten taşıma hakkınız var. İnşaat bittiğinde yeni bir uçuş noktanız olacak.
+AirFuel95	Şu anda bu pisti kullanacak kadar yakıtınız yok.
+AirClose95	Yakınlarda zaten bir pistiniz var. İnşaatı finanse etmeden önce iki konumu karşılaştırın.
+NavRelations96	Görev sürelerini inceleyin, nüfuzunuzu karşılaştırın ve bir imparatorlukla diyalog başlatın.
+NavFinance96	Yardım veya kredi koşullarını görüşün ve tahvil piyasasına girin.
+NavDefence96	Destek vereceğiniz cepheyi seçin, çağrılara yanıt verin veya koalisyon kurun.
+NavTrade96	İmtiyaz koşullarını görüşün ve ticaretinize hangi kısıtlamaları getireceğinizi belirleyin.
+NavRecords96	Yardım anlaşmalarınızı, ödemelerinizi ve son diplomatik olayları inceleyin.
+NavGrants96	Karşılıksız yardım teklif edin veya isteyin. Tur başına tutarı ve süreyi belirleyin.
+NavAid96	Verdiğiniz ve aldığınız yardımları inceleyip ödemelerin sürüp sürmeyeceğine karar verin.
+NavReceipts96	Uluslar Konseri ödemelerini türe veya ortağa göre süzün. Alınan ve ödenen tutarları karşılaştırın.
+NavJournal96	İmparatorluğunuzu ilgilendiren son kararları ve olayları inceleyin.
+NavMandates96	Tanıdığınız yönetimleri inceleyin. Her yeni görev döneminde imparatorluğunuzun doktrinini seçin.
+NavInfluence96	Bir ortak seçip karşılıklı bağımlılıklarınızı karşılaştırın. Nedenleri görmek için imleci göstergelerin üzerine getirin.
+NavLoans96	Doğrudan kredi koşullarını görüşün, geri ödemeleri izleyin veya devlet tahvillerine teklif verin.
+NavFund96	Fondaki payları inceleyin, kredi isteyin veya diğer üyelerin başvurularını oylayın.
+NavMeasures96	Alımları, satışları veya transit geçişi kısıtlayın. Yürürlükteki önlemleri ve ithalatınızı inceleyin.
+NavLeases96	Bir maden işletmesini finanse edin, havalimanı erişimini görüşün veya gelen bir teklifi inceleyin.
+NavTalk96	Teklifinizi hazırlayın ve göndermeden önce koşullarını inceleyin.
+NavCoalition96	Savunma paktı kurun veya koalisyonunuzun taahhütlerini inceleyin.
+NavCongress96	Bir çatışma seçip yaptırım önerin, oy verin veya Kongre kararını inceleyin.
+NavProposal96	Bir ortak seçin. Teklif edeceğiniz veya isteyeceğiniz kredinin anaparasını, faiz oranını ve vadesini belirleyin.
+NavPortfolio96	Devam eden kredilerinizi, incelenecek teklifleri ve kapanan dosyaları görüntüleyin.
+NavMarket96	Birden fazla imparatorluk, Fon’dan bağımsız bir ihaleyle borcu finanse eder. Tahvili çıkaran imparatorluğa teklif ver. Tahvil çıkarmak için haritadan Concert’i aç.
+NavCurrent96	Bir kredi seçip ödeme planını ve yapılan geri ödemeleri inceleyin.
+NavOffers96	Bekleyen tekliflerin koşullarını inceleyin ve gelen tekliflere yanıt verin.
+NavArchive96	Kapanan kredileri ve sonuçsuz kalan teklifleri inceleyin.
+NavDebts96	Yalnızca geri ödemeniz gereken kredileri gösterir. Belirtilen tutar kalan anaparadır.
+NavSchedule96	Geri ödenen anaparayı, faizi ve kalan borcu tur tur karşılaştırın.
+NavSites96	Ortağınızın topraklarında işletilmeyen bir yatak seçip üretimin nasıl paylaşılacağını önerin.
+NavContracts96	Bir anlaşma açıp sahayı haritada bulun ve üretim sonuçlarını inceleyin.
+NavTasks96	Gelen teklifleri ve karar vermeniz gereken konuları inceleyin.
+NavActive96	Sizi etkileyen önlemleri inceleyin. Kendi kısıtlamalarınızı kaldırabilirsiniz.
+NavImports96	Alımlarınızı tedarikçiye göre inceleyin. Boykot kapsamındaki bir alımdan vazgeçerseniz bu işlemi geri alamazsınız.
+NavTypes96	Makbuzları ve grafiği süzmek için ödeme türünü seçin.
+NavPartners96	Yalnızca bir ortakla aranızdaki ödemeleri görmek için o ortağı seçin.
+NavList96	Her ödemenin yapıldığı turu, kaynağını ve tutarını görün.
+NavChart96	İmleci eğrinin üzerine getirip seçilen turun ödemelerini ve net değişimini karşılaştırın.
+NavRunning96	Gösterilen ilk turdan imlecin işaret ettiği tura kadar ödemeleri toplayın.
+NavDaily96	Önceki turları eklemeden her turun ödemelerini karşılaştırın.
+FundNeed96	Yardım eşiği
+FundRich96	Hazinenizdeki tutar Fondan yardım almak için fazla yüksek.
+FundPath96	Fon, sıkıntıdaki imparatorluklara yardım eder. Normal kredi için Maliye bölümünü açıp Krediler’i seçin.
+AirValid96	Geçerli konum
+AirChoose96	Bu araziyi seçmek için tıklayın. Projeyi daha sonra onaylamanız gerekir.
+AirCity96	{0} şehrine bağlı bir karo seçin.
+AirCenter96	Havalimanı şehir merkezinin yerini alamaz.
+AirGround96	Bu araziye havalimanı inşa edilemez. Başka bir karo seçin.
+AirFog96	İmleci seçilen şehre ait görünür bir karonun üzerine getirin.
+AirOther96	Bu karo başka bir şehre ait. Şehri değiştirmek için maliyet ekranına dönün.
+AirFunds96	Yer seçilebilir. Payınıza paranız yetmiyor. Payları ayarlayın.
+MapMove96	Haritayı sürükleyin veya ok tuşlarını kullanın. Fare tekerleğiyle yakınlaştırıp uzaklaştırın.
+TradeNone99	Bu ortaktan ithalat yok.
+TradeBought99	Alınan erişimler
+TradeDelivered99	Teslim edilen
+TradeCost99	Tahmini geri alım
+TradeRules99	İkili önlemler burada gösterilir. Ortak yaptırımları Kongrede görebilirsin.
+FundCap101	Payınızı artırmak için diğer üyelerin katkıda bulunmasını bekleyin.
+FundPaid101	Sonraki turda tekrar katkıda bulunabilirsiniz.
+FundReach101	Sonraki oy ağırlığı
+FundEffect101	Fonun en az iki üyesi varsa geçen tur sonundaki payınız Kongrede yasa ve kriz oylamalarındaki nüfuzunuzu artırır. Bonus sermaye 10.000 olana dek artar. O zaman %10 pay %0,4 nüfuz verir. Üst sınır %2,4. Fon oyları ayrıdır.
+FundTerms101	Tur başına bir ödeme. Kuruluştan sonra ödemeniz payınızı %60 üzerinde bırakamaz.
+FundIdle101	Bu Kongrede nüfuz kullanılamıyor.
+HistoryGone103	{0} (yıkıldı)
+HistoryTip103	Bu imparatorluk yıkıldı. Dosyasını arşivden inceleyebilirsiniz. Artık diplomatik temas kuramazsınız.
+FundBlocked103	Kongre finansmanı askıya aldı
+FundFreeze103	Yaptırımlar yeni kredileri ve sonraki dilimlerin ödenmesini durdurur. Geri ödemeler devam eder. III. düzeyde Fondaki oy hakkı ve Kongredeki nüfuz bonusu da askıya alınır.
+FundLimits103	Acil yardım için payınızın iki katına, toparlanma için beş katına kadar kredi alabilirsiniz. Tutar, rezervlere ve geri ödeme gücünüze bağlıdır. Kalan anaparaya her tur %1 faiz uygulanır.
+FundRisk103	Temerrüde düşen anapara {0}    Kaybedilen anapara {1}
+FundExit103	Fondan ayrılırken payınızın tahmini değeri {0}. Temerrüde düşen alacaklar hesaba katılmaz. Mevcut taahhütler ödemeyi geciktirebilir.
+Recovery103	Dondurulan borç {0}    Tahsilat için kalan tur {1}
+RecoveryTip103	Yeni faiz işlemez. O turun taksitleri ödendikten sonra mümkünse borcun tamamı kapatılır. Aksi hâlde kalan nakdin yarısı geri ödemeye ayrılır. Süre sonunda kredi veren taraf ödenmemiş anaparayı kaybeder.
+Loss103	Kaybedilen anapara {0}
+H150	Kesin temerrüt
+H151	temerrütte kalan tutar {0}
+H152	Fon zarar etti. {0}. turdan itibaren yeniden başvurabilirsiniz
+FundHistory104	Fonun bu imparatorluğa verdiği kredilerden toplam zararı   {0}    Son zarar {1}. turda
+InviteUnavailable104	Davet kullanılamıyor
+TreasuryRoom104	Bu ödeme hazine sınırını aşar. Ödemeyi almak için en az {0} harcayın.
+MineHidden108	Yatağı bulmak için alanı görmeli ve sahibini doğrulamalısınız.
+MineYield108	Tur başına {0}
+MineBuilt108	İnşa edildi
+MinePlan108	İnşa gerekli
+MineOffer108	Teklif sahibi {0}
+MineReply108	Karşı teklif gönderildi
+AirTown108	Şehir seç
+FundFound108	Fonu kur
+FundFirst108	İlk sermayeyi katkınız oluşturur. Kongredeki nüfuz bonusu için iki etkin üye gerekir.
+FundUnknown108	Tanışılmamış üyeler
+FundLenders108	Kredi için tanınan oy sahipleri   {0}/2
+FundRange108	{0} ile {1} arasında katkı yapılabilir.
+FundAfterCash108	Katkı sonrası hazine
+FundAfterPart108	Katkı sonrası payınız
+FundAura108	Tahmini Kongre nüfuzu
+FundLoan108	Kredi al
+Cancel108	İptal
+MineTo108	Teklifinizin alıcısı {0}
+LbFull	Tam
+LbCustom	Özel
+LbOff	Kapalı
+LbScope	Oyun bitene kadar tüm imparatorluklar için geçerlidir. Oyun ayarları önceliklidir.
+LbInactive	Bu oyun boyunca tüm Concert özellikleri kapalı kalır.
+LbSummary	9 seçenekten {0} tanesi etkin
+LbCredit	Doğrudan krediler
+LbFund	Uluslararası Fon
+LbTrade	Ticari yaptırımlar
+LbCongress	Kongre yaptırımları
+LbSupport	Destek ve koalisyonlar
+LbMines	Kaynak imtiyazları
+LbApply	Uygula
+LbNeeds	Fon ve ortak yaptırımlar için Kongre gerekir. Barışçıl mod askerî desteği sınırlar.
+Bonds109	Devlet tahvilleri ({0})
+IssueMine109	İhraçlarım
+IssueLive109	Açık
+IssuePast109	Arşiv
+IssueNone109	Geçmiş ihraç yok
+IssueFail109	İhraç başarısız
+IssueBid109	Tur başına en az %{1} faizle {0} teklif ettiniz.
+IssueUntil109	{0}. turun sonuna kadar geri çekilebilir. Sonuç {1}. turda.
+IssueCost109	Kabul edilen tutarı ortak faizle verirsiniz. {0} toplanamazsa ödeme yapmazsınız.
+IssueHeld109	{0} taahhüt ettiniz. Teklifleri geri çekin veya yeniden değerlendirme için {1}. turu bekleyin.
+IssueSoon109	En erken gelecek tur ihraç edilebilir
+IssueTwo109	Uygun kredi veren sayısı ikiden az
+IssueWait109	Kredi talebi beklemede
+IssueScore109	Asgari not 55/100
+IssueStability109	İstikrar veya ödeme koşulları sağlanmıyor
+IssueDeficit109	Bütçe açığı
+IssueCurrent109	Zaten açık bir ihracınız var
+IssueDebt109	Devlet tahviliniz henüz ödenmedi
+IssuePeer109	Bu imparatorluklar arasında kredi verilemez
+IssueFree109	Teklif için 20’den az kaldı
+IssueSize109	İhraç kapasitesi 80 alt sınırının altında
+Received109	Kredi kapandı. Alınan faiz   {0}
+Paid109	Kredi kapandı. Ödenen faiz   {0}
+NoLoan109	{0} ile devam eden kredi yok
+ClosedLoan109	Bu dosya kapandı.
+LoanCount109	Sekmelerde dosya sayısı gösterilir.
+LoanEmpty109	Bu kategoride dosya yok
+Tranche109	Tahvil payı
+LbYes	Evet
+LbNo	Hayır
+LbFullHelp	Oyun ayarlarının izin verdiği tüm özellikleri bütün imparatorluklar için açın.
+LbCustomHelp	Tüm imparatorluklar için özellikleri seçin veya özel seçiminizi geri yükleyin.
+LbOffHelp	Bu oyunu Concert olmadan oynayın.
+LbAidHint	Barış zamanında da her tur ödenen karşılıksız mali yardım teklif edin veya isteyin.
+LbCreditHint	İki imparatorluk arasında kredi koşullarını belirleyin. Devlet tahvilleri ve Fon bağımsızdır.
+LbBondsHint	Tahvil çıkarın veya alın. Kongre etkin olmalı ve en az bir imparatorluk Sanayi Çağı’na ulaşmalı.
+LbFundHint	Fona katkıda bulunun ve kredi başvurusu yapın. Kongre etkin olmalıdır.
+LbTradeHint	Kongreye başvurmadan bir imparatorlukla alım, satım veya geçişi kısıtlayın.
+LbCongressHint	Kongre açıldığında saldırgana karşı ortak yaptırımlar önerin veya bu yaptırımları oylayın.
+LbSupportHint	Koalisyon kurun ve savaştaki bir imparatorluğa yardım edin. Barışçıl mod askerî desteği sınırlar.
+LbMinesHint	Ortağınızın atıl maden yatağını işletmek için yatırım yapın ve üretimi paylaşın.
+LbAirHint	Ortağınızın havalimanını finanse edin veya mevcut bir pistte geçiş hakkı kiralayın.
+RequiredMods115	Bu kayıt için gerekli olan aşağıdaki eklentiler eksik veya sürümleri farklı.    {0}
+OpposedSupport115	Karşı tarafı zaten destekliyorsunuz.
+VoteMax115	Ne kadar ileri gitmek istiyorsunuz?
+VoteLower115	Oyunuz daha düşük düzeyleri de destekler.
+VoteFor115	{0}. düzeye oy ver
+VoteImpact115	{0}. düzey önlemleri
+VoteKnown115	Bilinen imzacılar   {0}
+VoteAtWar115	Devam eden çatışma
+VoteAgainst115	Yaptırım yok
+FundDelta115	Katkının Kongre nüfuzuna etkisi
+FundSolo115	İki etkin üye gerekli
+FlowContract115	Sözleşmeye göre
+FlowLast115	Son ödeme
+FlowFirst115	İlk ödeme
+FlowNext115	Sonraki vade
+FundDeltaHint115	Kazanç, çekilmesi beklenen paylar hariç etkin payların bonusundaki değişimdir. Başlamış oylamalarda oyların ilk ağırlığı korunur.
+TalkDebt115	Bize {0} borcunuz var. Size {1} borcumuz var. Faizler bu tutarlara dâhil değildir.
+TalkAid115	İmparatorluklarımız arasında süren yardım anlaşmaları   {0}
+TalkPact115	{0} ile savunma paktı
+TalkCall115	{0} karşısında yardım çağrısı
+TalkFunds115	{1} karşısında size {0} mali destek sunuyorum
+TalkLessons115	{1} karşısında eğitmenler için {0} ayırıyorum
+TalkResearch115	{1} karşısında araştırmaya {0} ayırıyorum
+VoteFinance115	İmzacılar {0} ile yardım ve yeni kredileri askıya alır. Geri ödemeler sürer.
+VoteTrade115	İmzacılar {0} ile yardım, yeni krediler, stratejik kaynak ticareti, imtiyazlar ve ulaşımı askıya alır.
+VoteBreak115	İmzacılar {0} ile yardım, yeni krediler, imtiyazlar, ulaşım ve tüm ticareti askıya alır. Elçilik anlaşmaları iptal edilir.
+AwaitReply116	{0} yanıtı bekleniyor
+LastDelivery116	Haklar {0}. turda sona erer
+BondUnavailable116	Kapanışta piyasaya erişilemedi.
+BondGrade116	İhraççının notu kapanıştan önce düştü.
+BondIneligible116	İhraççı artık kredi koşullarını karşılamıyordu.
+BondNeedEnded116	Kapanışta kredi gereksiz veya fazla masraflıydı.
+BondShortfall116	Kapanışta geçerli teklifler alt sınıra ulaşmadı.
+BondSettlement116	Ödeme işlemi başarısız oldu. Para aktarılmadı.
+AirBuilder116	İnşaatçı
+AirShare116	Ev sahibi payı
+AirDate116	Şimdi açılırsa {0}. turun sonuna kadar geçiş
+AirRules116	{0} açılışta geçiş hakkı kazanır. Havaalanı ev sahibinde kalır, teknoloji aktarılmaz.
+AirSplit116	Yalnızca para maliyeti paylaşılır. Gereken nüfusu, nüfuzu ve kaynakları inşaatçı sağlar. Ev sahibi bir kez karşı teklif verebilir.
+BatchSelect117	Seç
+BatchAll117	Tümünü seç
+BatchHint117	Önce bir satır seç. Her grupta ortak ve rol aynı olmalı.
+BatchSign117	İmza sırasında
+Board117	Müdahaleler
+BoardTerms117	Tutar / süre
+BoardAttack117	{0} saldırısı
+FundPair117	2 etkin üye varsa yalnızca acil kredi alınabilir. Diğer üyeden 1 kabul oyu gerekir.
+PactNeutral117	Çelişen ittifaklar nedeniyle tarafsız
+PactAdmission117	İmzacılar arasında savaş, açık düşmanlık veya ağır yaptırımlar var.
+BatchResult117	Onaylanan {0}/{1}
+StopAid118	Yardım ve yeni krediler askıda
+StopFund118	Fon finansmanı donduruldu
+StopRes118	Stratejik kaynak ambargosu
+StopTransit118	İmtiyazlar ve geçiş kısıtlandı
+StopTrade118	Tam ticaret ambargosu
+StopEmbassy118	Elçilik anlaşmaları iptal edildi
+Kept118	Yürürlükteki anlaşmalar
+KeptShort118	Barış, saldırmazlık ve geri ödeme
+StopVote118	Yaptırım uygulanan imparatorluk Fondaki oy hakkını ve Kongredeki nüfuz bonusunu kaybeder.
+KeptDetail118	Barış ve saldırmazlık anlaşmaları hâlâ müzakere edilebilir. Geri ödemeler devam eder.
+FundVoters118	Acil kredi için oy hakkı olan yeterli sayıda üyeyi tanımıyorsunuz.
+FundSuggested118	Önerilen tutar   {0}
+FundCompare118	Talep {0}    Sınır {1}    Oylanacak tutar {2}
+FundBounds118	En düşük tutar geçerlidir.\nKullanılabilir {0}\nPay × 2 = {1}\nÖdeme gücü × 5 = {2}\nÜst sınır {3}
+FundCapital118	Etkin sermaye payı (%{0}, en az 100)   {1}\n2 etkin üye %15\n3–4 üye %20\n5 ve üzeri %25
+FreezeDraw118	Fon, yaptırım uygulanan imparatorluğa yeni kredi ve sonraki dilim ödemelerini durdurur.
+AudienceRetry119	Görüşme yapılamıyor. Mesajlardan tekrar deneyin.
+NoPeerMail119	Bu imparatorluktan talep yok.
+AidNames119	İsimler için haritadan yardımları açın.
+FundFill119	Göndermeden tutarı girer. Tutarı değiştirebilirsiniz. Üst sınırı aşmadan eşiğe kadar açığı kapatır.
+Offensive119	İmzacılar yaptırım uygulanan tarafın saldırısına katılamaz.
+Reserved119	Bu ortağa destek ayrıldı. Savaşa katılmak ayrı bir karardır.
+Coattacker119	{0} ile saldırıyor
+Preview119	Ön izleme. Başvuru oy vermeden oylamayı açar.
+Info120	Bilgi
+Action120	Yanıt gerekli
+AutoEnd120	Son geçerli tur {0}. Haklar {1}. turda kendiliğinden sona erer.
+NoRenew120	İşlem gerekmez. Otomatik yenileme yoktur. Askıya almak süreyi uzatmaz.

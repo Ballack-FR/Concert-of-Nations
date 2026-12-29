@@ -1,0 +1,1385 @@
+A001	Concert des nations
+A002	Relations
+A003	Finances
+A004	Défense
+A005	Commerce
+A006	Registres
+A007	Subventions
+A008	Accords d’aide
+A009	Reçus
+A010	Journal
+A011	Mandats
+A012	Influence
+A013	Prêts
+A014	Fonds
+A015	Pactes et interventions
+A016	Sanctions
+A017	Concessions
+A018	Dialogue
+A019	Paix
+A020	Alliance
+A021	Lien de vassalité
+A022	Même suzerain
+A023	Relation extérieure
+A024	Guerre
+A025	Contact
+A026	Mission
+A027	Vous
+A028	Empire
+A029	Trésor
+Turn	Tour {0}
+TurnShort	T{0}
+Economy	{0}   /   {1} par tour
+WelcomeTurn	Diplomatie   /   Tour {0}
+A034	Vos émissaires peuvent négocier des pactes, financer un allié ou exploiter un gisement à l’étranger. Les autres empires disposent des mêmes moyens et négocient aussi entre eux.
+A035	Les paiements modifieront les trésoreries. Vos prochaines sauvegardes incluront les accords. Conservez une copie de la partie d’origine.
+A036	Plus tard
+A037	Activer pour cette partie
+A038	Fermer
+A039	En attente de votre tour de jeu…
+A040	Les règlements sont suspendus. Conservez votre sauvegarde précédente et consultez le journal BepInEx.
+A041	Examen de la proposition…
+A042	Aucune réponse attendue
+A043	Une rubrique attend votre décision
+Pending	{0} rubriques attendent votre décision
+A045	Décision en cours…
+A046	Décision enregistrée • consultez le journal
+A047	Action refusée • vérifiez l’accord, le tour et le solde
+A048	Vérifiez les deux trésoreries avant de reprendre
+A049	Confirmer
+A050	Cliquez à nouveau sur Confirmer pour valider cette décision.
+A051	Accepter
+A052	Décliner
+A053	Refuser
+A054	Contre-offre
+A055	Résilier
+A056	Retirer
+A057	Précédente
+A058	Suivante
+DealNumber	N° {0}
+Pages	{0} élément(s)    /    Page {1} sur {2}
+A061	Gouvernement provisoire
+Countries	Empires   /   {0}
+A063	Les négociations s’ouvrent après le premier contact.
+Mandate	{0}    Mandat {1} depuis T{2}
+A065	Décisions reportées
+CurrentPolicy	Doctrine en vigueur   {0}
+A067	Confirmer pour ce mandat
+A068	Les accords et les dettes engagent l’État. Une nouvelle direction peut les renégocier.
+A069	Vous décidez des actes de votre empire. Une succession rouvre le choix de doctrine.
+A070	Le nom désigne la direction politique de Concert. L’avatar de HUMANKIND reste le même.
+InfluenceEstimate	Votre influence estimée   /   {0} %
+InfluenceWeight	Poids après prise en compte de sa doctrine    {0} %    /    {1}
+A073	Dépendance
+A074	La vôtre
+A075	La sienne, estimée
+A076	Financement
+A077	Crédit
+A078	Protection
+A079	Approvisionnement
+A080	Cherchez un deuxième financeur ou réduisez les versements reçus.
+A081	Demandez un report ou cherchez un autre prêteur pour racheter la dette.
+A082	Un retrait du pacte diminue la protection. Comparez les autres garanties.
+A083	Diversifiez vos achats ou développez une autre source de production.
+A084	La guerre suspend l’influence entre les belligérants.
+A085	Aucun engagement ne vous rend actuellement dépendant de cet empire.
+A086	Le journal signale les appels où l’influence a changé la réponse.
+AidPower	Dépendance à votre aide, estimée    {0} %
+AidNeed	Votre dépendance à son aide    {0} %
+A089	La guerre interrompt les paiements directs entre vos deux empires.
+A090	Montant par tour
+A091	Nombre de tours  (1 à 30)
+A092	Exclusivité demandée • changer
+A093	Aide cumulable • changer
+AidTotal	Total prévu  {0}    /    Premier paiement dès l’accord.
+A095	L’accord remplace les autres aides reçues.
+A096	Chacun peut interrompre les prochains versements.
+A097	Saisissez des montants et une durée valides.
+A098	Proposer une aide
+A099	Demander une aide
+A100	Aucun accord d’aide en cours. Retrouvez les versements dans Reçus.
+A101	Aucun versement confirmé.
+A102	Aucun événement diplomatique.
+A103	En cours
+A104	À décider
+A105	En attente
+AidLine	{0} par tour    {1}/{2} versements effectués    {3}
+A107	Exclusif
+AidCounter	Conditions des subventions   {0} × {1}
+A109	Conseil de défense
+A110	Gouvernement
+B001	Capital
+B002	Taux par tour (%)
+B003	Échéances
+B004	Nouvelle offre
+MyLoans	Mes prêts ({0})
+RatingAndDue	Note {0}/100    Prochaines échéances {1}
+B007	Aucun partenaire en paix.
+LoanQuote	Total prévu    {0}    /    Intérêts    {1}\nTaux fixe sur le capital restant. Première échéance au prochain tour.
+B009	Capital entre le nombre d’échéances et 1 000 000. Taux de 0 à 12 %. Durée de 2 à 40 tours.
+B010	En cas de guerre, les versements entre adversaires sont suspendus. Trois impayés consécutifs déclenchent un défaut.
+B011	Proposer un prêt
+B012	Demander à emprunter
+B013	Aucun prêt ni demande en cours.
+LoanTerms	Capital initial {0}    /    Taux {1} %    /    Durée {2} tours    /    Total prévu {3}
+B015	Accord impossible tant que le conflit se poursuit.
+B016	Faire une contre-offre
+LoanRevised	Total révisé    {0}
+B018	Retirer l’offre
+LoanDetails	Capital restant {0}    Intérêts dus {1}    Capital en retard {2}\nDéjà versé {3}
+B020	Accorder 2 tours sans nouvel intérêt
+B021	Demander un report
+Payoff	Régler {0}
+B023	Suspendre au risque d’un défaut
+Buyout	Rachat par {0}
+B025	Taux %
+B026	Durée
+Refinance	Demander le rachat de {0}
+B028	Le repreneur paie l’ancien prêteur, intérêts compris.
+FundEquity	Capital du fonds
+Dockets	Dossiers ({0})
+Rating	Note    {0} / 100
+B032	Fonds de stabilisation
+B033	L’adhésion ouvre à l’ère industrielle. Deux membres actifs peuvent financer une urgence. Le redressement exige l’ère contemporaine et au moins trois membres actifs.
+FundStats	Caisse {0}    Disponible {1}    Créances {2}    Votre part {3}
+MemberCount	Membres connus   {1}/{0}      Capital   {2}
+Quota	Quote-part {0}
+B037	Retrait en cours
+B038	Aucun membre rencontré. Les contributions individuelles restent confidentielles.
+B039	Les demandes en cours réservent leur enveloppe. Les parts en retrait et 20 % du capital actif sont protégés. À la sortie, le calcul exclut les prêts en défaut. Les recouvrements ultérieurs restent en caisse.
+B040	Premier versement libre, minimum 10.
+B041	Souscrire et verser
+B042	Votes suspendus. Réglez vos dettes. Seuls les dossiers antérieurs à votre retrait peuvent encore le retarder.
+B043	Demander le retrait
+B044	Votre part sera isolée. Les engagements en cours peuvent différer ou réduire votre remboursement.
+B045	Urgence   /   un versement
+B046	Redressement   /   trois tranches
+Programme	Chaque tranche se rembourse sur 10 tours à 1 % par tour. Tous les deux tours, le solde net doit atteindre {0} et les dettes être à jour. Trois échecs arrêtent les tirages.
+B048	Remboursement sur 8 tours à 1 % par tour. Au-delà du plafond, le Fonds propose une contre-offre.
+B049	Solliciter une contre-offre
+B050	Soumettre au vote
+B051	Aucun dossier à consulter.
+B052	Redressement
+B053	Urgence
+CaseAmount	Demandé {0}    Proposé {1}    Versé {2}    Note initiale {3}/100
+Ballot	Votes {0}/{1}    Quorum {2}    Pour {3} %    Majorité stricte requise
+RecoveryGoal	Solde net visé {0} et aucun arriéré. Trois tranches sur 10 tours chacune à 1 % par tour.
+B057	Un tirage sur 8 tours à 1 % par tour. La moitié des voix dépend des quotas, l’autre est égale entre les votants.
+B058	Accepter l’enveloppe
+B059	Voter pour
+B060	Voter contre
+B061	Votre empire ne vote pas sur son dossier.
+B062	Droit de vote suspendu.
+B063	Votre vote est enregistré.
+B064	Versements suspendus
+DefaultBalance	Défaut    {0}
+B066	Moratoire    •    échéance non réglée
+NextPayment	Échéance T{0}    {1}
+ReplyDate	réponse avant T{0}
+C001	Défense collective
+C002	Conflits
+Calls	Appels   ({0})
+C004	Fonder un pacte de défense
+C005	L’agression d’un membre ouvre un appel à tous. Chacun choisit sa contribution. Une offensive ou une guerre antérieure à l’adhésion reste volontaire. Un retrait peut affaiblir la garantie.
+C006	Il faut deux autres empires rencontrés et en paix.
+C007	Solliciter les deux signatures
+C008	Accord unanime. Un seul pacte par empire. Les trois partenaires doivent être en paix.
+PactNo	Pacte n° {0}
+ActiveSince	Actif depuis T{0}
+C011	Ratification
+VotesCount	{0} sur {1}
+C013	Une contribution peut prendre la forme d’une aide financière, d’une mission ou d’une entrée en guerre. Un refus défensif entame la confiance.
+C014	Ratifier
+C015	Inviter au pacte
+C016	Quitter le pacte
+C017	Votre départ entraînera la dissolution du pacte.
+C018	Instructeurs
+C019	Recherche
+C020	Entrée en guerre
+C021	Réponse
+C022	Budget
+C023	Versement direct. Le financeur reste en paix.
+C024	Expérience d’une unité
+C025	Recherche déjà maîtrisée
+MissionPrice	{0}    {1} par point    Budget maximal {2}
+C027	Contribuer
+C028	Proposer
+C029	Aucun front admissible
+C030	Vous pourrez solliciter un membre du pacte pour votre conflit ou offrir une aide indirecte à une puissance en guerre. Les appels déjà ouverts figurent dans Appels.
+FrontStart	Depuis T{0}    Initiative   {1}
+C032	L’allié garde le choix de son intervention. Une campagne offensive n’engage pas les autres membres.
+C033	Appeler au soutien
+SupportTerms	Offrir un soutien indirect à {0}. Le bénéficiaire doit accepter. Les missions dépendent d’une unité disponible ou d’une recherche en cours que vous maîtrisez.
+C035	Aucun appel enregistré.
+C036	Soutien indirect
+C037	Appel volontaire
+SupportParties	Soutien    {0}   →   {1}    /    Adversaire    {2}
+C039	Une déclaration formelle vous engage directement dans la guerre.
+C040	Les autres contributions restent possibles.
+C041	Déclarer la guerre
+C042	Refuser l’appel
+EffortBudget	{0}    /    Budget {1}
+Received	Reçu {0}
+C045	Accepter la contribution
+C046	Refuser un appel défensif ou le laisser expirer réduit la confiance. Les règles d’alliance du jeu restent applicables.
+ResourceNo	Ressource {0}
+C048	Produits de luxe
+C049	Ressources stratégiques
+C050	Toutes les ressources
+C051	Nouvelle mesure
+Rules	En vigueur   ({0})
+Imports	Importations   ({0})
+C054	Aucune relation commerciale disponible.
+C055	Refuser les achats
+C056	Suspendre les ventes
+C057	Bloquer le transit
+C058	Tout
+C059	Luxe
+C060	Stratégique
+C061	Un produit
+C062	Durée en tours
+RouteCount	{0} liaison(s) entre empires connus traversent votre territoire. Un détour peut éviter la mesure.
+C064	Les nouveaux achats seront bloqués dans le sens choisi. Les accès acquis restent en place.
+C065	L’achat groupé de cette catégorie sera aussi indisponible.
+C066	Appliquer la mesure
+C067	Durée de 1 à 30 tours. Levée anticipée possible.
+C068	Aucune mesure vous concernant.
+RuleScope	{0}    Cible {1}    Fin au début de T{2}
+NewSales	{0}    Nouveaux achats concernés
+C071	Vous êtes invité à appliquer la même mesure. Vous conserverez le droit de la lever indépendamment des autres membres.
+C072	Rejoindre
+C073	Les importations déjà payées et les voies qui évitent le territoire fermé restent disponibles selon les règles de commerce du jeu.
+Partners	Partenaires    {0}    /    Invitations    {1}
+Loss	Accès abandonnés {0}    Livraisons perdues {1}
+C076	Inviter au même régime
+C077	Lever la mesure
+C078	Examiner les achats existants
+C079	Aucun achat ou flux identifié auprès des empires rencontrés.
+Supplies	Accès achetés {0}    Livrés {1}    Total des accès {2}
+Estimate	Prix indicatif pour rétablir ces achats    {0}    /    Le tarif pourra évoluer.
+C082	L’abandon est proposé uniquement pour vos achats couverts par votre boycott.
+C083	L’abandon supprime ces achats sans remboursement. La levée du boycott ne rétablira pas les accès perdus.
+DropAccess	Abandonner les {0} accès achetés
+C085	Boycott des achats
+C086	Restriction des ventes
+C087	Refus de transit
+D001	Gisement
+D002	Chevaux
+D003	Cuivre
+D004	Fer
+D005	Charbon
+D006	Salpêtre
+D007	Pétrole
+D008	Aluminium
+D009	Uranium
+Sites	Gisements  ({0})
+MySites	Mes conventions  ({0})
+D012	Aucun gisement disponible
+D013	Aucune convention à gérer
+D014	L’exploitant doit avoir exploré la tuile et maîtriser l’extraction. L’hôte peut signer sans la technologie. La paix et un gisement libre sont nécessaires.\n\nLa convention maintient les frontières. Elle confie le chantier, la pause et la reprise à l’exploitant.
+SiteTitle	{0}    {1}    Case {2}
+D016	Les deux parties maîtrisent l’extraction.
+D017	Vous apportez le savoir-faire qui manque à l’hôte.
+Building	Vous dirigez le chantier.\nL’hôte reçoit {0} pour les travaux et garde l’installation. Production prévue    {1} par tour.
+D019	Redevance par tour produit
+D020	Part de l’exploitant
+ChangeShare	{0} %    /    Modifier
+D022	Sans production, aucune redevance. Le partage porte sur le cumul des livraisons.
+D023	Vérifiez votre solde, le montant de 0 à 100 000 et la durée de 2 à 60 tours.
+D024	Soumettre la convention
+D025	À la seconde signature, vous payez le chantier. La redevance dépend de la production.
+LeaseTitle	N° {0}    {1}    Case {2}    {3}
+D027	Vous exploitez
+D028	Vous accueillez
+D029	Clôturée
+LeaseParties	Exploitant    {0}    /    Hôte    {1}
+LeaseTerms	Travaux {0}    Redevance {1} par tour de production    Durée {2} tours\nPart de l’exploitant {3} %    Part de l’hôte {4} %
+EndAt	Fin au début de T{0}
+LeaseOutput	Production cumulée    {0}    /    Exploitant    {1}    /    Hôte    {2}\nRedevances payées    {3}
+D034	La convention s’est terminée sans construction.
+D035	Contre-offre    /    Redevance et part
+OperatorShare	Exploitant   {0} %
+D037	Envoyer la contre-offre
+D038	Dès l’accord, l’exploitant finance le chantier et la construction démarre.
+D039	L’hôte garde l’ouvrage. Le premier tour de production est facturé dès la mise en service.
+BuildFee	Construire pour {0} + {1} si production
+D041	Reprendre l’exploitation
+D042	Suspendre l’exploitation
+D043	Résilier la convention
+D044	arrondi en faveur de l’exploitant
+OutputSplit	Sur {0} unités produites    /    exploitant {1}    /    hôte {2}
+BuildCap	Démarrage    {0} au plus    /    Plafond du contrat    {1}
+E001	Gouvernement en fonction
+E002	Mandat initial
+E003	Indéterminé
+E004	Petit conseil
+E005	Autocratie
+E006	Aristocratie
+E007	République
+E008	Monarchie
+E009	Monarchie absolue
+E010	Monarchie constitutionnelle
+E011	Parti unique
+E012	République démocratique
+E013	Oligarchie
+E014	Indépendance
+E015	Sécurité collective
+E016	Équilibre régional
+E017	Solidarité
+E018	Fidélité aux traités
+E019	Expansion
+E020	Ouverture commerciale
+E021	Opportunisme
+E022	Alignement protecteur
+E023	Neutralité
+E024	Défense des principes
+E025	Revanche
+E026	Hégémonie
+E027	Limiter la dépendance envers un seul partenaire
+E028	Mutualiser la défense et répartir son coût
+E029	Contenir un rival sans guerre lointaine
+E030	Secourir les partenaires fragiles
+E031	Honorer les garanties existantes
+E032	Accepter un risque offensif pour gagner du terrain
+E033	Garder les routes ouvertes et investir
+E034	Changer de camp pour une offre plus avantageuse
+E035	Obtenir la protection d’un partenaire puissant
+E036	Limiter les engagements de guerre
+E037	Privilégier les partenaires aux institutions proches
+E038	Se réarmer après une défaite
+E039	Attirer des clients par le crédit et les garanties
+E040	Orientation choisie
+E041	Intérim révolutionnaire
+E042	engagements conservés
+E043	Renégocier et préserver la trésorerie
+E044	Se replier et rechercher un accord
+E045	Rétablir l’ordre public
+E046	Reprise après stabilisation
+E047	Crise
+E048	Sortie de crise
+E049	Fin de révolution
+E050	Réforme institutionnelle
+E051	Crise politique
+TermNo	Mandat {0}
+E053	orientation à choisir
+E054	Nouvelle ère
+E055	réévaluation des partenaires
+E056	Retour à la diplomatie
+EmpireNo	Empire {0}
+QGive	Je vous offre une aide de {0} par tour pendant {1} tours
+QAsk	Pouvez-vous me verser {0} par tour pendant {1} tours ?
+QLoan	Je vous prête {0} à {1} % sur {2} tours
+QBorrow	Prêtez-moi {0} à {1} % sur {2} tours
+QGrace	Reporter le prêt n° {0}
+QMine	Exploiter la tuile {0} pour {1} par tour pendant {2} tours avec {3} % pour nous
+QPact	Pacte de défense avec l’empire {0}
+QCall	Appel contre l’empire {0}
+QFunds	Financer {0} contre l’empire {1}
+QLessons	Instructeurs {0} contre l’empire {1}
+QResearch	Recherche {0} contre l’empire {1}
+QInfluence	Quelle est mon influence ?
+QDoctrine	Quels sont vos objectifs ?
+QBalance	Que vous dois-je ?
+QReasons	Dernier accord
+QBoycott	Boycotter les ressources stratégiques pendant {0} tours
+QLuxury	Boycotter les produits de luxe pendant {0} tours
+QAll	Boycotter toutes les ressources pendant {0} tours
+QExclusive	Je vous offre une aide de {0} par tour pendant {1} tours avec exclusivité
+QRequestExclusive	Je vous demande une aide de {0} par tour pendant {1} tours avec exclusivité
+QWelcome	Bonjour
+F001	Subvention
+F002	Demande d’aide
+F003	Prêt
+F004	Emprunt
+F005	Report
+F006	Concession
+F007	Pacte
+F008	Appel
+F009	Doctrine
+F010	Encours
+F011	Historique
+F012	Sanction
+F013	Proposition caduque
+F014	Envoi refusé. Vérifiez le tour, les partenaires, les engagements et les fonds disponibles.
+F015	Dossier transmis. Consultez le journal.
+AidRevised	Nous proposons {0} par tour pendant {1} tours. Votre accord est requis.
+F017	Accord conclu
+YouPaid	Vous avez versé {0}.
+YouGot	Vous avez reçu {0}.
+F020	Réponse attendue.
+F021	Votre exclusivité est en concurrence avec les autres aides.
+F022	Votre accord est requis.
+F023	Crédit accordé
+F024	Travaux à la signature
+Committed	Budget engagé {0}
+F026	Mesure en vigueur
+BlockedUntil	Nouveaux achats bloqués jusqu’au début du tour {0}.
+F028	Demande à préciser
+F029	Sélectionnez un empire déjà rencontré.
+F030	Contact indisponible.
+F031	Utilisez un seul sujet et des chiffres entiers. Feuilletez les exemples puis adaptez les montants.
+F032	Les échanges attendent l’ouverture des relations.
+F033	Rapport de force
+PowerBalance	Votre influence est estimée à {0} %. Après prise en compte de notre doctrine, elle atteint {1} %. Votre dépendance à nos aides est de {2} %.
+F035	Mandat inconnu.
+F036	Le gouvernement est provisoire.
+F037	Engagements bilatéraux
+TwoDebts	Votre dette envers nous    {0}    /    Notre dette envers vous    {1}\nCapital restant, hors intérêts. Aides actives    {2}.
+F039	Dernier échange
+F040	Aucune décision bilatérale consignée.
+F041	Audience
+F042	Nous pouvons discuter d’un financement, d’un gisement ou d’une alliance. Choisissez un exemple puis précisez les conditions.
+F043	Nos empires sont en guerre. Un accord direct exige la paix.
+F044	Précisez une aide positive sur 1 à 30 tours.
+F045	Le premier versement dépasse votre trésor.
+F046	Un dossier dans ce sens est déjà ouvert.
+F047	L’exclusivité exige au moins deux tours.
+F048	Offre d’aide
+GiveSummary	Vous versez {0} par tour pendant {1} tours, soit {2} au total. Premier règlement à l’accord.
+AskSummary	Vous demandez {0} par tour pendant {1} tours, soit {2} au total. Premier règlement à l’accord.
+F051	Remplace les autres aides du bénéficiaire.
+F052	Aide cumulable.
+F053	Taux de 0 à 12 % par tour, 2 à 40 échéances. Le capital doit couvrir au moins une unité par échéance.
+F054	Le capital à verser dépasse votre trésor.
+F055	Un dossier est déjà ouvert. Vérifiez le prêt existant ou sollicitez un report.
+F056	Offre de prêt
+F057	Demande d’emprunt
+LendSummary	Vous prêtez {0} à {1} % par tour sur {2} échéances. Total prévu {3}, dont {4} d’intérêts sur le capital restant.
+BorrowSummary	Vous empruntez {0} à {1} % par tour sur {2} échéances. Total prévu {3}, dont {4} d’intérêts sur le capital restant.
+F060	Indiquez le numéro d’un prêt bilatéral dont vous êtes débiteur et qui autorise encore un report.
+F061	Demande de report
+GraceSummary	Prêt n° {0}. Avec l’accord du prêteur, les intérêts cessent de courir pendant deux tours. La dette reste due.
+F063	Indiquez la tuile, la redevance, 2 à 60 tours puis votre part de 25, 50, 75 ou 100 %.
+F064	Aucun gisement exploitable sur cette tuile chez cet hôte. Vérifiez l’exploration, votre technologie et les droits en cours.
+F065	Le chantier et la première redevance dépassent le trésor.
+ConcessionTile	Concession    /    Tuile {0}
+MineSummary	Vous exploitez le site. Si des travaux sont nécessaires, vous payez {0} à la signature. Redevance de {1} par tour de production sur {2} tours. Votre part est de {3} %. Dépense maximale de {4}.
+F068	Il faut un troisième empire déjà rencontré.
+F069	Pacte déjà ouvert ou guerre avec un participant.
+F070	Pacte défensif
+PactSummary	Inviter votre interlocuteur et l’empire {0} à un pacte à trois. Unanimité requise. Chacun choisit sa contribution en cas d’agression.
+F072	Aucun appel possible à ce partenaire sur ce front.
+F073	Appel à un allié
+CallSummary	Solliciter une intervention contre l’empire {0}. Votre allié décide librement de la forme de son soutien.
+F075	Indiquez un budget disponible puis le numéro de l’adversaire.
+F076	Aucun front admissible. L’interlocuteur doit être en guerre et vous devez rester en paix avec les deux camps.
+BudgetLimit	Budget par multiples de {0}. Capacité disponible {1}.
+F078	Appui scientifique
+ProxyCash	Budget de {1} contre l’empire {0}.
+ProxyPoints	Budget de {1} contre l’empire {0}, jusqu’à {2} points.
+F081	Accord du bénéficiaire requis. Vous restez hors de la guerre.
+F082	Il faut un accès au commerce et une durée de 1 à 30 tours.
+F083	Une mesure couvre déjà ces achats.
+F084	Boycott unilatéral
+BoycottSummary	Vous refusez les nouveaux achats de {0} à cet empire pendant {1} tours. Les contrats d’importation déjà payés sont conservés.
+F086	Aucun acte proposé.
+F087	Réponse locale trop tardive ou contexte modifié. Reprenez l’examen.
+F088	La situation a changé. Examinez à nouveau la proposition avant tout envoi.
+F089	Utiliser l’exemple
+F090	Votre message
+F091	Écrivez ici ou choisissez un exemple ci-dessus.
+F092	Examiner
+F093	Effacer
+F094	Interpréter en local
+F095	Hors connexion
+F096	Votre proposition est en cours d’examen.
+F097	Interprétation en cours. L’examen hors connexion reste disponible.
+F098	Nouvel échange
+F099	Ouvrir le dossier
+F100	Examiner prépare une proposition. Seule votre confirmation permet l’envoi.
+F101	Le service local peut suggérer une intention. Un clic lui transmet votre phrase, chiffres masqués.
+F102	Interprétation locale    •    Vérifiez le sens et les montants.
+PendingLetter	Projet à confirmer au tour {0}
+F104	Confirmer le boycott
+F105	Confirmer l’envoi
+F106	Le projet a expiré. Vérifiez le coût et les relations.
+F107	Une décision est en cours. Reprenez l’examen.
+SeeTab	Voir    {0}
+F109	Interprétation indisponible. Utilisez un exemple ou une formule plus explicite.
+F110	Modifiez les chiffres de l’exemple. Examinez la proposition puis confirmez pour l’envoyer.
+H001	coût de l’exclusivité ou offre concurrente plus avantageuse
+H002	Contre-proposition n° {0}
+H003	Offre de {0} × {1}
+H004	Demande de {0} × {1}
+H005	Offre de {0} × {1} avec exclusivité
+H006	Demande de {0} × {1} avec exclusivité
+H007	Interruption des relations
+H008	Offre expirée
+H009	Impayé
+H010	fonds insuffisants
+H011	Règlement interrompu
+H012	{0} versés
+H013	terminé
+H014	Proposition refusée
+H015	Accord à renégocier avec le bénéficiaire
+H016	Remplacée par une nouvelle offre
+H017	Résiliation pour les échéances futures
+H018	Proposition retirée
+H019	En attente de l’hôte
+H020	Concession n° {0}
+H021	Chantier {0}
+H022	{0} par tour produit
+H023	{0} % à l’exploitant
+H024	Mine n° {0}
+H025	{0} et {1} % à l’exploitant
+H026	Convention refusée
+H027	Signée
+H028	chantier à lancer par l’exploitant
+H029	Chantier refusé
+H030	consulter les reçus
+H031	Chantier financé et installation construite
+H032	Concession retirée par l’hôte
+H033	Retrait de l’exploitant
+H034	Contrôle du site perdu
+H035	Relations rompues
+H036	Fin des droits
+H037	En pause
+H038	aucune nouvelle redevance
+H039	Production ou livraison suspendue
+H040	En service
+H041	{0} sur {1} à l’exploitant
+H042	Suspendue
+H043	redevance indisponible
+H044	Livraison non confirmée
+H045	paiement suspendu
+H046	Redevance refusée
+H047	accès suspendu
+H048	Offre à examiner
+H049	Prêt n° {0}
+H050	Refinancement
+H051	{0} à {1} % sur {2} tours
+H052	Décaissement impossible
+H053	Créance rachetée par le prêt n° {0}
+H054	Crédit versé
+H055	Ancien créancier payé directement
+H056	Offre refusée
+H057	Conditions devenues caduques
+H058	Demande de deux tours sans intérêts nouveaux
+H059	Délai refusé
+H060	Report sans intérêt supplémentaire
+H061	reprise T{0}
+H062	Moratoire unilatéral
+H063	risque de défaut
+H064	Défaut régularisé
+H065	Disparition d’un signataire
+H066	capital radié {0}
+H067	Demande de report expirée
+H068	Suspension pendant le conflit
+H069	Versement de dette non confirmé
+H070	Incident de règlement
+H071	capital conservé
+H072	Soldé
+H073	intérêts versés {0}
+H074	Défaut
+H075	créance gelée à {0}
+H076	Versé {0}
+H077	retard {0}
+H078	délai à négocier
+H079	Échéance {0}
+H080	capital restant {0}
+H081	Offre retirée
+H082	Moratoire pour préserver les dépenses vitales. Les arriérés restent dus.
+H083	Fin de l’aide n° {0}
+H084	Le bénéficiaire reprend sa liberté de négociation.
+H085	Priorité aux dépenses intérieures en temps de crise.
+H086	Fin de la concession n° {0}
+H087	{0} tours d’inactivité.
+H088	Adhésion à partir de l’ère industrielle
+H089	Programme à partir de l’ère contemporaine
+H090	Deux autres membres connus sont requis
+H091	Un dossier ou un remboursement est déjà ouvert
+H092	Défaut ou note inférieure à 35 sur 100
+H093	Trésorerie suffisante au regard du solde et du service
+H094	Réserve ou capacité de remboursement insuffisante
+H095	Plafond    {0}
+H096	Note    {0}/100
+H097	Service    {0}
+H098	Dossier n° {0}
+H099	Contre-offre de {0}
+H100	accord du demandeur requis
+H101	Scrutin ouvert
+H102	clôture T{0}
+H103	Contre-offre déclinée
+H104	Plafond révisé
+H105	Montant révisé accepté
+H106	scrutin ouvert jusqu’au tour {0}
+H107	vote favorable
+H108	vote défavorable
+H109	Quorum non atteint
+H110	Majorité pondérée insuffisante
+H111	Situation du demandeur ou réserves dégradées
+H112	Versement interrompu
+H113	vérifier la caisse
+H114	Versements achevés
+H115	échéances dans Prêts
+H116	Tranche {0} versée
+H117	revue au tour {0}
+H118	Retrait du demandeur
+H119	tirages futurs annulés
+H120	Contre-offre expirée
+H121	Trois revues manquées
+H122	dette maintenue
+H123	Solde net insuffisant
+H124	Arriérés à régulariser
+H125	nouvelle revue T{0}
+H126	Solde net {0}
+H127	Déficit {0} tour(s)
+H128	Guerres {0}
+H129	Retards {0}
+H130	Défauts {0}
+H131	Adhésion
+H132	{0} versés à la réserve commune
+H133	Retrait demandé
+H134	seuls les dossiers déjà engagés retardent la sortie
+H135	Siège vacant
+H136	quote-part conservée par le fonds
+H137	Sortie
+H138	{0} restitués, perte de {1}
+I001	Crise n° {0}
+I002	confiance réduite
+I003	Soutien proposé
+I004	Appel défensif
+I005	Participation volontaire demandée
+I006	Offre de soutien déclinée
+I007	Front ou alliance modifié
+I008	Mission impossible
+I009	frais restitués
+I010	Contrôle de la mission impossible
+I011	opération suspendue
+I012	Soutien de {0} versé
+I013	Instruction
+I014	Coopération
+I015	{0} points pour {1}
+I016	Ordre déjà soumis
+I017	soutien indirect possible
+I018	Traité ou statut incompatible
+I019	Ordre en attente
+I020	Canal de déclaration indisponible
+I021	Appel refusé
+I022	Neutralité choisie
+I023	Déclaration non transmise
+I024	Déclaration formelle transmise
+I025	confirmation attendue
+I026	Entrée en guerre confirmée
+I027	Refus du jeu
+I028	contribution indirecte possible
+I029	Ordre non confirmé
+I030	aucun renvoi
+I031	Fin du conflit ou des conditions d’intervention
+I032	Délai de réponse dépassé
+I033	Traité de défense soumis à ratification avant T{0}
+I034	Élargissement soumis à l’unanimité avant T{0}
+I035	Adhésion refusée
+I036	Candidatures incompatibles
+I037	Garantie active
+I038	{0} signataires
+I039	Élargissement interrompu
+I040	Retrait d’un signataire
+I041	Dissolution
+I042	moins de trois signataires
+I043	Retrait du pacte
+I044	Ratification expirée ou relations rompues
+I045	Rupture entre signataires
+I046	pacte dissous
+I047	Appel n° {0}
+I048	Influence décisive dans le choix d’intervenir militairement.
+I049	Influence décisive pour le soutien indirect.
+I050	Engagement limité par une crise intérieure.
+I051	Refus en période de crise intérieure.
+I052	Refus en période de transition politique.
+I053	Mesure n° {0}
+I054	Boycott des achats jusqu’au tour {0}
+I055	Restriction des ventes jusqu’au tour {0}
+I056	Refus de transit jusqu’au tour {0}
+I057	Levée anticipée
+I058	mesure n° {0}
+I059	Abandon de {0} accès
+I060	Invitation à la mesure n° {0}
+I061	Participation
+I062	Refus
+I063	Expiration
+I064	Action indisponible
+I065	Soutien de guerre insuffisant
+I066	Déclaration formelle indisponible dans Relations
+I067	Invalide
+I068	Déjà réglé
+I069	Conflit de paiement
+I070	Paiement annulé
+I071	Trésorerie suspendue
+X001	Extrayez le dossier sur un disque local, à l’extérieur du jeu et de ses données.
+X002	Chemin de fichier non admis.
+X003	Chemin hors profil.
+X004	Choisissez un chemin local plus court.
+X005	Lien de fichier refusé
+X006	Fichier absent ou de version différente
+X007	La source a changé
+WrongContent	Contenu imprévu dans {0}
+X009	Choisissez une sauvegarde .ctr solo, de 256 Mo au plus.
+X010	Métadonnées absentes ou hors limite.
+X011	Métadonnées illisibles.
+X012	Métadonnées incohérentes.
+X013	Concert est réservé aux parties solo.
+X014	Tour non reconnu.
+X015	Choisissez une partie source à l’extérieur du profil Concert.
+X016	Ce nom est déjà utilisé par une partie différente. Conservez les deux en donnant un autre nom à la copie source.
+X017	Liste des versions endommagée.
+X018	Liste des versions incomplète.
+X019	Fermez le jeu avant l’importation.
+X020	Arborescence du profil trop profonde.
+X021	Fermez d’abord HUMANKIND.
+X022	Client Steam introuvable.
+X023	Quittez HUMANKIND et Steam depuis le menu Steam, puis cliquez sur Jouer. Le profil de Concert doit être choisi au démarrage.
+X024	Démarrage de Steam impossible.
+InstallCheck	Installation conforme • {0} / 5 mods mod.io.
+SoloChecked	Copie solo vérifiée • T{0}
+SteamStarted	Client Steam démarré • PID {0}
+X028	Commande inconnue.
+X029	H U M A N K I N D      /      S O L O
+X030	UNE PARTIE À PART
+X031	Démarrez une nouvelle partie ou importez une sauvegarde solo.\nEn partie, ouvrez Concert avec F8 ou dans le menu Échap.
+X032	Vérification du jeu et des fichiers…
+X033	Importer une copie
+X034	Aide
+X035	JOUER
+X036	Steam démarre. Revenez ici après la partie et quittez Steam pour retrouver votre profil habituel.
+X037	Quittez Steam avant de lancer Concert et après votre partie.\nLes sauvegardes de Concert restent dans le dossier Profil.
+X038	ACCÉDER À LA DIPLOMATIE
+X039	1    Quittez Steam depuis son menu, puis cliquez sur Jouer.\n2    Chargez une copie ou créez une partie solo. Fermez les notifications.\n3    Ouvrez Concert avec F8 ou dans le menu Échap, puis activez-le.\n4    En diplomatie, Concert se trouve à droite de « Crise ».\n5    Après la partie, quittez Steam avant de rejouer sans Concert.
+X040	Retour
+GameCheck	Jeu vérifié   •   {0} / 5 mods mod.io   •   Sauvegardes    {1}
+X042	Certaines copies peuvent nécessiter des mods absents.
+Versions	Version Steam {0}   /   Concert {1}
+X044	Vérification des fichiers…
+X045	Importer une copie solo
+X046	Sauvegarde HUMANKIND (*.ctr)
+ImportedCopy	Copie disponible dans Charger une partie    •    Tour {0}
+X048	Ressource
+X049	Traduction indisponible
+X050	Subvention exclusive
+X051	Demande exclusive
+X052	Boycott du luxe
+X053	Boycott général
+ToolsHint	Auto Turn demande les combats immédiats en solo.\nEspace affiche la barre. Tab ouvre la vue d’ensemble.
+ToolsMissing	Version compatible non détectée. Concert reste disponible seul.
+ToolsCheck	Vérifiez GUI Tools ou décochez l’option pour jouer sans les outils.
+VCabinet	Votre gouvernement
+VMail	Dépêches
+VUrgent	Répondre ce tour
+VLast	Répondre au plus tard au tour {0}
+VReceive	Vous recevez
+VGive	Vous versez
+VGift	Sans remboursement, risque de dépendance
+VPer	Par tour × nombre de tours
+VGet	À recevoir
+VOwe	À payer
+VNext	Prochain tour
+VBalance	Capital restant
+VExpected	Prévisions hors incident
+VLocate	Localiser
+VSplit	Partage ce tour
+VProducing	En exploitation
+VInterest	Intérêts
+VPending	Décisions en attente
+VAtOnce	À la signature
+VPayTotal	À rembourser au total
+VGainTotal	Total à recevoir
+VBreak	Aides annulées à l’avenir   −{0}
+VSign	Signatures
+VUnanimous	Unanimité requise
+VProtect	En cas d’attaque, chacun choisit son soutien.
+VBuyout	Le capital va à l’ancien prêteur.
+VSince	Trésor global depuis le dernier reçu   {0}
+VGap	Hors règlements de Concert   {0}
+VAudience	Voir le dirigeant
+VAidTotal	Total prévu
+VPaid	Déjà versé
+VNoCash	Trésorerie insuffisante
+VFundDoor	Ère industrielle · Urgence dès 2 membres actifs
+VReserve	Réserves
+VFree	Disponible
+VLoans	Créances
+VQuota	Votre part
+VQuorum	Quorum
+VYes	Voix pour
+VVoice	Votre poids
+VMajority	Plus de 50 % du total
+VWeights	L’emprunteur ne vote pas. La moitié des voix se partage à égalité entre les électeurs, l’autre selon leurs parts au scrutin.
+Dipl01	Risque de guerre
+Dipl02	Différend territorial
+Dipl03	Agression non réparée
+Dipl04	Défense d’un partenaire
+Dipl05	Conflit de principes
+Dipl06	Réparation exigée
+Dipl07	Répondre à une demande d’aide
+Dipl08	Soutenir un allié en guerre
+Dipl09	Stabiliser un partenaire en crise
+Dipl10	Sécuriser un approvisionnement
+Dipl11	Contenir un adversaire commun
+Dipl12	Rendre un service reçu
+Dipl13	Gagner de l’influence
+Dipl14	Conditions entre partenaires
+Dipl15	Risque de non-paiement
+Dipl16	Durée du prêt
+Dipl17	Liquidités du prêteur
+Dipl18	Capacité de remboursement
+Dipl19	Offre concurrente
+Dipl20	Autonomie financière
+Dipl21	Régler la revendication peut éviter la guerre.
+Dipl22	Diversifier ou refinancer la dette limite la pression d’un créancier.
+BMMarket	Marché ({0})
+BMSovereign	Emprunts d’État
+BMNew	Émettre
+BMPublish	Publier
+BMBid	Souscrire
+BMEmpty	Aucun emprunt ouvert
+BMLock	Congrès actif et premier empire industriel requis
+BMCap	Taux plafond par tour
+BMFloor	Taux minimum par tour
+BMMin	Minimum à lever
+BMCloses	Clôture au tour {0}
+BMPrice	{0} % par tour
+BMLots	Par lots de 20. Le minimum doit atteindre 60 % du capital demandé.
+BMRules	Deux prêteurs au moins. Chacun reçoit au plus 60 % du montant levé.
+BMRateHelp	Les taux les plus bas passent en premier. Le dernier taux retenu vaut pour tous.
+BMReserve	Offre privée et révocable. Les fonds sont vérifiés et versés à la clôture.
+BMPeak	Échéance maximale
+BMMaxCost	Au plafond, si tout le capital est levé
+BMOpen	En souscription
+BMPlaced	Financé
+BMFail	Sans versement
+BMCancel	Émission retirée
+BMMyBid	Votre souscription
+BMNeed	Émission indisponible
+BMCheck	Revenus, dettes, réserves et partenaires en paix déterminent votre accès.
+BMGrade	Risque
+BMRisks	De I à III, le risque augmente. Une dégradation avant la clôture annule l’émission.
+BMWorks	Investissement
+BMOperating	Trésorerie courante
+BMVol	Capital levé
+BMUnmet	Le minimum ou les conditions de sécurité ne sont plus réunis.
+BMShare	Votre plafond
+BMReleased	Engagement libéré
+H139	Emprunt d’État n° {0}
+H140	Offres acceptées avant le tour {0}
+H141	{0} levés à {1} % par tour
+H142	{0} placés à {1} % par tour
+H143	Clôture sans versement
+BMShort	Marché
+BMRate	Taux par tour
+BMNext	Échéance au tour {0}
+BMLenders	Créanciers
+Assembly15	Congrès
+Call15	Saisir le Congrès
+Majority15	{0} voix pour la majorité
+Ceiling15	Seuls les soutiens du niveau adopté ou supérieur s’engagent.
+Vote15	Votre vote
+For15	Signataires
+Finance15	Crédits et aides
+Strategic15	Ressources stratégiques et transport
+General15	Toutes les ressources commerciales
+Lost15	Résolution rejetée
+Ports15	Aéroports
+Port15	Aéroport sur la case {0}
+Rent15	Loyer par tour
+OnLoan15	Prêt déjà versé
+Shared15	Transport uniquement, sur ce site. Aucun droit de stationnement militaire. Les tours suspendus ne sont pas facturés.
+EmptyPort15	Aucun aéroport partagé disponible
+Cut15	Accès aux ressources importées en jeu   {0}
+PortNeed15	Un aéroport en service chez vous et un autre en vue chez le partenaire. Durée de 2 à 30 tours. Loyer nul pour un accès gratuit.
+PortLoan15	Le prêteur obtient le droit de passage. Aucun nouveau versement. Le remboursement se poursuit.
+Cap15	Total maximal   {0}
+LeaseRenew	Renouveler
+OilRenew	Renégocier
+OilLast	Dernier tour
+OilRemain	Encore {0} tours
+OilThrough	Dernier tour   {0}
+OilExpired	Convention expirée
+OilHost	Hôte
+OilOperator	Exploitant
+OilSum	Bilan   {0} sur {1}
+OilTerm	L’hôte garde le site à l’échéance
+OilNone	À l’échéance, l’hôte garde le site. La technologie ne lui est pas transférée. S’il ne maîtrise pas l’extraction, il peut conclure une nouvelle convention.
+OilOption	Transfert de technologie
+OilRequires	À terme, l’hôte achète la technologie pétrolière et tous ses effets. Le site doit produire et les prérequis être remplis. Vente annulée en cas de guerre, de fonds insuffisants ou de recherche déjà lancée ou acquise.
+OilCost	En cas de transfert, l’hôte paie {0} à l’exploitant
+OilSale	Technologie pétrolière transférée
+OilMiss	Transfert annulé sans débit
+OilMore	Nouvelle concession
+OilOffer	Prolongation proposée
+OilAgreed	Prolongation signée
+OilRejected	Prolongation refusée
+OilCarry	L’hôte conserve le site mais ne maîtrise pas encore l’extraction. Le nouvel exploitant apporte son savoir-faire, sans nouveaux travaux.
+OilRange	Du tour {0} au tour {1} inclus
+OilDate	Début au tour {0}
+OilHold	Site conservé par l’hôte
+OilRate	Redevance de {0} par tour
+OilClosed	Une nouvelle demande reste possible après l’échéance si l’hôte ne maîtrise toujours pas l’extraction.
+OilTech	Recherche déjà obtenue
+OilPause	Suspendre
+OilPlay	Reprendre
+LoanTo	Prêt à {0}
+LoanFrom	Emprunt auprès de {0}
+LoanTermsBrief	{0} à {1} % par tour en {2} échéances
+LoanBooked	Reçu au tour {0}
+LoanDebit	Versé au tour {0}
+LoanPlanned	Prévu au tour {0}
+LoanGraph	Capital à recevoir
+LoanToPay	Capital à rembourser
+LoanLegend	Trait plein, paiements enregistrés. Pointillés, prévisions hors incident. Survolez chaque point pour le détail.
+LoanLast	Dernière échéance au tour {0}
+LoanDue	Mes dettes   {0}
+LoanOffers	Propositions
+LoanDetailsKey	Gérer le prêt
+LoanRating	Votre note   {0}/100
+LoanService	Vos échéances   {0}
+LoanCost	Le capital restant exclut les intérêts à venir. Une échéance comprend la part de capital remboursée et les intérêts du tour.
+LoanInterest	Taux appliqué au capital restant à chaque tour. Les intérêts diminuent avec le capital.
+LoanSplit	Remboursements dus au prochain tour, hors nouveaux emprunts. Une suspension peut modifier ce montant.
+LoanFailed	Les offres n’ont pas atteint le minimum de {0}. Aucun versement.
+PoolEquity	Les contributions des membres forment le capital du Fonds. Les parts en attente de retrait sont incluses jusqu’au règlement.
+PoolFree	Engagements {0}    Retraits {1}    Réserve {2}. Le Fonds protège 20 % du capital actif.
+PoolBalance	Argent en caisse, y compris les sommes réservées. Les créances sont les capitaux prêtés qui restent à rembourser.
+PoolJoin	Il faut connaître deux votants éligibles. Si le Fonds ne compte que deux membres actifs, l’accord de l’autre suffit pour une urgence.
+PoolKnown	Autres membres connus   {0}/2
+PoolOwn	Votre contribution au Fonds détermine en partie votre poids dans les votes et votre plafond d’emprunt.
+RelHelp	Soutenir {0}
+RelAlly	Votre allié
+RelPower	Bénéficiaire
+RelEnemy	Adversaire
+RelWar	En guerre
+RelAmount	Budget maximal
+RelEvery	Le financement est versé chaque tour. Les missions ne sont payées qu’une fois. La paix ou la rupture du pacte arrête les versements.
+RelConsent	L’autre empire doit accepter. Aider ne déclenche aucune guerre. Sans fonds suffisants, les versements sont suspendus.
+RelUnit	+{0} d’expérience
+RelTech	+{0} de science
+RelTeacher	Mission ponctuelle auprès d’une unité disponible. Cinq pièces par point d’expérience.
+RelResearch	Mission ponctuelle sur une technologie déjà maîtrisée par le donateur et étudiée par le bénéficiaire. Deux pièces par point de science.
+RelEdit	Modifier l’offre
+RelEdits	L’ancien ordre est suspendu dès l’envoi. Le bénéficiaire doit accepter les nouveaux termes. Après un refus, vous pouvez reprendre l’ancien ordre.
+RelOK	Soutien accepté
+RelNo	Soutien indisponible
+RelFailed	Mission indisponible
+RelPause	Soutien suspendu
+RelEnd	Fin du soutien
+RelModified	Soutien remplacé
+RelCount	Versements   {0} sur {1}
+RelStatus	Soutien en cours
+RelStop	Arrêter le soutien
+RelRates	{0} tours
+RelJoin	Entrer en guerre
+RelPaused	Aucun versement durant la suspension. La reprise n’entraîne aucun rattrapage.
+RelMore	Soutien
+AidPropose	Proposer le soutien
+RelGroup	Coalition
+RelOne	1 tour
+RelFront	Fronts
+RelAlone	Versement ponctuel
+RelBill	Premier versement et missions   {0}
+RelCap	Sélectionnez une contribution. Le budget total est limité à {0}.
+RelCall	Appel de {0}
+RelDonor	Soutien de {0}
+RelGiven	Dépenses   {0} sur {1}
+RelStarted	Guerre depuis le tour {0}
+RelNoLesson	Aucune unité disponible pour cette mission.
+RelNoStudy	Votre partenaire ne mène aucune recherche admissible.
+RelWait	En attente d’une réponse
+RelResume	À la reprise, seul le versement du tour est dû. Une échéance déjà payée ne sera pas débitée à nouveau.
+H144	Prolongation de {0} tours
+H145	Jusqu’au tour {0} inclus
+OilPrereq	Prérequis manquants
+OilStudying	Recherche déjà en cours
+OilInterrupted	Production ou contrat interrompu
+OilTotal	Coût cumulé   {0}
+RelDone	Mission déjà effectuée
+RelDeferred	L’ancien accord a déjà payé ce tour. Prochain versement prévu au tour {0}.
+OilAfter	Sans la technologie, l’hôte ne peut pas exploiter le site. Une nouvelle convention est possible.
+BondBase	Together We Rule inactif
+BondOff	Congrès désactivé dans cette partie
+BondWait	Le Congrès n’est pas encore ouvert
+BondIndustry	Aucun empire n’a atteint l’ère industrielle
+BondUnknown	État du Congrès indisponible
+BondLocal	Les prêts entre empires restent possibles.
+IntelBorder	Armée suivie à votre frontière
+IntelFront	Armée suivie sur ce front
+IntelDetail	Position confirmée au tour {0}. Destination inconnue.
+Tasks15	À traiter  ({0})
+Build15	Construire
+Types15	Tous les types
+Partners15	Tous les partenaires
+List15	Liste
+Chart15	Évolution
+In15	Reçu
+Out15	Versé
+Net15	Variation nette
+Other15	Autres
+NoFlow15	Aucun reçu pour ces filtres.
+Flows15	Seuls les transferts de Concert sont comptés. Les totaux couvrent tous les tours pour le type et le partenaire choisis. Cliquez sur Reçu ou Versé pour isoler un sens, sur Variation nette pour voir les deux. Survolez la courbe pour lire le cumul ou les montants du tour.
+Running15	Cumul
+Daily15	Par tour
+RulingLost15	Défaite
+RulingWon15	Victoire
+RulingDefault15	Sans réponse, vous cédez
+RulingWait15	Réponse adverse attendue
+RulingBlocked15	Réponse bloquée
+RulingCheck15	Vérification en cours
+RulingDone15	Exigences acceptées par défaut
+RulingTrust15	Confiance du vainqueur envers le perdant   −{0}
+RulingPending15	Concert attend la confirmation du jeu. Aucune pénalité pour l’instant.
+RulingPause15	Le délai est suspendu sans pénalité. Concert ne peut pas confirmer que la réponse est possible.
+RulingChoice15	Répondez au Congrès. Sans réponse à l’échéance, Concert acceptera les exigences en votre nom si le jeu le permet.
+RulingOther15	Seul l’empire qui a perdu le vote peut répondre. Vous pouvez consulter les exigences au Congrès.
+RulingGo15	Voir la crise au Congrès
+RulingBack15	Retour au Congrès
+RulingPath15	Ouvrez le dossier de la crise au Congrès de l’Humanité pour consulter les exigences.
+RulingIntro15	Si vous perdez un vote de crise au Congrès, vous avez deux tours complets pour répondre. Ensuite, Concert accepte les exigences en votre nom si le jeu le permet.
+AirHome151	Construisez ou réactivez un aéroport chez vous
+AirRead151	Données des aéroports indisponibles
+AirPartner151	Aucun aéroport disponible chez ce partenaire
+AirHint151	Il faut être en paix et avoir chacun un aéroport en service. Celui du partenaire doit être en vue, sans accès complet. Les sanctions II et III bloquent l’accès. Transport civil uniquement.
+CallHint151	Pour proposer des sanctions, choisissez une guerre avec agresseur confirmé, hors défense d’un allié. Vous devez être la victime ou en paix avec les deux camps. Au moins 2 empires tiers doivent pouvoir voter.
+RulingClaims151	Les exigences ont changé ou sont invérifiables. Le délai est suspendu.
+RulingLaw151	Le jeu ne permet pas de céder pour le moment.
+RulingOtherCase151	Une autre démarche diplomatique doit d’abord être réglée.
+RulingCash151	Si la clause alliée ne peut plus s’appliquer, le jeu prévoit une indemnité.
+RulingCashTag151	Indemnité possible
+AirBuild16	Financer un aéroport
+AirProject16	Projet d’aéroport
+AirPick16	Choisir sur la carte
+AirInvalid16	Case indisponible
+AirCancel16	Annuler (Échap)
+AirCost16	Coût unique   {0}
+AirTile16	Case {0}
+AirSuggest16	Case suggérée
+AirTransit16	Transit inclus
+AirWorks16	En construction
+AirEnd16	Transit jusqu’au tour {0} inclus
+AirSkill16	Technologie de l’aéroport civil requise pour financer les travaux.
+AirNone16	Aucune case visible et disponible pour un aéroport civil.
+AirOffer16	Offre envoyée
+AirAccepted16	Aéroport mis en service • transit jusqu’au tour {0} inclus
+AirClosed16	Proposition de construction close
+AirFailed16	Chantier annulé • aucun frais
+AirPaid16	Construction d’un aéroport
+AirPop16	{0} hab. de la capitale
+AirInf16	{0} influence
+AirStrat16	Accès stratégique pour ce chantier
+AirView16	Voir sur la carte
+AirSpot16	Emplacement proposé
+AirFocus16	Recentrer
+Mandate16	Commerce suspendu et accords d’ambassade annulés
+MandateHint16	Embargo réciproque, même en cas de non-agression. Les six accords d’ambassade annulés seront à renégocier.
+Target16	Empire visé
+Victim16	Empire attaqué
+Requester16	Demandeur
+Motion16	{0} demande des sanctions contre {1}
+MotionUnknown16	Sanctions contre {0}
+MotionCall16	Proposer des sanctions contre {0}
+Agenda16	Congrès international
+AgendaHint16	Voter des sanctions ou examiner un emprunt du Fonds international.
+MineTrade16	Ce gisement est déjà exploité. Pour acheter la ressource, ouvrez le commerce.
+MineBuild16	Financement du chantier
+MineFee16	Redevance par tour de production
+MineTerms16	{0} finance les travaux nécessaires. {1} conserve le site.
+OwnBan16	Mesure unilatérale
+OwnBuy16	Vous refusez les nouveaux achats auprès de {0}.
+OwnSell16	Vous refusez les nouvelles ventes à {0}.
+OwnRoute16	Vous bloquez le transit des nouvelles ventes de {0} aux autres empires.
+OwnKeep16	Les accès déjà payés sont conservés.
+OwnEstimate16	Liaisons connues pouvant être touchées   {0}
+Signed93	Soutien au niveau {0}
+Ended93	Accords rompus confirmés   {0}
+Interrupted93	Accès interrompus
+Estimate93	Perte d’accès estimée
+Private93	Effets bilatéraux confidentiels
+Unmeasured93	Perte non mesurée
+In93	Vos importations
+Out93	Vos exportations
+Card0_93	Correspondance scientifique
+Card1_93	Alliance pour l’armement
+Card2_93	Entrepreneurs monumentaux
+Card3_93	Coopération diplomatique
+Card4_93	Aide humanitaire
+Card5_93	Entente culturelle
+InfBase93	La dépendance la plus forte de cet empire et le tiers des autres déterminent votre influence diplomatique (95 % maximum). Vos points d’influence restent intacts.
+InfWeight93	Sa doctrine, ses traits et ses défaites récentes face à vous modulent le poids de vos demandes.
+InfMine93	Vous dépendez de {0} à {1}.
+InfTheir93	Dépendance estimée de {0} envers vous   {1}
+InfBand93	Les estimations sont arrondies au multiple de 5 % supérieur.
+InfNone93	Vous ne dépendez pas de cet empire dans ce domaine.
+InfAid93	Les aides, les redevances et les loyers reçus comptent selon leur poids dans le budget du bénéficiaire.
+InfCredit93	Les échéances pèsent sur l’emprunteur. Le prêteur dépend du capital à recouvrer, surtout en cas de retard.
+InfGuard93	La protection dépend du pacte et des réponses récentes aux appels à l’aide.
+InfSupply93	Les importations, les mines en activité et les pistes difficiles à remplacer renforcent cette dépendance.
+RetryMine16	Offre identique possible au tour {0}. Vous pouvez modifier les conditions.
+FlowIn93	Montants reçus des autres parties, remboursements compris.
+FlowOut93	Montants versés aux autres parties, prêts accordés compris.
+FlowNet93	Différence entre les montants reçus et versés par votre empire dans Concert. Le commerce ordinaire et les autres revenus du trésor sont exclus.
+TermsChanged16	Les conditions ont changé. Vous pouvez encore refuser ou retirer l’offre.
+InfEstimated16	Votre influence estimée
+InfAdjusted16	Poids de vos demandes
+InfSource16	Dépendance principale
+TooltipEffect16	Effets
+TooltipTerms16	Conditions
+TooltipCost16	Coûts
+FundMember16	Devenez membre du Fonds pour demander un prêt.
+FundCash16	Le Fonds intervient si votre trésorerie passe sous {0}. Vous détenez {1}.
+FundAmount16	Saisissez un montant de {0} à {1}.
+FundWaiting16	Nouvelle adhésion possible au prochain tour.
+FundFull16	Cette contribution dépasserait la capacité du Fonds.
+FundLeaving16	Emprunt indisponible pendant le retrait du Fonds.
+FundInactive16	Opérations du Fonds indisponibles pour le moment.
+FundMembers94	Membres et contributions
+FundBallots94	Votes et remboursements ({0})
+FundTrack94	Suivez vos demandes et répondez aux contre-offres. Votez sur les dossiers des autres membres.
+FundAmount94	Montant demandé
+FundJoin94	Voir l’adhésion
+AirAverage94	Coût moyen par tour de transit
+AirAverageTip94	Votre part des travaux divisée par la durée du transit. Vous payez cette part en une fois, même sans vol.
+AirPower94	Un transit utile peut rendre le visiteur dépendant de l’hôte. Un droit général écarte cette dépendance.
+CreditRisk94	Plus le capital restant est élevé par rapport aux réserves du prêteur, plus un retard l’affecte.
+MineRisk94	L’exploitant dépend des livraisons. L’hôte dépend moins des redevances s’il peut reprendre la production.
+TransitRights94	Droits de transit en cours
+TransitHere94	Vos droits chez {0}    {1}
+TransitThere94	Droits de {0} chez vous    {1}
+FundAfter94	Après cotisation, il vous resterait {0}. Pour demander un prêt, il faut disposer de moins de {1}.
+AirRange94	Depuis votre piste en service la plus proche    {0} cases
+AirCompare94	Pistes existantes pour lesquelles vous pouvez demander le transit chez cet hôte    {0}
+AirScope94	Accès limité à la piste convenue. Chaque vol reste soumis aux conditions de HUMANKIND.
+MineUnit95	Coût par unité livrée
+MinePaid95	L’exploitant a versé {0} pour les travaux et {1} en redevances pour {2} unités reçues. La cession de technologie est exclue.
+CreditPaid95	Intérêts versés    {0} ({1} % du capital initial)
+CreditPlan95	Intérêts prévus à la signature    {0}
+HostAdvice95	Pour réduire votre dépendance, diversifiez les sources de revenus.
+AirAdvice95	Un autre aéroport à proximité ou un droit de transport général peut remplacer ce transit.
+Flows95	Redevances et loyers des contrats actifs
+AirGeneral95	Vos droits de transport couvrent déjà cet empire. Le chantier vous offre une nouvelle destination.
+AirFuel95	Le carburant vous manque actuellement pour utiliser cette piste.
+AirClose95	Vous disposez déjà d’une piste à proximité. Comparez les deux emplacements avant de financer les travaux.
+NavRelations96	Consultez les mandats, comparez votre influence et ouvrez un dialogue avec un empire.
+NavFinance96	Négociez une aide ou un prêt et accédez au marché des emprunts.
+NavDefence96	Choisissez un front à soutenir, répondez aux appels ou formez une coalition.
+NavTrade96	Négociez des concessions et décidez des restrictions à vos échanges.
+NavRecords96	Retrouvez vos accords d’aide, vos paiements et les événements diplomatiques récents.
+NavGrants96	Proposez ou demandez une aide sans remboursement. Fixez le montant par tour et la durée.
+NavAid96	Examinez les aides accordées ou reçues et décidez de poursuivre les versements.
+NavReceipts96	Filtrez les paiements de Concert par type ou partenaire et comparez les sommes reçues et versées.
+NavJournal96	Retrouvez les décisions et les événements récents qui concernent votre empire.
+NavMandates96	Consultez les gouvernements connus. À chaque nouveau mandat, choisissez la doctrine de votre empire.
+NavInfluence96	Choisissez un partenaire et comparez vos dépendances mutuelles. Survolez chaque jauge pour en connaître les causes.
+NavLoans96	Négociez un prêt direct, suivez les remboursements ou participez à un emprunt d’État.
+NavFund96	Consultez les parts du Fonds, demandez un prêt ou votez sur les dossiers des autres membres.
+NavMeasures96	Limitez vos achats, vos ventes ou le transit. Consultez les mesures en vigueur et vos importations.
+NavLeases96	Financez une exploitation, négociez un accès aérien ou examinez une offre reçue.
+NavTalk96	Rédigez une proposition et examinez ses conditions avant de l’envoyer.
+NavCoalition96	Fondez un pacte de défense ou consultez les engagements de votre coalition.
+NavCongress96	Choisissez un conflit pour proposer des sanctions, voter ou consulter la décision du Congrès.
+NavProposal96	Choisissez un partenaire et fixez le capital, le taux et la durée du prêt à proposer ou à demander.
+NavPortfolio96	Consultez vos prêts en cours, les offres à examiner et les dossiers clos.
+NavMarket96	Plusieurs empires financent un même emprunt par enchères, sans puiser dans le Fonds. Souscrivez auprès de l’émetteur. Pour emprunter, ouvrez Concert depuis la carte.
+NavCurrent96	Choisissez un prêt pour consulter son échéancier et les remboursements déjà effectués.
+NavOffers96	Examinez les conditions des propositions en attente et répondez aux offres reçues.
+NavArchive96	Consultez les prêts clos et les offres qui n’ont pas abouti.
+NavDebts96	Affichez uniquement les prêts que vous devez rembourser. Le montant indiqué est le capital restant dû.
+NavSchedule96	Comparez, tour par tour, le capital remboursé, les intérêts et le montant restant dû.
+NavSites96	Choisissez un gisement libre chez un partenaire et proposez le partage de sa production.
+NavContracts96	Ouvrez une convention pour localiser son site et consulter son bilan de production.
+NavTasks96	Examinez les propositions reçues et les décisions qui vous reviennent.
+NavActive96	Consultez les mesures qui vous concernent. Vous pouvez lever vos propres restrictions.
+NavImports96	Examinez vos achats par fournisseur. Renoncer à un achat sous boycott est définitif.
+NavTypes96	Choisissez un type de paiement pour filtrer les reçus et le graphique.
+NavPartners96	Choisissez un partenaire pour isoler les paiements échangés avec lui.
+NavList96	Consultez chaque paiement avec son tour, son origine et son montant.
+NavChart96	Survolez la courbe pour comparer les paiements et la variation nette au tour choisi.
+NavRunning96	Additionnez les paiements depuis le premier tour affiché jusqu’au tour survolé.
+NavDaily96	Comparez les paiements de chaque tour sans les additionner aux tours précédents.
+FundNeed96	Seuil d’aide
+FundRich96	Votre trésor est trop élevé pour une aide du Fonds.
+FundPath96	Le Fonds aide les empires en difficulté. Pour un prêt ordinaire, ouvrez Finances puis Prêts.
+AirValid96	Emplacement valide
+AirChoose96	Cliquez pour choisir ce terrain. Le projet reste à confirmer.
+AirCity96	Choisissez une case rattachée à {0}.
+AirCenter96	L’aéroport ne peut pas remplacer le centre de la ville.
+AirGround96	Aucun projet d’aéroport disponible sur ce terrain. Choisissez une autre case.
+AirFog96	Survolez une case visible de la ville choisie.
+AirOther96	Cette case appartient à une autre ville. Revenez au devis pour changer de ville.
+AirFunds96	Site sélectionnable. Fonds insuffisants pour votre part. Ajustez le partage.
+MapMove96	Faites glisser la carte ou utilisez les flèches. Zoomez avec la molette.
+TradeNone99	Aucune importation en provenance de ce partenaire.
+TradeBought99	Accès achetés
+TradeDelivered99	Livrés
+TradeCost99	Rachat estimé
+TradeRules99	Les mesures bilatérales figurent ici. Retrouvez les sanctions collectives au Congrès.
+FundCap101	D’autres membres doivent cotiser avant que vous puissiez augmenter votre part.
+FundPaid101	Prochain versement possible au tour suivant.
+FundReach101	Poids au prochain vote
+FundEffect101	Lois et crises du Congrès, dès deux membres. Le bonus suit votre part à la fin du tour précédent. Il croît avec le capital jusqu’à 10 000. À ce seuil, 10 % des parts donnent 0,4 % d’aura. Maximum 2,4 %. Les votes du Fonds restent distincts.
+FundTerms101	Un versement par tour. Après la fondation, votre apport doit laisser votre part à 60 % ou moins.
+FundIdle101	Aura indisponible pour ce Congrès.
+HistoryGone103	{0} (disparu)
+HistoryTip103	Empire disparu. Ce dossier reste consultable dans les archives. Aucun contact diplomatique n’est possible.
+FundBlocked103	Financement suspendu par le Congrès
+FundFreeze103	Les sanctions suspendent les nouveaux prêts et les tranches à venir. Les remboursements continuent. Au niveau III, le droit de vote au Fonds et le bonus d’aura sont suspendus.
+FundLimits103	Urgence, jusqu’à deux fois votre part. Redressement, jusqu’à cinq fois votre part. Le montant dépend des réserves et de votre capacité à rembourser. Taux de 1 % par tour sur le capital restant.
+FundRisk103	Capital en défaut {0}    Capital perdu {1}
+FundExit103	Valeur estimée de votre part au retrait {0}. Les créances en défaut sont exclues. Les engagements en cours peuvent retarder le versement.
+Recovery103	Dette gelée {0}    Tours de recouvrement restants {1}
+RecoveryTip103	Aucun nouvel intérêt. Après les échéances courantes, la dette est soldée si possible. Sinon, la moitié des liquidités restantes sert au remboursement. À terme, le prêteur perd le capital impayé.
+Loss103	Capital perdu {0}
+H150	Défaut définitif
+H151	défaut restant {0}
+H152	Après une perte du Fonds, nouvelle demande possible au tour {0}
+FundHistory104	Pertes cumulées du Fonds sur les prêts à cet empire   {0}    Dernière perte au tour {1}
+InviteUnavailable104	Invitation indisponible
+TreasuryRoom104	Ce versement dépasserait le plafond de trésorerie. Dépensez au moins {0} pour le recevoir.
+MineHidden108	Pour localiser le gisement, vous devez voir le site et confirmer son propriétaire.
+MineYield108	{0} par tour
+MineBuilt108	Site aménagé
+MinePlan108	À construire
+MineOffer108	Offre de {0}
+MineReply108	Contre-offre envoyée
+AirTown108	Choisir une ville
+FundFound108	Fonder le Fonds
+FundFirst108	Votre versement constitue le capital initial. Le bonus d’aura nécessite deux membres actifs.
+FundUnknown108	Membres non rencontrés
+FundLenders108	Pour emprunter, membres votants connus   {0}/2
+FundRange108	Versement possible   {0} à {1}
+FundAfterCash108	Trésor après versement
+FundAfterPart108	Votre part après versement
+FundAura108	Aura estimée
+FundLoan108	Emprunter
+Cancel108	Annuler
+MineTo108	Votre offre à {0}
+LbFull	Complet
+LbCustom	Personnalisé
+LbOff	Désactivé
+LbScope	Mêmes règles pour tous les empires jusqu’à la fin de la partie. Les options du jeu restent prioritaires.
+LbInactive	Toutes les fonctions de Concert restent désactivées pour cette partie.
+LbSummary	Options activées · {0} sur 9
+LbCredit	Prêts directs
+LbFund	Fonds international
+LbTrade	Sanctions commerciales
+LbCongress	Sanctions du Congrès
+LbSupport	Soutien et coalitions
+LbMines	Concessions de ressources
+LbApply	Appliquer
+LbNeeds	Le Fonds et les sanctions collectives exigent le Congrès. Le mode pacifique limite le soutien militaire.
+Bonds109	Emprunts d’État ({0})
+IssueMine109	Mes émissions
+IssueLive109	Ouvertes
+IssuePast109	Archives
+IssueNone109	Aucune émission passée
+IssueFail109	Émission échouée
+IssueBid109	Votre offre de {0} à {1} % minimum par tour
+IssueUntil109	Retrait possible jusqu’au tour {0} inclus. Résultat au tour {1}.
+IssueCost109	Vous prêtez le montant retenu au taux commun. Si le minimum de {0} n’est pas atteint, vous ne versez rien.
+IssueHeld109	Vous avez déjà engagé {0}. Retirez vos offres ou attendez le tour {1} pour réévaluer les conditions.
+IssueSoon109	Nouvelle émission dès le prochain tour au plus tôt
+IssueTwo109	Moins de deux prêteurs admissibles
+IssueWait109	Demande de financement en attente
+IssueScore109	Note minimale de 55/100
+IssueStability109	Conditions de stabilité ou de paiement non remplies
+IssueDeficit109	Budget en déficit
+IssueCurrent109	Vous avez déjà une émission ouverte
+IssueDebt109	Votre emprunt d’État reste à rembourser
+IssuePeer109	Crédit bloqué entre ces empires
+IssueFree109	Moins de 20 disponibles pour souscrire
+IssueSize109	Capacité d’émission inférieure au minimum de 80
+Received109	Prêt soldé · {0} d’intérêts perçus
+Paid109	Prêt soldé · {0} d’intérêts versés
+NoLoan109	Aucun prêt en cours avec {0}
+ClosedLoan109	Ce dossier a été clôturé.
+LoanCount109	Les onglets indiquent le nombre de dossiers.
+LoanEmpty109	Aucun dossier dans cette rubrique
+Tranche109	Tranche d’État
+LbYes	Oui
+LbNo	Non
+LbFullHelp	Activez pour vous et l’IA toutes les fonctions permises par les options du jeu.
+LbCustomHelp	Choisissez les fonctions pour tous les empires ou reprenez votre sélection.
+LbOffHelp	Jouez cette partie sans Concert.
+LbAidHint	Proposez ou demandez une subvention par tour, sans remboursement, même en temps de paix.
+LbCreditHint	Négociez un prêt entre deux empires. Les emprunts d’État et le Fonds restent indépendants.
+LbBondsHint	Émettez ou souscrivez un emprunt. Il faut un Congrès actif et au moins un empire industriel.
+LbFundHint	Cotisez au Fonds et demandez un prêt sur son capital. Le Congrès doit être ouvert.
+LbTradeHint	Limitez les achats, les ventes ou le transit avec un empire sans passer par le Congrès.
+LbCongressHint	Une fois le Congrès ouvert, proposez ou votez des sanctions contre un agresseur.
+LbSupportHint	Formez des coalitions et aidez un empire en guerre. Le mode pacifique limite le soutien militaire.
+LbMinesHint	Financez l’exploitation d’un gisement libre chez un partenaire et partagez sa production.
+LbAirHint	Financez un aéroport chez un partenaire ou louez un droit de transit sur une piste existante.
+RequiredMods115	Extensions requises par cette sauvegarde, absentes ou de version différente • {0}
+OpposedSupport115	Vous soutenez déjà le camp adverse.
+VoteMax115	Jusqu’où souhaitez-vous aller ?
+VoteLower115	Votre voix soutient aussi les niveaux inférieurs.
+VoteFor115	Voter pour le niveau {0}
+VoteImpact115	Mesures incluses · {0}
+VoteKnown115	Signataires connus   {0}
+VoteAtWar115	Conflit en cours
+VoteAgainst115	Aucune sanction
+FundDelta115	Gain d’aura du versement
+FundSolo115	Deux membres actifs requis
+FlowContract115	Par contrat
+FlowLast115	Dernier versement
+FlowFirst115	Premier versement
+FlowNext115	Prochaine échéance
+FundDeltaHint115	Le gain mesure la variation du bonus sur les parts actives, hors retraits en attente. Les votes ouverts gardent leur poids initial.
+TalkDebt115	Vous nous devez {0}. Nous vous devons {1}. Ces montants excluent les intérêts.
+TalkAid115	Subventions en cours entre nos empires   {0}
+TalkPact115	Pacte de défense avec {0}
+TalkCall115	Appel à l’aide contre {0}
+TalkFunds115	Financer la défense contre {1} à hauteur de {0}
+TalkLessons115	Budget de {0} pour des instructeurs contre {1}
+TalkResearch115	Budget de recherche de {0} contre {1}
+VoteFinance115	Les signataires suspendent les aides et les nouveaux crédits avec {0}. Les remboursements continuent.
+VoteTrade115	Avec {0}, les signataires suspendent les aides, les nouveaux crédits, le commerce de ressources stratégiques, les concessions et le transport.
+VoteBreak115	Avec {0}, les signataires suspendent aides, nouveaux crédits, concessions, transport et tout commerce. Les accords d’ambassade sont annulés.
+AwaitReply116	Réponse de {0} attendue
+LastDelivery116	Fin des droits au tour {0}
+BondUnavailable116	Le marché était indisponible à la clôture.
+BondGrade116	La note de l’émetteur s’est dégradée avant la clôture.
+BondIneligible116	L’émetteur ne remplissait plus les conditions de crédit.
+BondNeedEnded116	À la clôture, le financement était devenu inutile ou trop coûteux.
+BondShortfall116	Les souscriptions valables à la clôture ne couvraient pas le minimum.
+BondSettlement116	Le règlement a échoué. Les fonds n’ont pas été versés.
+AirBuilder116	Constructeur
+AirShare116	Part de l’hôte
+AirDate116	Si la piste ouvre maintenant, transit jusqu’au tour {0} inclus
+AirRules116	{0} obtient le transit dès la mise en service. L’hôte garde l’aéroport sans recevoir la technologie.
+AirSplit116	Seule la dépense d’argent se partage. Le constructeur fournit la population, l’influence et les ressources éventuellement requises. L’hôte peut faire une seule contre-offre.
+BatchSelect117	Choisir
+BatchAll117	Tout sélectionner
+BatchHint117	Choisissez une ligne. Le lot doit garder le même partenaire et le même rôle.
+BatchSign117	Total à la signature
+Board117	Interventions
+BoardTerms117	Montant / échéance
+BoardAttack117	Attaque de {0}
+FundPair117	2 membres actifs · Urgence uniquement · 1 vote favorable requis
+PactNeutral117	Neutre · Alliances incompatibles
+PactAdmission117	Guerre, hostilité déclarée ou sanctions graves entre signataires.
+BatchResult117	Opérations validées {0}/{1}
+StopAid118	Aides et nouveaux prêts suspendus
+StopFund118	Financement du Fonds gelé
+StopRes118	Embargo stratégique
+StopTransit118	Concessions et transit restreints
+StopTrade118	Embargo commercial total
+StopEmbassy118	Accords d’ambassade annulés
+Kept118	Accords maintenus
+KeptShort118	Paix, non-agression et remboursements
+StopVote118	La cible perd son vote au Fonds et son bonus d’aura.
+KeptDetail118	Paix et non-agression restent négociables. Les remboursements continuent.
+FundVoters118	Vous ne connaissez pas assez de votants éligibles pour une urgence.
+FundSuggested118	Montant conseillé · {0}
+FundCompare118	Demande {0}    ·    Plafond {1}    ·    Montant à voter {2}
+FundBounds118	Le plus petit montant fixe le plafond.\nDisponible {0} · Part × 2 = {1}\nCapacité de remboursement × 5 = {2} · Maximum {3}
+FundCapital118	{0} % du capital actif (minimum 100) · {1}\n2 membres actifs 15 % · 3 à 4 20 % · 5 et plus 25 %
+FreezeDraw118	Le Fonds gèle les nouveaux prêts et les tranches à venir de la cible.
+AudienceRetry119	Audience indisponible. Réessayez depuis les dépêches.
+NoPeerMail119	Aucune demande de cet empire.
+AidNames119	Consultez vos aides depuis la carte pour voir les noms.
+FundFill119	Remplit le montant sans envoyer la demande. Vous pouvez le modifier. Il couvre le manque sous le seuil dans la limite du plafond.
+Offensive119	Les signataires ne peuvent rejoindre une offensive de la cible.
+Reserved119	Soutien déjà réservé pour ce partenaire. L’entrée en guerre reste une décision distincte.
+Coattacker119	Coattaquant avec {0}
+Preview119	Aperçu. Saisir le Congrès ouvre le scrutin sans voter.
+Info120	Pour info
+Action120	À traiter
+AutoEnd120	Dernier tour {0} · Fin automatique T{1}
+NoRenew120	Aucune action requise. Pas de renouvellement automatique. Suspendre ne reporte pas la fin des droits.

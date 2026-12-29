@@ -1,0 +1,82 @@
+[
+  {
+    "path": "Humankind_Data/Managed/Amplitude.Mercury.Firstpass.dll",
+    "sha256": "16490E20BAA1978F043F0AD1191F6C1C2145988A483DAD63464628773D457DB9"
+  },
+  {
+    "path": "Humankind_Data/Managed/Amplitude.Mercury.AI.Brain.dll",
+    "sha256": "9230D4658C027119C4E4DD1695743015EA1E4259922FA518267993730A774B93"
+  },
+  {
+    "path": "Humankind_Data/Managed/Amplitude.AI.dll",
+    "sha256": "AE4984909223FA9BF49C865E2D377B3E3740206E3B2AB5D479C0220160A0D0A3"
+  },
+  {
+    "path": "Humankind_Data/Managed/Assembly-CSharp.dll",
+    "sha256": "4CAD2E194CAA2BACC62FF26D6E5B83F03DA029C41D98A3B26725769ECFA3DCBE"
+  },
+  {
+    "path": "BepInEx/core/BepInEx.dll",
+    "sha256": "475F794330FF7DA4E70F892694498CF516D41EB9B064FAA5797E09A1DD546B33"
+  },
+  {
+    "path": "BepInEx/core/0Harmony.dll",
+    "sha256": "1A21CC03424FC82C3DD1346905D16494536B9595AE4162228D99FB7C285C1031"
+  },
+  {
+    "path": "Humankind_Data/Managed/Newtonsoft.Json.dll",
+    "sha256": "6A8DF611F76A00E8D1AB98C1DF6B9136CE43C95AC74ADBD0FC581ECA08560080"
+  },
+  {
+    "path": "Humankind_Data/Managed/UnityEngine.CoreModule.dll",
+    "sha256": "6A5D414C4D8DD69274B992EC1CF4595565EDE624271A66BA1936D251DECC4C02"
+  },
+  {
+    "path": "Humankind_Data/Managed/Amplitude.dll",
+    "sha256": "E90FBAFD96DB1F44FDF9D2D407821CD3D1EF442E45193EDD35497F2DC0F67420"
+  },
+  {
+    "path": "Humankind_Data/Managed/Amplitude.Core.dll",
+    "sha256": "2FC68E82CFCFAD526422DCE1F652B4D02079665A4758870F73F2CF93DAB59099"
+  },
+  {
+    "path": "Humankind_Data/Managed/Amplitude.Framework.dll",
+    "sha256": "CB589FD1500868A4A571B3BF8593819ACB934080AE84BC6C89A6F61785EA582C"
+  },
+  {
+    "path": "Humankind_Data/Managed/Amplitude.Mercury.Data.dll",
+    "sha256": "9D0BB1E05DE5C1D07AEF0A312BE129643C79D86E24632DC629E0B35935C69DAC"
+  },
+  {
+    "path": "Humankind_Data/Managed/Sirenix.Serialization.dll",
+    "sha256": "872D61C92ECF97E8A2D5DC70D22CB5DF149C8FBC0CE55BC09C4802D66AD2D656"
+  },
+  {
+    "path": "Humankind_Data/Managed/UnityEngine.dll",
+    "sha256": "7CA09B2DE3438B7B9486AE97BD69B6F0EA90CE9AB2A66316D1C9C5E08B674A39"
+  },
+  {
+    "path": "Humankind_Data/Managed/UnityEngine.IMGUIModule.dll",
+    "sha256": "31DC253769F2F71AEF5BF99E56B78390CBEEAC841E4E5339E88A2BF2CD199079"
+  },
+  {
+    "path": "Humankind_Data/Managed/UnityEngine.InputLegacyModule.dll",
+    "sha256": "A89131F5FE66647EC063F67E1EAB576D1F2D5BCFD07A32AF6FC3DF3E0D53FD8F"
+  },
+  {
+    "path": "Humankind_Data/Managed/UnityEngine.TextRenderingModule.dll",
+    "sha256": "08D25EEAFC2DF7CBFD69AD2286E885D8B90E25E27169D5D26924F7C05E3891E1"
+  },
+  {
+    "path": "Humankind_Data/Managed/Amplitude.UI.dll",
+    "sha256": "AA9556312DEC0A5ECD6C022BD3F166105F17C1E17533400ADD27B478E8DD4A4C"
+  },
+  {
+    "path": "Humankind_Data/Managed/Amplitude.IO.dll",
+    "sha256": "E5CFB7237F6499F4001107B2A67F5654440981EC88B980CB4AE9227A41B1A4E4"
+  },
+  {
+    "path": "Humankind_Data/Managed/Amplitude.Graphics.dll",
+    "sha256": "D5BE4522CF94697D19EC2A42E64BA0302093682F1CED0C81F627C6432F8F51DD"
+  }
+]
