@@ -40,7 +40,9 @@ At the **Congress of Humankind**, bring an aggressor before the other empires an
 
 ## Credits and contributions
 
-AI assisted with the code and writing. OpenAI ImageGen generated the 22 banner paintings for Concert. The [MIT licence](LICENSE) covers the original code. [Separate terms](ASSET_LICENSE.md) apply to artwork, text and translations. See the [third-party notices](THIRD_PARTY_NOTICES.md), [contribution guide](CONTRIBUTING.md) and [security reporting instructions](SECURITY.md).
+Concert of Nations was developed with help from OpenAI Codex, including GPT-6.3 Astra, for programming, debugging, testing and documentation. The project creator led the game design, chose the features, directed the artwork and tested the mod in HUMANKIND.
+
+OpenAI ImageGen generated the 22 banner paintings for Concert. The [MIT licence](LICENSE) covers the original code. [Separate terms](ASSET_LICENSE.md) apply to artwork, text and translations. See the [third-party notices](THIRD_PARTY_NOTICES.md), [contribution guide](CONTRIBUTING.md) and [security reporting instructions](SECURITY.md).
 
 ---
 
@@ -80,4 +82,6 @@ Le Fonds, les sanctions collectives et les votes de crise exigent **Together We 
 
 ### Crédits et contributions
 
-L’IA a servi à la programmation et à la rédaction. Les 22 peintures des bandeaux ont été générées avec OpenAI ImageGen pour Concert. La [licence MIT](LICENSE) couvre le code original. Les illustrations, textes et traductions relèvent de [conditions distinctes](ASSET_LICENSE.md). Consultez les [mentions relatives aux tiers](THIRD_PARTY_NOTICES.md), le [guide de contribution](CONTRIBUTING.md) et les [consignes de signalement des problèmes de sécurité](SECURITY.md).
+OpenAI Codex, notamment le modèle GPT-6.3 Astra, a contribué à la programmation, au débogage, aux tests et à la documentation de Concert des nations. Le créateur du projet a conçu les mécanismes de jeu, choisi les fonctionnalités, assuré la direction artistique et testé le mod dans HUMANKIND.
+
+Les 22 peintures des bandeaux ont été générées avec OpenAI ImageGen pour Concert. La [licence MIT](LICENSE) couvre le code original. Les illustrations, textes et traductions relèvent de [conditions distinctes](ASSET_LICENSE.md). Consultez les [mentions relatives aux tiers](THIRD_PARTY_NOTICES.md), le [guide de contribution](CONTRIBUTING.md) et les [consignes de signalement des problèmes de sécurité](SECURITY.md).
