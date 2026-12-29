@@ -174,7 +174,7 @@ namespace Concert {
             }
             string translated;
             if(segments.TryGetValue(value,out translated))return translated;
-            translated=TranslatePart(lang,value);
+            translated=ReadLegacy(lang,value)??TranslatePart(lang,value);
             if(value.Length<300){
                 if(segments.Count>=512)segments.Clear();
                 segments[value]=translated;
@@ -199,18 +199,95 @@ namespace Concert {
             }
             return value;
         }
+        // Through 0.16.62 these three journal events were written in the UI language.
+        // Match only the exact old title and its own date or termination label.
+        sealed class OldGuarantee {
+            readonly string title,expired,turn,ended;
+            internal OldGuarantee(string title,string expired,string turn,string ended){
+                this.title=title;this.expired=expired;this.turn=turn;this.ended=ended;
+            }
+            internal string ReadEntry(string heading,string detail,Language lang){
+                if(heading!=title && heading!=expired)return null;
+                if(heading==title && detail==ended)return lang.Words["GuaranteeEnd147"];
+                int start=turn.IndexOf("{0}",StringComparison.Ordinal);
+                int length=detail.Length-turn.Length+3;
+                if(length<1 || length>10)return null;
+                int n;
+                if(!int.TryParse(detail.Substring(start,length),NumberStyles.None,CultureInfo.InvariantCulture,out n) ||
+                    detail!=String.Format(CultureInfo.InvariantCulture,turn,n))return null;
+                return String.Format(lang.Culture,lang.Words[heading==title?"H901":"H902"],n);
+            }
+        }
+        static readonly OldGuarantee[] oldGuarantees={
+            new OldGuarantee("Garantie d’indépendance","Garantie échue","Tour {0}","Rupture entre signataires"),
+            new OldGuarantee("Independence guarantee","Guarantee expired","Turn {0}","Rift between signatories"),
+            new OldGuarantee("Unabhängigkeitsgarantie","Garantie abgelaufen","Runde {0}","Bruch zwischen Unterzeichnern"),
+            new OldGuarantee("Garantía de independencia","Garantía vencida","Turno {0}","Ruptura entre firmantes"),
+            new OldGuarantee("Garanzia di indipendenza","Garanzia scaduta","Turno {0}","Rottura tra firmatari"),
+            new OldGuarantee("Garantia de independência","Garantia expirada","Turno {0}","Ruptura entre signatários"),
+            new OldGuarantee("Gwarancja niepodległości","Gwarancja wygasła","Tura {0}","Rozłam między sygnatariuszami"),
+            new OldGuarantee("Гарантия независимости","Гарантия истекла","Ход {0}","Разрыв между сторонами договора"),
+            new OldGuarantee("Bağımsızlık garantisi","Garantinin süresi doldu","Tur {0}","İmzacılar arasında kopuş"),
+            new OldGuarantee("독립 보장","보장 만료","{0}턴","서명국 간 관계 단절"),
+            new OldGuarantee("独立保障","保障到期","第{0}回合","签约国之间关系破裂"),
+            new OldGuarantee("獨立保障","保障到期","第{0}回合","簽約國之間關係破裂"),
+        };
+        // These patterns are persisted in existing agreements, independently of display wording.
+        static readonly Pattern[] oldFormats={
+            new Pattern("H021","chantier {0}",false),
+            new Pattern("H025","{0} et {1} % à l’exploitant",false),
+            new Pattern("H051","{0} à {1} % sur {2} tours",false),
+            new Pattern("H106","scrutin ouvert jusqu’au tour {0}",false)
+        };
+        static string ReadLegacy(Language lang,string value){
+            switch(value){
+                case "Retrait du demandeur":return lang.Words["H118"];
+                case "Arriérés à régulariser":return lang.Words["H124"];
+            }
+            if(!value.Any(Char.IsDigit))return null;
+            string compact=Compact(value);
+            foreach(var pattern in oldFormats){
+                string result=pattern.Format(compact,lang.Words[pattern.Key]);
+                if(result!=null)return result;
+            }
+            return null;
+        }
         internal static string H(string text,Func<string,string> product=null){
             if(String.IsNullOrEmpty(text))return "";
             var lang=current;
-            if(lang.Code=="fr-FR" && product==null && !text.StartsWith("Règlement interrompu • ",StringComparison.Ordinal))return text;
+            bool french=lang.Code=="fr-FR" && product==null && !text.StartsWith("Règlement interrompu ",StringComparison.Ordinal);
+            int separator=text.IndexOf(" \u00b7 ",StringComparison.Ordinal);
+            if(separator>0){
+                string heading=text.Substring(0,separator), detail=text.Substring(separator+3);
+                foreach(var old in oldGuarantees){
+                    var line=old.ReadEntry(heading,detail,lang);
+                    if(line!=null)return line;
+                }
+            }
+            // Keep the original refusal private. A competing offer was only one possible cause.
+            if(text.StartsWith("N° ",StringComparison.Ordinal) && text.EndsWith(" \u2022 "+source["H001"],StringComparison.Ordinal))
+                text=text.Substring(0,text.Length-source["H001"].Length)+source["AidReason147"];
+            if(text.EndsWith("Ordre déjà soumis \u2022 soutien indirect possible",StringComparison.Ordinal) ||
+               text.EndsWith("Refus du jeu \u2022 contribution indirecte possible",StringComparison.Ordinal))
+                text=text.Substring(0,text.LastIndexOf('\u2022')).TrimEnd();
+            if(french && !text.Contains(" % à l’exploitant") && !text.Contains(" % sur ") &&
+               !text.Contains("scrutin ouvert jusqu’au tour ") && !text.Contains("Retrait du demandeur") &&
+               !text.Contains("Arriérés à régulariser") && !text.Contains("Garantie active"))return text;
+
             // These notices are single translated sentences containing a separator.
             if(text==source["AirFailed16"] || text.StartsWith("Aéroport mis en service • ",StringComparison.Ordinal))
                 return Part(lang,text);
             string[] parts=text.Split('•');
             bool mine=product!=null && parts.Length>=3 && parts[0].StartsWith("Concession n° ",StringComparison.Ordinal);
+            bool pact=parts.Length>1 && (parts.Length==2 || parts[0].StartsWith("Pacte n° ",StringComparison.Ordinal));
             for(int i=0;i<parts.Length;i++){
                 string item=parts[i].Trim();
-                parts[i]=mine && i==1?product(item):Part(lang,item);
+                if(mine && i==1){parts[i]=product(item);continue;}
+                if(pact && i==parts.Length-2 && item=="Garantie active" && parts[i+1].EndsWith(" signataires",StringComparison.Ordinal)){
+                    parts[i]=lang.Words["PactActive147"];continue;
+                }
+                parts[i]=french
+                    ?ReadLegacy(lang,item)??item:Part(lang,item);
             }
             return String.Join(" • ",parts);
         }

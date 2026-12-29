@@ -53,7 +53,7 @@ namespace Concert {
             if(!PeutGarantir31(i,j))return false;
             var g=new Garantie31{Id=++S.Serial,Garant=i,Protege=j,Signature=W.Turn,Fin=W.Turn+12};
             S.Garanties31.Add(g);
-            S.Note(i,j,LibelleGarantie31.Titre+" · "+L.F("Turn",g.Fin));
+            S.Note(i,j,"Garantie d’indépendance jusqu’au tour "+g.Fin+" inclus");
             return true;
         }
         Appeal OrigineGarantie31(Appeal visible){
@@ -92,7 +92,7 @@ namespace Concert {
         void EcheancesGaranties31(int dernierTour){
             if(!Rules109.Enabled(Modules109.Support))return;
             foreach(var g in S.Garanties31.Where(g=>g.Rupture<0 && g.Fin>=dernierTour && g.Fin<W.Turn))
-                S.Note(g.Garant,g.Protege,LibelleGarantie31.Echue+" · "+L.F("Turn",g.Fin));
+                S.Note(g.Garant,g.Protege,"Garantie échue à la fin du tour "+g.Fin);
         }
         void IdeesGaranties31(){
             for(int i=0;i<W.Count;i++){
@@ -131,7 +131,7 @@ namespace Concert {
                 int i=g.Garant,j=g.Protege;
                 if(RuptureGarantie31(i,j)){
                     g.Rupture=W.Turn;CrisisChanged=true;
-                    S.Note(i,j,LibelleGarantie31.Titre+" · "+L.F("I045"));
+                    S.Note(i,j,"Garantie d’indépendance interrompue");
                     continue;
                 }
                 if(Shield(i)?.Contains(j)==true || !RelationsGarantie31(i,j))continue;

@@ -18,9 +18,9 @@ namespace Concert {
         internal int Prochaine34;
         internal int[,] Delais34;
         internal int[] Invitations34;
-        string Pause34(int tour)=>tour>Turn?L.F("RelPause")+" · "+L.F("H145",tour-1):"";
-        internal string Attente34(int a,int b)=>Pause34(Math.Max(Prochaine34,Delais34?[a,b]??0));
-        internal string Invitation34(int j)=>Pause34(Invitations34?[j]??0);
+        string Pause34(int tour,string key)=>tour>Turn?L.F(key,tour):"";
+        internal string Attente34(int a,int b)=>Pause34(Math.Max(Prochaine34,Delais34?[a,b]??0),"PactOffer147");
+        internal string Invitation34(int j)=>Pause34(Invitations34?[j]??0,"PactInvite147");
     }
     sealed partial class Council {
         int PauseRefus34()=>Math.Max(4,Duration(8));

@@ -337,7 +337,12 @@ namespace Concert {
                     var jump=new Rect(30,534,footerWidth,36);
                     SingleLine(jump,info,plain??regular,Gold,13.4f);
                     if(Tap(jump,"build/"+building.Id,navigation:"build/"+building.Id+"/"+building.Other))OpenWork(p,building);
-                }else Text(30,534,inPane98?844:footerWidth,36,info,White,14);
+                }else{
+                    int width=inPane98?844:footerWidth;
+                    Text(30,534,width,36,info,White,14);
+                    if(caption=="Action non confirmée" && info==L.F("A047"))
+                        Help(new Rect(30,534,width,36),Tip16.Card(info,L.F("CheckOutcome147")));
+                }
                 if(!inPane98){
                     string close=atCongress?L.F("RulingBack15"):viaDiplomacy?L.F("E056"):L.T("Fermer");
                     if(Button(atCongress || viaDiplomacy?590:687,537,atCongress || viaDiplomacy?279:182,32,Access.WithShortcut(close,EffectiveShortcut),navigation:"close"))open=false;
@@ -426,7 +431,7 @@ namespace Concert {
             periods=FieldText(571,280,268,periods,2);
             int n,d;int.TryParse(amount,out n);int.TryParse(periods,out d);
             if(d==1)exclusive=false;
-            if(Button(309,326,530,31,exclusive?L.T("Exclusivité demandée • changer"):L.T("Aide cumulable • changer"),false,d>1))exclusive=!exclusive;
+            if(Button(309,326,530,31,exclusive?L.F("A092"):L.F("A093"),false,d>1))exclusive=!exclusive;
             bool valid=n>0 && n<=Ledger.Limit && d>0 && d<=30;
             bool opposed=p.OpposedGift(current.Empire);
             string offre136=p.Aide136(current,true),demande136=p.Aide136(current,false);

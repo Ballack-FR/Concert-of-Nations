@@ -119,7 +119,6 @@ namespace Concert {
                 foreach(var a in alternatives.Where(a=>a.Status==Phase.Waiting)){
                     bool select=!Facing(i,a.From) && (best!=null ? a==best : !a.Exclusive);
                     Answer(i,a.Id,select);
-                    if(!select) S.Note(a.From,a.To,"N° "+a.Id+" • coût de l’exclusivité ou offre concurrente plus avantageuse");
                 }
             }
         }

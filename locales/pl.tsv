@@ -44,7 +44,7 @@ A043	Jeden dział wymaga twojej decyzji
 Pending	Działy wymagające twojej decyzji   {0}
 A045	Trwa podejmowanie decyzji…
 A046	Decyzja zapisana
-A047	Odmowa. Sprawdź umowę, turę i saldo.
+A047	Nie potwierdzono działania
 A048	Przed wznowieniem sprawdź oba skarbce
 A049	Potwierdź
 A050	Kliknij ponownie „Potwierdź”, aby zatwierdzić decyzję.
@@ -521,7 +521,7 @@ H021	Budowa {0}
 H022	{0} za turę produkcji
 H023	{0}% dla operatora
 H024	Kopalnia nr {0}
-H025	{0} i {1}% dla operatora
+H025	Opłata dla gospodarza za turę produkcji   {0}   Udział operatora   {1}%
 H026	Koncesja odrzucona
 H027	Podpisano
 H028	operator musi zlecić budowę
@@ -547,7 +547,7 @@ H047	dostęp zawieszony
 H048	Oferta do rozpatrzenia
 H049	Pożyczka nr {0}
 H050	Refinansowanie
-H051	{0} na {1}% na okres {2} tur
+H051	Kwota {0}, odsetki {1}% na turę, liczba tur {2}
 H052	Wypłata środków niemożliwa
 H053	Dług wykupiony za pomocą pożyczki nr {0}
 H054	Pożyczka wypłacona
@@ -614,13 +614,13 @@ H114	Wypłaty zakończone
 H115	raty w sekcji „Pożyczki”
 H116	Wypłacono transzę {0}
 H117	kontrola w turze {0}
-H118	Wnioskodawca się wycofał
+H118	Wnioskodawca nie uczestniczy już w Funduszu
 H119	kolejne wypłaty anulowane
 H120	Kontroferta wygasła
 H121	Trzy nieudane kontrole
 H122	dług nadal wymaga spłaty
 H123	Za niskie saldo netto
-H124	Ureguluj zaległości
+H124	Warunki spłaty niespełnione
 H125	kolejna kontrola w T{0}
 H126	Saldo netto {0}
 H127	Tury z deficytem {0}
@@ -1383,3 +1383,14 @@ Info120	Informacja
 Action120	Do rozpatrzenia
 AutoEnd120	Ostatnia tura obowiązywania to {0}. Prawa wygasną automatycznie w turze {1}.
 NoRenew120	Nie musisz nic robić. Brak automatycznego odnowienia. Zawieszenie nie przesuwa terminu.
+CheckOutcome147	Przed kolejną próbą sprawdź sprawę lub dziennik.
+AidReason147	Niepotwierdzony powód
+PactOffer147	Nowy pakt można zaproponować od tury {0}
+PactInvite147	Ponowne zaproszenie od tury {0}
+PactActive147	Pakt obronny obowiązuje
+CreditStandstill147	Moratorium w mocy
+FundPause147	Spłata pożyczki zawieszona
+FundLate147	Zaległa rata pożyczki
+H901	Gwarancja niepodległości do końca tury {0}
+H902	Gwarancja wygasła z końcem tury {0}
+GuaranteeEnd147	Gwarancja niepodległości zakończona przed terminem

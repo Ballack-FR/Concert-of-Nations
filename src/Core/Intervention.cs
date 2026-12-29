@@ -234,7 +234,7 @@ namespace Concert {
             return W.User!=a.Helper && !W.Rules.Peaceful && ReadyToIntervene(a.Helper);
         }
         internal string LegalWar(Appeal a){
-            if(a.PostedOnce)return "Ordre déjà soumis • soutien indirect possible";
+            if(a.PostedOnce)return "Ordre déjà soumis";
             if(!SameConflict(a) || !ValidTeam(a.Client,a.Helper,a.Target) || OpposedWar117(a) || W.Relation[a.Helper,a.Target]!=2 || W.Relation[a.Target,a.Helper]!=2)
                 return "Traité ou statut incompatible";
             if(SanctionedOffence(a))return L.F("Offensive119");
@@ -297,7 +297,7 @@ namespace Concert {
                     }
                     if(answer==Verdict.Refused || answer==Verdict.Missing || W.Turn>=a.Due){
                         bool retry=answer==Verdict.Refused && W.Turn<a.Due && SameConflict(a) && W.AtPeace(a.Helper,a.Target);
-                        CrisisState(a,retry?CallState.Asked:CallState.Blocked,retry?"Refus du jeu • contribution indirecte possible":"Ordre non confirmé • aucun renvoi");
+                        CrisisState(a,retry?CallState.Asked:CallState.Blocked,retry?"Refus du jeu":"Ordre non confirmé • aucun renvoi");
                     }
                     continue;
                 }

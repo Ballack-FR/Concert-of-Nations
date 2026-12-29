@@ -42,7 +42,7 @@ namespace Concert {
             if(L.Code=="fr-FR")return "Prêt soldé avec "+montant+(recu?" d’intérêts perçus":" d’intérêts versés");
             return Layout.Label(L.F(recu?"Received109":"Paid109",montant));
         }
-        internal static string Rejet=>L.Code=="fr-FR"?"Action refusée":L.F("I062");
+        internal static string Rejet=>L.F("A047");
         internal static string Accuse=>L.Code=="fr-FR"?"Décision enregistrée":Layout.Label(L.F("A046"));
         // Libellés de la vue seulement. Le calcul du plafond est fourni par le Fonds.
         internal static string Fonds(string key,params object[] values){

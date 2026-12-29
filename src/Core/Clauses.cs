@@ -24,7 +24,7 @@ namespace Concert {
             if(!l.Outstanding)return "";
             if(Interrupted(p,l))return L.T("Versements suspendus");
             if(l.Status==Phase.Missed)return L.F("DefaultBalance",l.Payoff());
-            if(l.Standstill)return L.T("Moratoire    •    échéance non réglée");
+            if(l.Standstill)return L.F(l.Arrears>0 || l.InterestDue>0?"B066":"CreditStandstill147");
             return L.F("NextPayment",l.Next,l.Instalment());
         }
         public static string PactDeadline(bool asked,int due,string reason){

@@ -44,7 +44,7 @@ A043	Une rubrique attend votre décision
 Pending	{0} rubriques attendent votre décision
 A045	Décision en cours…
 A046	Décision enregistrée • consultez le journal
-A047	Action refusée • vérifiez l’accord, le tour et le solde
+A047	Action non confirmée
 A048	Vérifiez les deux trésoreries avant de reprendre
 A049	Confirmer
 A050	Cliquez à nouveau sur Confirmer pour valider cette décision.
@@ -89,8 +89,8 @@ AidNeed	Votre dépendance à son aide    {0} %
 A089	La guerre interrompt les paiements directs entre vos deux empires.
 A090	Montant par tour
 A091	Nombre de tours  (1 à 30)
-A092	Exclusivité demandée • changer
-A093	Aide cumulable • changer
+A092	Exclusivité demandée
+A093	Aide cumulable
 AidTotal	Total prévu  {0}    /    Premier paiement dès l’accord.
 A095	L’accord remplace les autres aides reçues.
 A096	Chacun peut interrompre les prochains versements.
@@ -521,7 +521,7 @@ H021	Chantier {0}
 H022	{0} par tour produit
 H023	{0} % à l’exploitant
 H024	Mine n° {0}
-H025	{0} et {1} % à l’exploitant
+H025	Redevance à l’hôte par tour de production   {0}   Part de l’exploitant   {1} %
 H026	Convention refusée
 H027	Signée
 H028	chantier à lancer par l’exploitant
@@ -547,7 +547,7 @@ H047	accès suspendu
 H048	Offre à examiner
 H049	Prêt n° {0}
 H050	Refinancement
-H051	{0} à {1} % sur {2} tours
+H051	{0} à {1} % par tour pendant {2} tours
 H052	Décaissement impossible
 H053	Créance rachetée par le prêt n° {0}
 H054	Crédit versé
@@ -602,7 +602,7 @@ H102	clôture T{0}
 H103	Contre-offre déclinée
 H104	Plafond révisé
 H105	Montant révisé accepté
-H106	scrutin ouvert jusqu’au tour {0}
+H106	vote avant le tour {0}
 H107	vote favorable
 H108	vote défavorable
 H109	Quorum non atteint
@@ -614,13 +614,13 @@ H114	Versements achevés
 H115	échéances dans Prêts
 H116	Tranche {0} versée
 H117	revue au tour {0}
-H118	Retrait du demandeur
+H118	Le demandeur ne participe plus au Fonds
 H119	tirages futurs annulés
 H120	Contre-offre expirée
 H121	Trois revues manquées
 H122	dette maintenue
 H123	Solde net insuffisant
-H124	Arriérés à régulariser
+H124	Conditions de remboursement non remplies
 H125	nouvelle revue T{0}
 H126	Solde net {0}
 H127	Déficit {0} tour(s)
@@ -1293,7 +1293,7 @@ LoanEmpty109	Aucun dossier dans cette rubrique
 Tranche109	Tranche d’État
 LbYes	Oui
 LbNo	Non
-LbFullHelp	Activez pour vous et l’IA toutes les fonctions permises par les options du jeu.
+LbFullHelp	Activez pour tous les empires les fonctions permises par les options de la partie.
 LbCustomHelp	Choisissez les fonctions pour tous les empires ou reprenez votre sélection.
 LbOffHelp	Jouez cette partie sans Concert.
 LbAidHint	Proposez ou demandez une subvention par tour, sans remboursement, même en temps de paix.
@@ -1383,3 +1383,14 @@ Info120	Pour info
 Action120	À traiter
 AutoEnd120	Dernier tour {0} · Fin automatique T{1}
 NoRenew120	Aucune action requise. Pas de renouvellement automatique. Suspendre ne reporte pas la fin des droits.
+CheckOutcome147	Vérifiez le dossier ou le journal avant de réessayer.
+AidReason147	Motif non confirmé
+PactOffer147	Nouvelle proposition de pacte dès le tour {0}
+PactInvite147	Nouvelle invitation au pacte dès le tour {0}
+PactActive147	Pacte de défense actif
+CreditStandstill147	Moratoire en cours
+FundPause147	Moratoire sur un prêt
+FundLate147	Un paiement de prêt est en retard
+H901	Garantie d’indépendance jusqu’au tour {0} inclus
+H902	Garantie échue à la fin du tour {0}
+GuaranteeEnd147	Garantie d’indépendance interrompue

@@ -1,5 +1,12 @@
 # Concert of Nations
 
+## 0.16.63
+
+* Support reports now distinguish the budget spent from the experience or science gained.
+* Loan and Fund messages distinguish a moratorium from missed payments. Fund notices clarify voting deadlines and the end of a borrower’s membership.
+* Coalition invitations show when you can try again. Aid and intervention notices give more accurate reasons when a request fails.
+* The journal clarifies royalties, production shares and interest per turn. Entries about guarantees can be read in the current language, including older entries.
+
 ## 0.16.62
 
 * Concert checks the active offline session before writing its save data or handling a click.
@@ -10,6 +17,13 @@
 * When you return to a ballot with a clear winner, the winning side lights up again. No new vote is cast and the voting sound stays silent.
 
 This version targets offline single-player only on Windows via Steam. In-game verification is pending, including installation, save compatibility, narrow screens and removal. See [requirements](INSTALL.md).
+
+## 0.16.63
+
+* Les comptes rendus de soutien distinguent le budget dépensé des points d’expérience ou de science obtenus.
+* Les prêts et le Fonds distinguent un moratoire d’un impayé. Les avis du Fonds précisent la date limite de vote et la fin de la participation d’un emprunteur.
+* Les invitations à une coalition précisent quand renouveler une proposition. Les avis d’aide et d’intervention expliquent plus fidèlement les refus.
+* Le journal distingue redevance, part de production et taux par tour. Les événements relatifs aux garanties se lisent dans la langue active, y compris les anciennes entrées.
 
 ## 0.16.62
 

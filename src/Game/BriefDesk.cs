@@ -251,7 +251,7 @@ namespace Concert {
             f.Amount=FieldText(56,296,376,f.Amount,7);f.Count=FieldText(460,296,376,f.Count,2);
             int n,d;int.TryParse(f.Amount,out n);int.TryParse(f.Count,out d);
             if(d==1)f.Exclusive=false;
-            if(Button(56,337,780,31,f.Exclusive?L.T("Exclusivité demandée • changer"):L.T("Aide cumulable • changer"),false,d>1)){
+            if(Button(56,337,780,31,f.Exclusive?L.F("A092"):L.F("A093"),false,d>1)){
                 f.Exclusive=!f.Exclusive;confirmKey="";
             }
             bool valid=n>0 && n<=Ledger.Limit && d>0 && d<=30 && (!f.Exclusive || d>1) && (p.Who!=a.From || p.Raw>=n*1000L);

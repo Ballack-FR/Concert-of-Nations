@@ -44,7 +44,7 @@ A043	Bir bölümde kararınız bekleniyor
 Pending	Kararınızı bekleyen bölüm sayısı   {0}
 A045	Karar işleniyor…
 A046	Karar kaydedildi
-A047	İşlem reddedildi. Anlaşmayı, turu ve bakiyeyi kontrol edin.
+A047	Eylem onaylanmadı
 A048	Devam etmeden önce iki hazineyi de kontrol edin
 A049	Onayla
 A050	Kararı kesinleştirmek için tekrar “Onayla” düğmesine tıklayın.
@@ -521,7 +521,7 @@ H021	İnşaat {0}
 H022	üretim yapılan tur başına {0}
 H023	işletmeciye %{0}
 H024	Maden no. {0}
-H025	{0} ve işletmeciye %{1}
+H025	Üretim yapılan tur başına ev sahibine ödeme   {0}   İşletmeci payı   %{1}
 H026	İmtiyaz reddedildi
 H027	İmzalandı
 H028	işletmeci inşaat emri vermeli
@@ -547,7 +547,7 @@ H047	erişim askıda
 H048	İncelenecek teklif
 H049	Kredi no. {0}
 H050	Yeniden finansman
-H051	{2} tur vadeyle %{1} faizli {0}
+H051	Tutar {0}, tur başına faiz %{1}, vade {2} tur
 H052	Ödeme yapılamıyor
 H053	Borç {0} numaralı krediyle devralındı
 H054	Kredi kullandırıldı
@@ -614,13 +614,13 @@ H114	Ödemeler tamamlandı
 H115	taksitler Krediler bölümünde
 H116	{0}. dilim ödendi
 H117	denetim {0}. turda
-H118	Başvuran çekildi
+H118	Başvuran artık Fona katılmıyor
 H119	sonraki ödemeler iptal edildi
 H120	Karşı teklifin süresi doldu
 H121	Üç denetim başarısız oldu
 H122	borç devam ediyor
 H123	Net bakiye yetersiz
-H124	Gecikmiş borçları ödeyin
+H124	Geri ödeme koşulları karşılanmıyor
 H125	sonraki denetim T{0}
 H126	Net bakiye {0}
 H127	Açık verilen tur sayısı {0}
@@ -1383,3 +1383,14 @@ Info120	Bilgi
 Action120	Yanıt gerekli
 AutoEnd120	Son geçerli tur {0}. Haklar {1}. turda kendiliğinden sona erer.
 NoRenew120	İşlem gerekmez. Otomatik yenileme yoktur. Askıya almak süreyi uzatmaz.
+CheckOutcome147	Yeniden denemeden önce dosyayı veya günlüğü kontrol edin.
+AidReason147	Gerekçe doğrulanmadı
+PactOffer147	{0}. turdan itibaren yeni pakt önerilebilir
+PactInvite147	{0}. turdan itibaren tekrar davet edilebilir
+PactActive147	Savunma paktı yürürlükte
+CreditStandstill147	Moratoryum yürürlükte
+FundPause147	Kredi ödemeleri askıya alındı
+FundLate147	Kredi ödemesi gecikti
+H901	Bağımsızlık garantisi {0}. turun sonuna kadar geçerli
+H902	Garanti {0}. turun sonunda sona erdi
+GuaranteeEnd147	Bağımsızlık garantisi erken sona erdi

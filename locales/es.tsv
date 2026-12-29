@@ -44,7 +44,7 @@ A043	Hay una sección que requiere tu decisión
 Pending	Hay {0} secciones que requieren tu decisión
 A045	Procesando decisión…
 A046	Decisión registrada
-A047	Acción denegada. Revisa el acuerdo, el turno y el saldo.
+A047	Acción sin confirmar
 A048	Comprueba ambos saldos antes de continuar
 A049	Confirmar
 A050	Vuelve a pulsar Confirmar para validar la decisión.
@@ -521,7 +521,7 @@ H021	Obras {0}
 H022	{0} por turno de producción
 H023	{0} % para el operador
 H024	Mina n.º {0}
-H025	{0} y {1} % para el operador
+H025	Canon al anfitrión por turno de producción   {0}   Parte del operador   {1} %
 H026	Concesión rechazada
 H027	Firmada
 H028	el operador debe ordenar el inicio de las obras
@@ -547,7 +547,7 @@ H047	acceso suspendido
 H048	Oferta por examinar
 H049	Préstamo n.º {0}
 H050	Refinanciación
-H051	{0} al {1} % durante {2} turnos
+H051	{0} al {1} % por turno durante {2} turnos
 H052	No se pueden desembolsar los fondos
 H053	Deuda refinanciada con el préstamo n.º {0}
 H054	Préstamo desembolsado
@@ -614,13 +614,13 @@ H114	Desembolsos completados
 H115	consulta las cuotas en Préstamos
 H116	Tramo {0} desembolsado
 H117	revisión en el turno {0}
-H118	Retirada del solicitante
+H118	El solicitante ya no participa en el Fondo
 H119	desembolsos futuros cancelados
 H120	Contraoferta caducada
 H121	Tres revisiones fallidas
 H122	la deuda sigue pendiente
 H123	Saldo neto insuficiente
-H124	Atrasos por regularizar
+H124	No se cumplen las condiciones de reembolso
 H125	nueva revisión en T{0}
 H126	Saldo neto {0}
 H127	Turnos en déficit {0}
@@ -1383,3 +1383,14 @@ Info120	Informativo
 Action120	Por resolver
 AutoEnd120	Último turno de vigencia {0}. Los derechos expiran automáticamente en el turno {1}.
 NoRenew120	No se requiere ninguna acción. No se renueva automáticamente. Suspender no retrasa el vencimiento.
+CheckOutcome147	Consulta el expediente o el diario antes de volver a intentarlo.
+AidReason147	Motivo sin confirmar
+PactOffer147	Puedes proponer otro pacto a partir del turno {0}
+PactInvite147	Puedes volver a invitar a partir del turno {0}
+PactActive147	Pacto de defensa en vigor
+CreditStandstill147	Moratoria vigente
+FundPause147	Pagos de un préstamo suspendidos
+FundLate147	Cuota de préstamo vencida
+H901	Independencia garantizada hasta el turno {0} inclusive
+H902	La garantía venció al final del turno {0}
+GuaranteeEnd147	Garantía de independencia terminada antes de tiempo

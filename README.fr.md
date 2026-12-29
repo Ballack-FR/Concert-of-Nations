@@ -1,6 +1,6 @@
 # Concert des nations
 
-[English](README.md) | **Français** | [Installation](INSTALL.md#installer-et-retirer-concert-des-nations) | [Historique](CHANGELOG.md#01662-1)
+[English](README.md) | **Français** | [Installation](INSTALL.md#installer-et-retirer-concert-des-nations) | [Historique](CHANGELOG.md#01663-1)
 
 ![Concert des nations](docs/images/cover.png)
 
@@ -30,7 +30,7 @@ Au **Congrès de l’Humanité**, proposez aux autres empires de voter des sanct
 
 ## Votre première campagne
 
-**Windows via Steam. Solo hors ligne uniquement.** Version 0.16.62.
+**Windows via Steam. Solo hors ligne uniquement.** Version 0.16.63.
 
 1. Installez BepInEx 5.4.21 et suivez le [guide d’installation](INSTALL.md).
 2. Ouvrez **Concert** à la création d’une partie solo. Vos choix s’appliquent à tous les empires pour toute la campagne. Les paramètres du jeu restent prioritaires.

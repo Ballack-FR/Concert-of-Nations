@@ -314,9 +314,9 @@ namespace Concert {
                 !Pacte39(who,client,enemy,W.Fronts[client,enemy]) || !Mandat39(who,client,enemy))
                 return "Traité ou statut incompatible";
             var f=W.Fronts[client,enemy];
-            if(S.Calls.Any(a=>a.Helper==who && a.Client==client && a.Target==enemy &&
-                a.Start==f.Start && a.First==f.First && (a.PostedOnce || a.State==CallState.Asked)))
-                return "Ordre déjà soumis • soutien indirect possible";
+            var prior=S.Calls.FirstOrDefault(a=>a.Helper==who && a.Client==client && a.Target==enemy &&
+                a.Start==f.Start && a.First==f.First && (a.PostedOnce || a.State==CallState.Asked));
+            if(prior!=null)return prior.PostedOnce?"Ordre déjà soumis":"Réponse attendue.";
             return LegalWar(new Appeal{Helper=who,Client=client,Target=enemy,First=f.First,Start=f.Start,Treaty=t.Id});
         }
         bool RequestFormalOrder(Order o){

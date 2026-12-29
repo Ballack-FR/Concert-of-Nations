@@ -30,7 +30,7 @@ At the **Congress of Humankind**, bring an aggressor before the other empires an
 
 ## Your first campaign
 
-**Windows via Steam. Offline single-player only.** Version 0.16.62.
+**Windows via Steam. Offline single-player only.** Version 0.16.63.
 
 1. Install BepInEx 5.4.21 and follow the [installation guide](INSTALL.md).
 2. Open **Concert** in single-player setup. Your choices apply to every empire for the entire campaign. Game settings take priority.

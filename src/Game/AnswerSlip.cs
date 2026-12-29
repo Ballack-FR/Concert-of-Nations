@@ -80,6 +80,8 @@ namespace Concert {
             }else{
                 People(badge,151,477-badge,70,Mark(answering.Other),White,21,true);
                 Text(x,245,802,64,headline,White,17,true);
+                if(state==AnswerSlip.Refused && headline==Aides128.Rejet)
+                    Help(new Rect(x,245,802,64),Tip16.Card(headline,L.F("CheckOutcome147")));
                 if(state==AnswerSlip.Recorded && string.IsNullOrEmpty(detail))Help(new Rect(x,245,802,64),Tip16.Card(L.F("A010"),Aides128.Accuse));
             }
             if(state==AnswerSlip.Recorded && result.SupportPayments!=null)ReliefReceipt(p,result,x);

@@ -44,7 +44,7 @@ A043	One section needs your decision
 Pending	{0} sections need your decision
 A045	Decision pending…
 A046	Decision recorded
-A047	Action denied. Check the agreement, turn and balance.
+A047	Action not confirmed
 A048	Check both treasuries before resuming
 A049	Confirm
 A050	Click Confirm again to approve this decision.
@@ -521,7 +521,7 @@ H021	Construction {0}
 H022	{0} per producing turn
 H023	{0}% to the operator
 H024	Mine no. {0}
-H025	{0} and {1}% to the operator
+H025	Royalty to host per producing turn   {0}   Operator’s share   {1}%
 H026	Concession refused
 H027	Signed
 H028	the operator must order construction
@@ -547,7 +547,7 @@ H047	access suspended
 H048	Offer to review
 H049	Loan no. {0}
 H050	Refinancing
-H051	{0} at {1}% over {2} turns
+H051	{0} at {1}% per turn for {2} turns
 H052	Unable to disburse funds
 H053	Debt refinanced by loan no. {0}
 H054	Loan disbursed
@@ -614,13 +614,13 @@ H114	Disbursements complete
 H115	see Loans for instalments
 H116	Tranche {0} disbursed
 H117	review on turn {0}
-H118	Applicant withdrew
+H118	Applicant no longer in the Fund
 H119	future drawings cancelled
 H120	Counteroffer expired
 H121	Three reviews failed
 H122	debt remains due
 H123	Net balance too low
-H124	Clear outstanding arrears
+H124	Repayment conditions not met
 H125	next review T{0}
 H126	Net balance {0}
 H127	Turns in deficit {0}
@@ -1383,3 +1383,14 @@ Info120	For information
 Action120	Action needed
 AutoEnd120	Last active turn {0}. Rights expire automatically on turn {1}.
 NoRenew120	No action required. No automatic renewal. Pausing does not extend the term.
+CheckOutcome147	Check the case or the journal before trying again.
+AidReason147	Reason unconfirmed
+PactOffer147	Propose a new pact from turn {0}
+PactInvite147	Invite again from turn {0}
+PactActive147	Defence pact in force
+CreditStandstill147	Moratorium in effect
+FundPause147	Loan payments suspended
+FundLate147	Loan payment overdue
+H901	Independence guaranteed through turn {0}
+H902	Guarantee expired at the end of turn {0}
+GuaranteeEnd147	Independence guarantee ended early

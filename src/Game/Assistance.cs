@@ -416,8 +416,10 @@ namespace Concert {
             if(frontList)return;
             People(43,277,806,43,L.F("SupportParties",Mark(a.Helper),Mark(a.Client),Mark(a.Target)),Gold,15,true);
             Text(43,328,805,54,a.Support.Blocked?a.Support.Text:AidSummary(a),a.Support.Blocked?Rust:White,15);
+            // Sans plan, Delivered compte des points pour une mission et de l'argent pour un don.
             if(a.Amount>0)Text(43,390,801,43,L.F("EffortBudget",MethodName(a.Mode),Units(a.Amount))+
-                (a.Delivered>0?"    ·    "+L.F(donor?"H076":"Received",Units(a.Delivered)):""),White,15,true);
+                (a.Delivered>0?"    "+L.F(a.Mode==Effort.Lessons?"RelUnit":
+                    a.Mode==Effort.Science?"RelTech":donor?"H076":"Received",Units(a.Delivered)):""),White,15,true);
             if(!donor && a.State==CallState.Offered)AnswerAid(p,a);
             else if(a.NativeAlly)Cue(835,466,Tip16.Card(L.F("RelAlly"),L.F("C046")));
         }

@@ -44,7 +44,7 @@ A043	Uma seção exige sua decisão
 Pending	{0} seções exigem sua decisão
 A045	Processando a decisão…
 A046	Decisão registrada
-A047	Ação negada. Confira o acordo, o turno e o saldo.
+A047	Ação não confirmada
 A048	Confira os dois saldos antes de prosseguir
 A049	Confirmar
 A050	Clique em Confirmar de novo para validar a decisão.
@@ -521,7 +521,7 @@ H021	Obras {0}
 H022	{0} por turno de produção
 H023	{0}% para o operador
 H024	Mina nº {0}
-H025	{0} e {1}% para o operador
+H025	Royalties ao anfitrião por turno de produção   {0}   Parte do operador   {1}%
 H026	Concessão recusada
 H027	Assinada
 H028	o operador deve ordenar o início das obras
@@ -547,7 +547,7 @@ H047	acesso suspenso
 H048	Oferta para análise
 H049	Empréstimo nº {0}
 H050	Refinanciamento
-H051	{0} à taxa de {1}% por {2} turnos
+H051	{0} a {1}% por turno durante {2} turnos
 H052	Não foi possível liberar os recursos
 H053	Dívida refinanciada pelo empréstimo nº {0}
 H054	Empréstimo liberado
@@ -614,13 +614,13 @@ H114	Repasses concluídos
 H115	consulte as parcelas em Empréstimos
 H116	Repasse {0} efetuado
 H117	avaliação no turno {0}
-H118	Desistência do solicitante
+H118	O solicitante não participa mais do Fundo
 H119	repasses futuros cancelados
 H120	Contraproposta expirada
 H121	Três avaliações malsucedidas
 H122	a dívida continua em aberto
 H123	Saldo líquido insuficiente
-H124	Atrasos a regularizar
+H124	Condições de pagamento não atendidas
 H125	nova avaliação no T{0}
 H126	Saldo líquido {0}
 H127	Turnos em déficit {0}
@@ -1383,3 +1383,14 @@ Info120	Informativo
 Action120	A resolver
 AutoEnd120	Último turno de vigência {0}. Os direitos expiram automaticamente no turno {1}.
 NoRenew120	Nenhuma ação necessária. Não há renovação automática. Suspender não adia o vencimento.
+CheckOutcome147	Confira o pedido ou o diário antes de tentar novamente.
+AidReason147	Motivo não confirmado
+PactOffer147	Proponha um novo pacto a partir do turno {0}
+PactInvite147	Convide de novo a partir do turno {0}
+PactActive147	Pacto de defesa em vigor
+CreditStandstill147	Moratória em vigor
+FundPause147	Pagamentos de um empréstimo suspensos
+FundLate147	Parcela de empréstimo em atraso
+H901	Independência garantida até o fim do turno {0}
+H902	A garantia expirou no fim do turno {0}
+GuaranteeEnd147	Garantia de independência encerrada antes do prazo

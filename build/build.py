@@ -45,7 +45,7 @@ def catalogue(destination):
             keys.add(key)
         if baseline is None:
             baseline = keys
-        if keys != baseline or len(keys) != 1385:
+        if keys != baseline or len(keys) != 1396:
             raise SystemExit(f"Inconsistent catalogue keys in {file.name}")
         payload = gzip.compress(raw.encode("utf-8"), compresslevel=9, mtime=0)
         encoded = base64.b64encode(payload).decode("ascii")

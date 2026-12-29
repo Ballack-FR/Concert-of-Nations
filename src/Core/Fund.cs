@@ -243,7 +243,12 @@ namespace Concert {
                     if(clean && W.Countries[p.Borrower].Net>=p.Target)Draw(p);
                     else if(++p.Missed>=3)FundState(p,Decision.Stopped,"Trois revues manquées • dette maintenue");
                     else {
-                        p.Next=W.Turn+2;FundState(p,Decision.Hold,(clean?"Solde net insuffisant":"Arriérés à régulariser")+" • nouvelle revue T"+p.Next);
+                        // Le moratoire peut précéder la première échéance. Seul le motif change.
+                        string reason=clean?"Solde net insuffisant":
+                            S.Loans.Any(l=>l.Debtor==p.Borrower && l.Outstanding &&
+                                (l.Arrears>0 || l.InterestDue>0 || l.Status==Phase.Missed))
+                                ?"Un paiement de prêt est en retard":"Moratoire sur un prêt";
+                        p.Next=W.Turn+2;FundState(p,Decision.Hold,reason+" • nouvelle revue T"+p.Next);
                     }
                 }
             }

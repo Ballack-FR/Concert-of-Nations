@@ -219,8 +219,8 @@ namespace Concert {
                     NameTip(icon,hint);
                 }
             }else{
-                Text(351,404,492,34,L.F("VQuota")+"   "+Units(b.Award)+"      ·      "+
-                    L.F("VInterest")+"   "+Units(held.Interest),White,14);
+                Text(351,404,492,34,L.F("VQuota")+"   "+Units(b.Award)+"\n"+
+                    L.F("CreditPlan95",Units(held.Interest)),White,14);
             }
             var first=held.Parts.FirstOrDefault(l=>l.Outstanding && LiveContact(p,own?l.Creditor:l.Debtor))??
                 held.Parts.FirstOrDefault(l=>LiveContact(p,own?l.Creditor:l.Debtor));

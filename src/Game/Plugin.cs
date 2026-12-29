@@ -529,7 +529,7 @@ namespace Concert {
                                 ?string.Empty
                                 :ok && cmd.Action==Act.Support &&
                                 !String.IsNullOrEmpty(c.LastResult.Report)?c.LastResult.Report:ok?(cmd.PrivateBid?cmd.Action==Act.PullBid?"Engagement libéré":"En souscription":
-                                "Décision enregistrée • consultez le journal"):"Action refusée • vérifiez l’accord, le tour et le solde";
+                                "Décision enregistrée • consultez le journal"):"Action non confirmée";
                         }
                     }
                 }

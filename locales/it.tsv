@@ -44,7 +44,7 @@ A043	Una sezione richiede una tua decisione
 Pending	{0} sezioni richiedono una tua decisione
 A045	Decisione in corso…
 A046	Decisione registrata
-A047	Azione negata. Verifica l’accordo, il turno e il saldo.
+A047	Azione non confermata
 A048	Controlla entrambi i saldi prima di riprendere
 A049	Conferma
 A050	Premi di nuovo Conferma per convalidare la decisione.
@@ -521,7 +521,7 @@ H021	Lavori {0}
 H022	{0} per turno di produzione
 H023	{0}% al gestore
 H024	Miniera n. {0}
-H025	{0} e {1}% al gestore
+H025	Canone all’ospitante per turno di produzione   {0}   Quota del gestore   {1}%
 H026	Concessione respinta
 H027	Firmata
 H028	il gestore deve ordinare l’avvio dei lavori
@@ -547,7 +547,7 @@ H047	accesso sospeso
 H048	Offerta da esaminare
 H049	Prestito n. {0}
 H050	Rifinanziamento
-H051	{0} al tasso del {1}% per {2} turni
+H051	{0} al {1}% a turno per {2} turni
 H052	Impossibile erogare i fondi
 H053	Debito rifinanziato con il prestito n. {0}
 H054	Prestito erogato
@@ -614,13 +614,13 @@ H114	Erogazioni completate
 H115	consulta le rate in Prestiti
 H116	Tranche {0} erogata
 H117	verifica al turno {0}
-H118	Ritiro del richiedente
+H118	Il richiedente non partecipa più al Fondo
 H119	erogazioni future annullate
 H120	Controproposta scaduta
 H121	Tre verifiche fallite
 H122	il debito resta da saldare
 H123	Saldo netto insufficiente
-H124	Arretrati da saldare
+H124	Condizioni di rimborso non soddisfatte
 H125	nuova verifica al T{0}
 H126	Saldo netto {0}
 H127	Turni in deficit {0}
@@ -1383,3 +1383,14 @@ Info120	Per conoscenza
 Action120	Da gestire
 AutoEnd120	Ultimo turno valido {0}. I diritti scadono automaticamente al turno {1}.
 NoRenew120	Nessuna azione richiesta. Nessun rinnovo automatico. La sospensione non rinvia la scadenza.
+CheckOutcome147	Controlla la pratica o il diario prima di riprovare.
+AidReason147	Motivo non confermato
+PactOffer147	Puoi proporre un nuovo patto dal turno {0}
+PactInvite147	Puoi inviare un altro invito dal turno {0}
+PactActive147	Patto di difesa in vigore
+CreditStandstill147	Moratoria in corso
+FundPause147	Pagamenti di un prestito sospesi
+FundLate147	Rata di prestito scaduta
+H901	Indipendenza garantita fino al turno {0} incluso
+H902	Garanzia scaduta alla fine del turno {0}
+GuaranteeEnd147	Garanzia di indipendenza interrotta

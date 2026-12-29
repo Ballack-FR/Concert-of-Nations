@@ -44,7 +44,7 @@ A043	In einem Bereich ist deine Entscheidung gefragt
 Pending	In {0} Bereichen ist deine Entscheidung gefragt
 A045	Entscheidung läuft…
 A046	Entscheidung gespeichert
-A047	Aktion abgelehnt. Prüfe Abkommen, Runde und Guthaben.
+A047	Aktion nicht bestätigt
 A048	Prüfe vor dem Fortfahren beide Staatskassen
 A049	Bestätigen
 A050	Klicke erneut auf „Bestätigen“, um deine Entscheidung zu übernehmen.
@@ -521,7 +521,7 @@ H021	Baukosten {0}
 H022	{0} je Produktionsrunde
 H023	{0} % für den Betreiber
 H024	Mine Nr. {0}
-H025	{0} und {1} % für den Betreiber
+H025	Abgabe an das Gastland je Produktionsrunde   {0}   Betreiberanteil   {1} %
 H026	Konzession abgelehnt
 H027	Unterzeichnet
 H028	Betreiber muss den Bau anordnen
@@ -547,7 +547,7 @@ H047	Zugang ausgesetzt
 H048	Angebot prüfen
 H049	Kredit Nr. {0}
 H050	Umschuldung
-H051	{0} zu {1} % über {2} Runden
+H051	{0} zu {1} % pro Runde für {2} Runden
 H052	Auszahlung nicht möglich
 H053	Schuld durch Kredit Nr. {0} abgelöst
 H054	Kredit ausgezahlt
@@ -614,13 +614,13 @@ H114	Auszahlungen abgeschlossen
 H115	Raten unter „Kredite“
 H116	Tranche {0} ausgezahlt
 H117	Prüfung in Runde {0}
-H118	Antrag zurückgezogen
+H118	Antragsteller nicht mehr im Fonds
 H119	künftige Auszahlungen gestrichen
 H120	Gegenangebot abgelaufen
 H121	Drei Prüfungen nicht bestanden
 H122	Schuld bleibt bestehen
 H123	Nettosaldo zu niedrig
-H124	Rückstände begleichen
+H124	Rückzahlungsbedingungen nicht erfüllt
 H125	erneute Prüfung in R{0}
 H126	Nettosaldo {0}
 H127	Runden im Minus {0}
@@ -685,7 +685,7 @@ I047	Hilferuf Nr. {0}
 I048	Der Einfluss gab den Ausschlag für ein militärisches Eingreifen.
 I049	Der Einfluss gab den Ausschlag für indirekte Hilfe.
 I050	Innenpolitische Krise schränkt Beteiligung ein.
-I051	Ablehnung wegen einer innenpolitischen Krise.
+I051	Ablehnung während einer innenpolitischen Krise.
 I052	Ablehnung während eines Machtwechsels.
 I053	Maßnahme Nr. {0}
 I054	Kaufboykott bis zum Beginn von Runde {0}
@@ -1383,3 +1383,14 @@ Info120	Zur Info
 Action120	Zu erledigen
 AutoEnd120	Letzte gültige Runde {0}. Die Rechte enden automatisch in Runde {1}.
 NoRenew120	Keine Aktion nötig. Keine automatische Verlängerung. Eine Pause verschiebt das Ende nicht.
+CheckOutcome147	Prüfe den Vorgang oder das Journal, bevor du es erneut versuchst.
+AidReason147	Grund unbestätigt
+PactOffer147	Neuer Paktvorschlag ab Runde {0}
+PactInvite147	Erneute Einladung ab Runde {0}
+PactActive147	Verteidigungspakt in Kraft
+CreditStandstill147	Moratorium in Kraft
+FundPause147	Kreditzahlungen ausgesetzt
+FundLate147	Kreditrate überfällig
+H901	Unabhängigkeit bis einschließlich Runde {0} garantiert
+H902	Garantie am Ende von Runde {0} abgelaufen
+GuaranteeEnd147	Unabhängigkeitsgarantie vorzeitig beendet
