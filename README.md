@@ -32,7 +32,7 @@ At the **Congress of Humankind**, bring an aggressor before the other empires an
 
 **Windows via Steam. Offline single-player only.** Version 0.16.63.
 
-1. Install BepInEx 5.4.21 and follow the [installation guide](INSTALL.md).
+1. Use a [supported BepInEx 5 Windows x64 release](INSTALL.md) with its bundled HarmonyX. If you already have one, keep it.
 2. Open **Concert** in single-player setup. Your choices apply to every empire for the entire campaign. Game settings take priority.
 3. On your turn, open Concert with the default shortcut, **F8**.
 

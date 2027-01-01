@@ -12,7 +12,7 @@ python -B build/build.py --game "$game" --output "$output"
 
 The build produces `Concert.dll` and reports its SHA-256 digest. It does not install plugins, restore packages or start the game. To check reproducibility, build a second copy of this source tree in another location with the same tool versions and compare the reported digests.
 
-* `framework.sha256` pins the reference assemblies. `build-fingerprints.json` pins the 20 game and loader libraries. The plugin checks this same compatibility list on startup. If a check fails, verify the dependencies and keep your originals.
+* `framework.sha256` pins the reference assemblies. `build-fingerprints.json` pins the 20 game and loader libraries. For a reproducible build, supply the original Windows x64 BepInEx 5.4.21.0 files in a separate reference tree. Players can use any listed runtime package. The runtime keeps the 18 game checks and the bundled HarmonyX check, and recognises the additional BepInEx binaries listed in `src/Core/Diagnostics.cs`. If a check fails, verify the dependencies and keep your originals.
 * `sources.txt` preserves compilation order across partial classes. The compiler receives a freshly generated `Lexiques.g.cs` built from the twelve UTF-8 TSV files in `locales`. Keep the same keys in each language.
 * The default build embeds the 22 illustrations from `assets/concert-banners.rgb`. To compile without them, append `--without-banners`. This produces a different binary with plain backgrounds.
 

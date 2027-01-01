@@ -2,6 +2,7 @@
 
 ## 0.16.63
 
+* Concert now recognises six more official BepInEx 5 packages for Windows x64, including 5.4.23.6. Keep the HarmonyX that comes with your [supported package](INSTALL.md).
 * Support reports now distinguish the budget spent from the experience or science gained.
 * Loan and Fund messages distinguish a moratorium from missed payments. Fund notices clarify voting deadlines and the end of a borrower’s membership.
 * Coalition invitations show when you can try again. Aid and intervention notices give more accurate reasons when a request fails.
@@ -20,6 +21,7 @@ This version targets offline single-player only on Windows via Steam. In-game ve
 
 ## 0.16.63
 
+* Concert reconnaît six versions officielles supplémentaires de BepInEx 5 pour Windows x64, dont la 5.4.23.6. Conservez HarmonyX fourni avec votre [distribution compatible](INSTALL.md).
 * Les comptes rendus de soutien distinguent le budget dépensé des points d’expérience ou de science obtenus.
 * Les prêts et le Fonds distinguent un moratoire d’un impayé. Les avis du Fonds précisent la date limite de vote et la fin de la participation d’un emprunteur.
 * Les invitations à une coalition précisent quand renouveler une proposition. Les avis d’aide et d’intervention expliquent plus fidèlement les refus.

@@ -5,7 +5,8 @@
 ## Check compatibility
 
 * Use the Windows Steam edition of HUMANKIND 1.0.31.4851 in offline single-player. Multiplayer is unsupported. Before joining an online game, close HUMANKIND and use a separate profile without Concert.dll.
-* Install BepInEx 5.4.21. Concert uses HarmonyX 2.9.0 from `BepInEx/core/0Harmony.dll`. The plugin checks the game and loader files at startup.
+* Use an [official BepInEx Windows x64 package](https://github.com/BepInEx/BepInEx/releases). Concert recognises **5.4.21.0, 5.4.22.0, 5.4.23.2, 5.4.23.3, 5.4.23.4, 5.4.23.5 and 5.4.23.6** with the included HarmonyX 2.9.0. These combinations passed offline file and API checks. In-game verification is pending.
+* If you already have a listed package, update only Concert.dll. Keep the loader and other plugins in place. Do not mix core files from different packages. BepInEx 6, custom builds and standalone Harmony replacements are outside this compatibility list.
 * For the International Fund, collective sanctions and crisis votes, enable **Together We Rule** and the Congress of Humankind. Wait for Congress votes to unlock. Fund membership also requires the Industrial Era.
 
 ## First campaign
@@ -28,7 +29,8 @@ To remove Concert, exit the game, wait for sync and move only the added Concert 
 ## Vérifier la compatibilité
 
 * Utilisez HUMANKIND 1.0.31.4851 pour Windows sur Steam, en solo hors ligne. Le multijoueur est exclu. Avant de rejoindre une partie en ligne, fermez HUMANKIND et utilisez un profil distinct sans Concert.dll.
-* Installez BepInEx 5.4.21. Concert utilise HarmonyX 2.9.0 depuis `BepInEx/core/0Harmony.dll`. Le module vérifie les fichiers du jeu et du chargeur au démarrage.
+* Utilisez une [distribution officielle de BepInEx pour Windows x64](https://github.com/BepInEx/BepInEx/releases). Concert reconnaît les versions **5.4.21.0, 5.4.22.0, 5.4.23.2, 5.4.23.3, 5.4.23.4, 5.4.23.5 et 5.4.23.6** avec HarmonyX 2.9.0 fourni. Les contrôles hors jeu des fichiers et des interfaces de programmation ont réussi. Les essais en jeu restent à faire.
+* Si vous avez déjà une de ces versions, remplacez uniquement Concert.dll. Conservez votre chargeur et les autres modules. Ne mélangez pas les fichiers de différentes distributions. BepInEx 6, les compilations personnalisées et les remplacements isolés de Harmony ne sont pas couverts.
 * Pour le Fonds international, les sanctions collectives et les votes de crise, activez **Together We Rule** et le Congrès de l’Humanité. Attendez l’ouverture des votes au Congrès. L’adhésion au Fonds exige aussi d’avoir atteint l’ère industrielle.
 
 ## Première campagne

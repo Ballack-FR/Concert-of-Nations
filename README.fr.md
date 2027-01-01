@@ -32,7 +32,7 @@ Au **Congrès de l’Humanité**, proposez aux autres empires de voter des sanct
 
 **Windows via Steam. Solo hors ligne uniquement.** Version 0.16.63.
 
-1. Installez BepInEx 5.4.21 et suivez le [guide d’installation](INSTALL.md).
+1. Utilisez une [version compatible de BepInEx 5 pour Windows x64](INSTALL.md) avec HarmonyX fourni. Si elle est déjà installée, conservez-la.
 2. Ouvrez **Concert** à la création d’une partie solo. Vos choix s’appliquent à tous les empires pour toute la campagne. Les paramètres du jeu restent prioritaires.
 3. À votre tour, ouvrez Concert avec la touche **F8** par défaut.
 

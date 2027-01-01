@@ -21,7 +21,7 @@ namespace Concert {
         bool invalidSave;
         int warnedGeneration=-1;
         static Plugin live;
-        readonly Harmony harmony=new Harmony("local.concert.nations");
+        Harmony harmony;
         static readonly Clock clock=Clock.StartNew();
         volatile Permit permit,lastSeat;
         volatile Panel panel;
@@ -93,9 +93,18 @@ namespace Concert {
             using(var reader=new StreamReader(src)){
                 var list=JsonConvert.DeserializeObject<Fingerprint[]>(reader.ReadToEnd());
                 if(list==null || list.Length!=20)return "Manifeste absent ou invalide";
+                var paths=new System.Collections.Generic.HashSet<string>(StringComparer.OrdinalIgnoreCase);
+                bool hasLoader=false,hasHarmony=false;
                 foreach(var e in list){
-                    if(e==null)return "Manifeste invalide";
-                    string error=BuildReference.Error(Paths.GameRootPath,e.path,e.sha256);
+                    if(e==null || String.IsNullOrEmpty(e.path) || !paths.Add(e.path))return "Invalid build reference";
+                    hasLoader|=e.path==BuildReference.Bep;
+                    hasHarmony|=e.path==BuildReference.Patch;
+                }
+                if(!hasLoader || !hasHarmony)return "Missing loader reference";
+                foreach(var e in list){
+                    Assembly loaded=e.path==BuildReference.Bep?typeof(BaseUnityPlugin).Assembly:
+                        e.path==BuildReference.Patch?typeof(Harmony).Assembly:null;
+                    string error=BuildReference.Error(Paths.GameRootPath,e.path,e.sha256,loaded);
                     if(error!=null)return error;
                 }
                 return null;
@@ -127,6 +136,7 @@ namespace Concert {
                     Logger.LogError("CONCERT INIT ERROR "+error);
                     return;
                 }
+                harmony=new Harmony("local.concert.nations");
                 Preferences();
                 allowMilitaryInitiatives=Config.Bind("Diplomatie","InitiativesMilitaires",true,
                     "Permettre aux IA de demander une guerre formelle pour une revendication persistante. Les choix natifs et les appels alliés restent indépendants.").Value;
@@ -156,7 +166,7 @@ namespace Concert {
             } catch(Exception e){
                 ready=false;enabled=false;
                 Native.Detection33.Desactiver();Native.Capture32.Desactiver(); if(ReferenceEquals(live,this))live=null;
-                try{harmony.UnpatchSelf();}catch(Exception rollback){Logger.LogWarning(rollback);}
+                try{harmony?.UnpatchSelf();}catch(Exception rollback){Logger.LogWarning(rollback);}
                 Logger.LogError("CONCERT INIT ERROR "+e);
             }
         }
@@ -173,7 +183,7 @@ namespace Concert {
                 if(fundArc30!=null)Destroy(fundArc30); foreach(var t in contractArt105)if(t!=null)Destroy(t);
                 ClearSkin();
             }finally{
-                try{harmony.UnpatchSelf();}catch(Exception e){Logger.LogWarning(e);}
+                try{harmony?.UnpatchSelf();}catch(Exception e){Logger.LogWarning(e);}
             }
         }
         static void Clear(){
